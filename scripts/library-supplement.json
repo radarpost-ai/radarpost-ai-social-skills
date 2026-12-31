@@ -1,0 +1,993 @@
+{
+  "instagram-01": {
+    "title": "Carousel for steady engagement",
+    "angle": "One step per slide",
+    "structure": "Cover slide with the promise, one step per slide, closing slide.",
+    "when": "Workouts, recipes, processes, tutorials.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "instagram-02": {
+    "title": "Reels for breakout reach",
+    "angle": "Short vertical video for reach",
+    "structure": "Hook in the first seconds, the demo, caption.",
+    "when": "Showing a product or idea in motion.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "instagram-03": {
+    "title": "Giveaway announcement",
+    "angle": "Announce a prize",
+    "structure": "Giveaway line, the prize, how to enter, when.",
+    "when": "Giveaways and launches with a reward.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "instagram-04": {
+    "title": "Before-and-after for local services",
+    "angle": "Before, then after",
+    "structure": "Before image, after image, short caption.",
+    "when": "Local services and transformations.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Small sample"
+  },
+  "instagram-05": {
+    "title": "Multi-angle carousel for local and home services",
+    "angle": "One job from several angles",
+    "structure": "Cover, then several angles or steps of the same job.",
+    "when": "Local and home services showing completed work.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "instagram-06": {
+    "title": "Single product image for e-commerce",
+    "angle": "One product, one clear image",
+    "structure": "One product image, short caption.",
+    "when": "E-commerce product posts.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "instagram-07": {
+    "title": "Personal story opening",
+    "angle": "Put the product in an everyday moment",
+    "structure": "Personal situation, then how the product fit.",
+    "when": "Lifestyle products and routines.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "instagram-08": {
+    "title": "Specific numbers for a quick routine",
+    "angle": "Result plus how little effort it takes",
+    "structure": "Result line with specific numbers.",
+    "when": "Quick routines and shortcuts.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "instagram-09": {
+    "title": "Niche humor",
+    "angle": "A joke one community recognizes",
+    "structure": "Setup and punchline, niche hashtags.",
+    "when": "Brands with a clear niche audience.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "instagram-10": {
+    "title": "Surprising demonstration",
+    "angle": "Two unexpected things, plus a resource",
+    "structure": "Surprising combination, then a comment prompt.",
+    "when": "Demos that surprise, with something to send.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "instagram-11": {
+    "title": "Unexpected combination",
+    "angle": "Familiar object, unfamiliar setting",
+    "structure": "“[Thing], but [unexpected setting]”.",
+    "when": "Creative product visuals.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "instagram-12": {
+    "title": "Story-led personal announcement",
+    "angle": "Unusual event, then the story",
+    "structure": "Unusual event, “Here's the story.”",
+    "when": "Personal announcements.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "instagram-13": {
+    "title": "Playful everyday anecdote",
+    "angle": "Light personal story featuring the product",
+    "structure": "Small anecdote, playful turn.",
+    "when": "Consumer brands showing real use.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "instagram-14": {
+    "title": "Creator styling or outfit walkthrough",
+    "angle": "Creator picks and wears the product",
+    "structure": "Creator intro, the picks, credit.",
+    "when": "Fashion and seasonal styling.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "instagram-15": {
+    "title": "Product upgrade in a recipe",
+    "angle": "Show the upgrade in the finished result",
+    "structure": "Finished result, then what made it better.",
+    "when": "Food and product improvements.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "instagram-16": {
+    "title": "Practical warning",
+    "angle": "Small action now, bigger problem avoided",
+    "structure": "“[Action] now saves you from [problem] later.”",
+    "when": "Maintenance and prevention services.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "instagram-17": {
+    "title": "Comment for a specific resource",
+    "angle": "A specific resource for a comment",
+    "structure": "“Comment [word] to get [resource].”",
+    "when": "Consumer apps with guides or templates. Results vary by category.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "instagram-18": {
+    "title": "Cross-post a proven creator Reel",
+    "angle": "Reuse a Reel that already worked on TikTok",
+    "structure": "Proven vertical video, adapted caption.",
+    "when": "Repurposing proven creator videos.",
+    "citations": [
+      {
+        "label": "RadarPost, Flamme Social Teardown: 53M Views and the Hooks That Did It (December 2026)",
+        "url": "https://radarpost.ai/blog/flamme-teardown/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "instagram-19": {
+    "title": "Creator carousel",
+    "angle": "Several slides of useful information",
+    "structure": "Cover, information slides, closing slide.",
+    "when": "Creators teaching or listing.",
+    "citations": [
+      {
+        "label": "RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)",
+        "url": "https://radarpost.ai/blog/eric-siu-teardown/"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "instagram-20": {
+    "title": "Short statement on the first carousel slide",
+    "angle": "6–10 words on the first slide",
+    "structure": "Short statement of 6–10 words on slide 1.",
+    "when": "Reference and list carousels.",
+    "citations": [
+      {
+        "label": "Top Carousels, Instagram Carousel Best Practices (31,969 carousels at the time of review, December 2026)",
+        "url": "https://topcarousels.com/blog/instagram-carousel-best-practices"
+      }
+    ],
+    "evidence": "Third-party study"
+  },
+  "instagram-21": {
+    "title": "Relevant topic hashtags",
+    "angle": "A few hashtags tied to the topic",
+    "structure": "Caption, then 3–5 relevant hashtags.",
+    "when": "Any post; the measured lift is small.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "x-01": {
+    "title": "Direct launch announcement",
+    "angle": "Say what launched, immediately",
+    "structure": "“Introducing”, “NEW:” or “Meet” + what launched.",
+    "when": "Launch day posts and feature releases.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "x-02": {
+    "title": "Short standalone text post",
+    "angle": "One original thought, standing alone",
+    "structure": "One to three short lines. No link, no quote.",
+    "when": "Opinions, lessons and observations without a link.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "x-03": {
+    "title": "Original video",
+    "angle": "Show the product or process in native video",
+    "structure": "Short caption, native video.",
+    "when": "Demos, builds, before-and-after clips.",
+    "citations": [
+      {
+        "label": "RadarPost, Holiday Social Media: More Posts, Less Engagement (December 2026)",
+        "url": "https://radarpost.ai/blog/holiday-social-media-2026/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "x-04": {
+    "title": "Offer a reusable resource",
+    "angle": "Give readers something to save and use",
+    "structure": "“Steal this:” + the resource, then what's inside.",
+    "when": "Templates, skills, checklists, open-source resources.",
+    "citations": [
+      {
+        "label": "Sujan Patel, B2B X Viral Hooks: 6,055-Post Study",
+        "url": "https://sujanpatel.com/ai-resources/b2b-x-viral-study/"
+      },
+      {
+        "label": "RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)",
+        "url": "https://radarpost.ai/blog/eric-siu-teardown/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "x-05": {
+    "title": "What I'd do if starting over",
+    "angle": "Advice framed by a concrete constraint",
+    "structure": "“If I had to [goal] in [time] with [constraint], here's what I'd do:”, then steps.",
+    "when": "Playbooks and how-to advice.",
+    "citations": [
+      {
+        "label": "Sujan Patel, B2B X Viral Hooks: 6,055-Post Study",
+        "url": "https://sujanpatel.com/ai-resources/b2b-x-viral-study/"
+      }
+    ],
+    "evidence": "Small sample"
+  },
+  "x-06": {
+    "title": "Lead with a research finding",
+    "angle": "Open with a finding from data",
+    "structure": "“We looked at [N] [things].” + what the best ones did.",
+    "when": "Research, benchmarks, teardowns.",
+    "citations": [
+      {
+        "label": "Sujan Patel, B2B X Viral Hooks: 6,055-Post Study",
+        "url": "https://sujanpatel.com/ai-resources/b2b-x-viral-study/"
+      }
+    ],
+    "evidence": "Small sample"
+  },
+  "x-07": {
+    "title": "Call out a specific audience",
+    "angle": "Name the group the post is for",
+    "structure": "“PSA to anyone [doing X]:” + the point.",
+    "when": "Tips aimed at one role or niche.",
+    "citations": [
+      {
+        "label": "Sujan Patel, B2B X Viral Hooks: 6,055-Post Study",
+        "url": "https://sujanpatel.com/ai-resources/b2b-x-viral-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "x-08": {
+    "title": "Screenshot proof",
+    "angle": "Back the claim with visible proof",
+    "structure": "Claim line, concrete detail, screenshot.",
+    "when": "Results, dashboards, specs.",
+    "citations": [
+      {
+        "label": "RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)",
+        "url": "https://radarpost.ai/blog/eric-siu-teardown/"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "x-09": {
+    "title": "Very short post",
+    "angle": "One point in 140 characters or fewer",
+    "structure": "One line, 140 characters max.",
+    "when": "Sharp observations and one-liners.",
+    "citations": [
+      {
+        "label": "Sujan Patel, B2B X Viral Hooks: 6,055-Post Study",
+        "url": "https://sujanpatel.com/ai-resources/b2b-x-viral-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "x-10": {
+    "title": "Opening question",
+    "angle": "Start with a question",
+    "structure": "Question in the first line, optional context after.",
+    "when": "Conversation starters. Results are mixed across studies.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      },
+      {
+        "label": "Sujan Patel, B2B X Viral Hooks: 6,055-Post Study",
+        "url": "https://sujanpatel.com/ai-resources/b2b-x-viral-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "linkedin-01": {
+    "title": "Single relevant image",
+    "angle": "Pair the point with one visual",
+    "structure": "Hook line, 1–2 lines of context, one relevant image.",
+    "when": "Product news, a chart, or one strong photo that carries the post.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      },
+      {
+        "label": "RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)",
+        "url": "https://radarpost.ai/blog/eric-siu-teardown/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "linkedin-02": {
+    "title": "First-person or recent story",
+    "angle": "Open with a personal, recent moment",
+    "structure": "“I”, “We” or “Yesterday” + what happened, then the lesson.",
+    "when": "Lessons from something that just happened to you or your team.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "linkedin-03": {
+    "title": "Launch announcement",
+    "angle": "Say what's new in the first line",
+    "structure": "Launch line naming what is new, then what it does and who it helps.",
+    "when": "Every launch or product update, one post each.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "linkedin-04": {
+    "title": "Company milestone with a comparison",
+    "angle": "Put the milestone next to how long it took",
+    "structure": "Milestone, then the earlier stretch vs. the latest stretch.",
+    "when": "Revenue, user or customer milestones.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "linkedin-05": {
+    "title": "Personal plea followed by steps",
+    "angle": "Strong personal opinion, then practical steps",
+    "structure": "Plea or opinion, “Here's how I do it:”, numbered steps.",
+    "when": "Advice you feel strongly about and can back with a routine.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "linkedin-06": {
+    "title": "Multiple images",
+    "angle": "Show a process across several images",
+    "structure": "Hook line, short context, 3–4 images in order.",
+    "when": "Step-by-step processes, screenshots, event photos.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "linkedin-07": {
+    "title": "Show the app with a screenshot or demo",
+    "angle": "Let readers see the product",
+    "structure": "Hook line, one line on what the viewer sees, screenshot or short demo.",
+    "when": "App launches, feature updates, demos.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "linkedin-08": {
+    "title": "Free resource for a comment",
+    "angle": "Offer a resource in exchange for a comment",
+    "structure": "What the resource is, then “Comment [word] and I'll send it.”",
+    "when": "Playbooks, templates and lists you can send by DM.",
+    "citations": [
+      {
+        "label": "RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)",
+        "url": "https://radarpost.ai/blog/eric-siu-teardown/"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "linkedin-09": {
+    "title": "Tour or place walkthrough",
+    "angle": "Walk readers through a place",
+    "structure": "Hook line, then stops on the tour, one image per stop.",
+    "when": "Office openings, events, properties, behind the scenes.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "linkedin-10": {
+    "title": "Text post sharing a lesson",
+    "angle": "Share one lesson as text",
+    "structure": "Hook line, the story in 2–3 short lines, the lesson as a short list, closing line.",
+    "when": "Creators, coaches and educators sharing what they learned.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "threads-01": {
+    "title": "Ask one niche group for a one-word answer",
+    "angle": "Easy reply for a named group",
+    "structure": "[group], [prompt] in one word.",
+    "when": "Community check-ins.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "threads-02": {
+    "title": "Relatable industry joke",
+    "angle": "Shared frustration in a very short post",
+    "structure": "Setup line, reaction.",
+    "when": "Niche humor.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "threads-03": {
+    "title": "Carousel",
+    "angle": "One idea across several images",
+    "structure": "Caption, several images.",
+    "when": "Founders sharing steps or visuals.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "threads-04": {
+    "title": "Ask for recommendations",
+    "angle": "Ask for personal recommendations",
+    "structure": "Observation, then a recommendation question.",
+    "when": "Starting conversations around taste.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "threads-05": {
+    "title": "Personal anecdote",
+    "angle": "Open with a specific personal experience",
+    "structure": "“I once…” + the experience, then the point.",
+    "when": "Stories with a lesson or a laugh.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "threads-06": {
+    "title": "Share a practical guide",
+    "angle": "Put the useful steps in the post",
+    "structure": "Guide title, numbered steps in the post, no link.",
+    "when": "Guides and how-tos.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "threads-07": {
+    "title": "Bold opinion",
+    "angle": "A clear position people can debate",
+    "structure": "One bold statement.",
+    "when": "Opinions in your field.",
+    "citations": [
+      {
+        "label": "RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)",
+        "url": "https://radarpost.ai/blog/eric-siu-teardown/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "threads-08": {
+    "title": "Put the full idea in the main post",
+    "angle": "Full idea in the post, link in a reply",
+    "structure": "Main post with the full idea, reply with the link.",
+    "when": "Sharing links without losing the conversation.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      },
+      {
+        "label": "YouMind, Threads Algorithm Study: Carousels, Threads and Links (about 6,000 posts from 302 creators, December 2026)",
+        "url": "https://youmind.com/blog/threads-post-format-and-multi-post-thread-study"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "threads-09": {
+    "title": "Planned multi-part thread",
+    "angle": "Three or more planned parts, no link",
+    "structure": "Part 1 hook, then 2+ follow-up parts.",
+    "when": "Longer explanations.",
+    "citations": [
+      {
+        "label": "YouMind, Threads Algorithm Study: Carousels, Threads and Links (about 6,000 posts from 302 creators, December 2026)",
+        "url": "https://youmind.com/blog/threads-post-format-and-multi-post-thread-study"
+      }
+    ],
+    "evidence": "Third-party study"
+  },
+  "tiktok-01": {
+    "title": "Time-based curiosity",
+    "angle": "Curiosity about an answer not heard yet",
+    "structure": "Time marker + question setup + tease.",
+    "when": "Question-and-answer videos.",
+    "citations": [
+      {
+        "label": "RadarPost, Flamme Social Teardown: 53M Views and the Hooks That Did It (December 2026)",
+        "url": "https://radarpost.ai/blog/flamme-teardown/"
+      }
+    ],
+    "evidence": "Campaign case study"
+  },
+  "tiktok-02": {
+    "title": "POV from a specific situation",
+    "angle": "Put viewers in a recognizable situation",
+    "structure": "“POV:” + the situation.",
+    "when": "Relatable scenarios.",
+    "citations": [
+      {
+        "label": "RadarPost, Flamme Social Teardown: 53M Views and the Hooks That Did It (December 2026)",
+        "url": "https://radarpost.ai/blog/flamme-teardown/"
+      }
+    ],
+    "evidence": "Campaign case study"
+  },
+  "tiktok-03": {
+    "title": "Before-and-after relationship change",
+    "angle": "Familiar problem, then the improvement",
+    "structure": "[time] later and [before] became [after].",
+    "when": "Transformation stories.",
+    "citations": [
+      {
+        "label": "RadarPost, Flamme Social Teardown: 53M Views and the Hooks That Did It (December 2026)",
+        "url": "https://radarpost.ai/blog/flamme-teardown/"
+      }
+    ],
+    "evidence": "Campaign case study"
+  },
+  "tiktok-04": {
+    "title": "Personal diary video",
+    "angle": "Start with a personal feeling",
+    "structure": "Personal feeling, then the product in context.",
+    "when": "Diary-style videos.",
+    "citations": [
+      {
+        "label": "RadarPost, Flamme Social Teardown: 53M Views and the Hooks That Did It (December 2026)",
+        "url": "https://radarpost.ai/blog/flamme-teardown/"
+      }
+    ],
+    "evidence": "Campaign case study"
+  },
+  "tiktok-05": {
+    "title": "Reveal an unexpected answer",
+    "angle": "Reveal an answer viewers want to try",
+    "structure": "Question, reveal, reaction.",
+    "when": "Question-and-answer videos.",
+    "citations": [
+      {
+        "label": "RadarPost, Flamme Social Teardown: 53M Views and the Hooks That Did It (December 2026)",
+        "url": "https://radarpost.ai/blog/flamme-teardown/"
+      }
+    ],
+    "evidence": "Campaign case study"
+  },
+  "tiktok-06": {
+    "title": "Question list to send to someone",
+    "angle": "A question viewers send to someone",
+    "structure": "“Who's more likely to…?”",
+    "when": "Shareable prompts.",
+    "citations": [
+      {
+        "label": "RadarPost, Flamme Social Teardown: 53M Views and the Hooks That Did It (December 2026)",
+        "url": "https://radarpost.ai/blog/flamme-teardown/"
+      }
+    ],
+    "evidence": "Campaign case study"
+  },
+  "tiktok-07": {
+    "title": "Problem first, one product feature later",
+    "angle": "Problem first, product later",
+    "structure": "Tension + time marker, familiar moment, one feature, result.",
+    "when": "Product videos that shouldn't feel like ads.",
+    "citations": [
+      {
+        "label": "RadarPost, Flamme Social Teardown: 53M Views and the Hooks That Did It (December 2026)",
+        "url": "https://radarpost.ai/blog/flamme-teardown/"
+      }
+    ],
+    "evidence": "Campaign case study"
+  },
+  "tiktok-08": {
+    "title": "Show the product's role instead of unrelated memes",
+    "angle": "Build around one real use of the product",
+    "structure": "Recurring use, shown in context.",
+    "when": "Replacing unrelated memes.",
+    "citations": [
+      {
+        "label": "RadarPost, Flamme Social Teardown: 53M Views and the Hooks That Did It (December 2026)",
+        "url": "https://radarpost.ai/blog/flamme-teardown/"
+      }
+    ],
+    "evidence": "Campaign case study"
+  },
+  "youtube-01": {
+    "title": "Show how you run a function with a tool",
+    "angle": "Walkthrough of a real workflow",
+    "structure": "“How We Run [function] With [tool]”.",
+    "when": "Showing how a team uses a tool.",
+    "citations": [
+      {
+        "label": "RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)",
+        "url": "https://radarpost.ai/blog/eric-siu-teardown/"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "youtube-02": {
+    "title": "Tool transformed my work",
+    "angle": "Promise a clear change",
+    "structure": "“[Tool] Completely Transformed My [area]”.",
+    "when": "Tool reviews and results.",
+    "citations": [
+      {
+        "label": "RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)",
+        "url": "https://radarpost.ai/blog/eric-siu-teardown/"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "youtube-03": {
+    "title": "Reframe a familiar topic",
+    "angle": "Connect a new topic to a known one",
+    "structure": "“[New thing] Is The New [known thing]”.",
+    "when": "Explaining emerging ideas.",
+    "citations": [
+      {
+        "label": "RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)",
+        "url": "https://radarpost.ai/blog/eric-siu-teardown/"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "youtube-04": {
+    "title": "Unexpected result, then explain",
+    "angle": "Unusual result, then the method",
+    "structure": "“[Unexpected result]. Here's How”.",
+    "when": "Case studies.",
+    "citations": [
+      {
+        "label": "RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)",
+        "url": "https://radarpost.ai/blog/eric-siu-teardown/"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "youtube-05": {
+    "title": "Practical build-along walkthrough",
+    "angle": "Something the viewer can build and use",
+    "structure": "Opening hook, short summary of the video, links or subscribe CTA, hashtags.",
+    "when": "Tutorials and build-alongs.",
+    "citations": [
+      {
+        "label": "RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)",
+        "url": "https://radarpost.ai/blog/eric-siu-teardown/"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "facebook-01": {
+    "title": "Before-and-after transformation",
+    "angle": "Original state next to the result",
+    "structure": "Before and after images, short caption.",
+    "when": "Home services, makeovers, transformations.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Small sample"
+  },
+  "facebook-02": {
+    "title": "Tour or listing",
+    "angle": "Let people look around",
+    "structure": "Tour images or video, short caption.",
+    "when": "Properties, listings, venues.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "facebook-03": {
+    "title": "Video for occasional spikes",
+    "angle": "Short video for occasional spikes",
+    "structure": "Short video or Reel, caption.",
+    "when": "Mixing video with photos.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Aggregate finding"
+  },
+  "facebook-04": {
+    "title": "Two-choice question",
+    "angle": "Two choices, viewers answer first",
+    "structure": "[A] or [B]? + tease of the answer.",
+    "when": "Quizzes and lessons.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "facebook-05": {
+    "title": "Remind people of something they skip",
+    "angle": "Remind people of a skipped step",
+    "structure": "“You do [routine], but are you doing [skipped step]?”",
+    "when": "Tips tied to an existing routine.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "facebook-06": {
+    "title": "Timely industry update",
+    "angle": "Subject and change up front",
+    "structure": "[Subject]: what's changing + the change.",
+    "when": "Industry news.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "facebook-07": {
+    "title": "Year-end motivation",
+    "angle": "Short motivation tied to the season",
+    "structure": "One motivational line tied to the moment.",
+    "when": "Year-end and seasonal moments.",
+    "citations": [
+      {
+        "label": "RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)",
+        "url": "https://radarpost.ai/blog/social-media-engagement-study/"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "facebook-08": {
+    "title": "Cross-post proven creator video",
+    "angle": "Reuse a creator video that worked on TikTok",
+    "structure": "Proven video, adapted caption.",
+    "when": "Repurposing proven videos.",
+    "citations": [
+      {
+        "label": "RadarPost, Flamme Social Teardown: 53M Views and the Hooks That Did It (December 2026)",
+        "url": "https://radarpost.ai/blog/flamme-teardown/"
+      }
+    ],
+    "evidence": "Campaign case study"
+  },
+  "bluesky-01": {
+    "title": "Image with a clear caption",
+    "angle": "Image plus a caption that explains it",
+    "structure": "Image, caption that explains it.",
+    "when": "Most posts; images beat plain text.",
+    "citations": [
+      {
+        "label": "Best time to post on Bluesky, and what matters more: data from 32,373 posts (Sep 2026)",
+        "url": "https://telegra.ph/What-actually-gets-engagement-on-Bluesky-450-accounts-32373-posts-Sep-2026-09-28"
+      }
+    ],
+    "evidence": "Third-party study"
+  },
+  "bluesky-02": {
+    "title": "Short self-thread",
+    "angle": "One idea across 2–4 posts",
+    "structure": "2–4 connected posts.",
+    "when": "Longer explanations.",
+    "citations": [
+      {
+        "label": "Best time to post on Bluesky, and what matters more: data from 32,373 posts (Sep 2026)",
+        "url": "https://telegra.ph/What-actually-gets-engagement-on-Bluesky-450-accounts-32373-posts-Sep-2026-09-28"
+      }
+    ],
+    "evidence": "Third-party study"
+  },
+  "bluesky-03": {
+    "title": "Share a link alongside an image",
+    "angle": "Share a link with an image, not a bare link card",
+    "structure": "Caption, link, attached image.",
+    "when": "Sharing other pages.",
+    "citations": [
+      {
+        "label": "Best time to post on Bluesky, and what matters more: data from 32,373 posts (Sep 2026)",
+        "url": "https://telegra.ph/What-actually-gets-engagement-on-Bluesky-450-accounts-32373-posts-Sep-2026-09-28"
+      }
+    ],
+    "evidence": "Third-party study"
+  },
+  "bluesky-04": {
+    "title": "Prioritize format over posting hour",
+    "angle": "Pick the template before the hour",
+    "structure": "Not a post template. A planning note.",
+    "when": "Planning what to post.",
+    "citations": [
+      {
+        "label": "Best time to post on Bluesky, and what matters more: data from 32,373 posts (Sep 2026)",
+        "url": "https://telegra.ph/What-actually-gets-engagement-on-Bluesky-450-accounts-32373-posts-Sep-2026-09-28"
+      }
+    ],
+    "evidence": "Third-party study"
+  }
+}

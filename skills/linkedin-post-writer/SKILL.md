@@ -64,7 +64,7 @@ treat patterns as hints.
 
 If there is no history, use the fallback: default to a single image with a specific
 caption unless the idea clearly needs steps (PDF document or multi-image) or motion
-(video). [heuristic; LinkedIn single-image led in the first four categories at 1.12x (1,201 posts, 102 accounts), narrowly ahead of multi-image 1.05x (326 posts, 83 accounts) and video 1.04x (1,460 posts, 92 accounts). In the five new categories, single images beat video for 27 of 29 comparable accounts.]
+(video). [heuristic; LinkedIn single-image led in the first four categories at 1.12x (1,194 posts, 98 accounts), narrowly ahead of multi-image 1.05x (322 posts, 80 accounts) and video 1.04x (1,457 posts, 91 accounts). In the five new categories, single images beat video for 27 of 29 comparable accounts.]
 
 ## Step 2. Plan
 
@@ -82,8 +82,8 @@ personal profiles, favour first-hand lessons, numbers and opinions. [heuristic]
 - Keep the post scannable on mobile: short paragraphs, one idea per line group.
 - Length follows the author's top posts when full text exists; otherwise 120 to 300 words,
   or shorter if the supplied facts don't support more. [heuristic]
-- Hashtags: use a few relevant ones if they fit the author and the topic. They are optional. [heuristic; LinkedIn posts with hashtags (520 posts, 62 accounts) and without (3,591 posts) both scored 1.00x, and with-hashtag posts did better for 65% of 34 accounts that posted both]
-- Links: put the main point in the post itself, and add a link only where it helps the reader. LinkedIn article/link posts scored 0.75x (376 posts, 68 accounts), vs 1.12x for single images (1,201 posts, 102 accounts). [evidence: first four categories, within-account; links written in the body were not reported separately]
+- Hashtags: use a few relevant ones if they fit the author and the topic. They are optional. [heuristic; LinkedIn posts with hashtags (520 posts, 60 accounts) and without (3,585 posts) both scored 1.00x, and with-hashtag posts did better for 65% of 34 accounts that posted both]
+- Links: put the main point in the post itself, and add a link only where it helps the reader. LinkedIn article/link posts scored 0.75x (374 posts, 67 accounts), vs 1.12x for single images (1,194 posts, 98 accounts). [evidence: first four categories, within-account; links written in the body were not reported separately]
 - Never invent numbers, customers or results. Use `{{your number}}` placeholders.
 - End with the author's usual call to action, or a genuine question.
 
@@ -119,3 +119,7 @@ Read `../../references/category-notes.md` and add the matching note in one or tw
 See `../../references/evidence-2026.md` for the 2026 findings, sample sizes and limitations.
 
 If the reference files are not available (for example, when this skill was pasted into a chat on its own), skip the category note and rely on the guidance in this skill.
+
+---
+
+by [RadarPost.ai](https://radarpost.ai)

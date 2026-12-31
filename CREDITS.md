@@ -1,6 +1,6 @@
 # Credits and licenses
 
-The RadarPost Starter Pack is released under the MIT License (see [LICENSE](LICENSE)).
+The Social Media Starter Pack is released under the MIT License (see [LICENSE](LICENSE)).
 
 ## Adapted sources
 
@@ -23,6 +23,5 @@ adapted LinkedIn and Instagram skills.
 ## Research
 
 Format and hook findings cited in the skills come from RadarPost's 2026 analysis of
-public posts: 15,409 posts from 200 accounts in four categories, and 8,164 posts from 126
-accounts in five more categories. Each post is compared with its own account's median
+public posts: 15,403 posts from 195 of 200 selected accounts in four categories, and 8,162 posts from 126 accounts in five more categories. Each post is compared with its own account's median
 engagement. Details are in [references/evidence-2026.md](references/evidence-2026.md).

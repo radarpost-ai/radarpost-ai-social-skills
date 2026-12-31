@@ -68,22 +68,19 @@ patterns as hints.
 If there is no history, use these starting defaults and label them as defaults:
 
 - Short text posts and videos are solid starting points: across the first four
-  categories, short text scored 1.08x (811 posts, 111 accounts) and video 1.09x (1,191
-  posts, 130 accounts). [evidence: first four categories, within-account]
-- For AI and indie founders, short text scored 1.27x (336 posts, 45 accounts) and posts
-  opening with "I", "We" or "My" scored 1.17x (141 posts, 44 accounts). [evidence]
-- Long posts (over 280 characters) scored 1.06x (99 posts, 34 accounts) in the first four
-  categories and 1.30x (51 posts, 16 accounts) in the five new categories. Use a long post
+  categories, short text scored 1.08x (811 posts, 104 accounts) and video 1.09x (1,185 posts, 126 accounts). [evidence: first four categories, within-account]
+- For AI and indie founders, short text scored 1.27x (336 posts, 44 accounts) and posts
+  opening with "I", "We" or "My" scored 1.17x (140 posts, 43 accounts). [evidence]
+- Long posts (over 280 characters) scored 1.06x (100 posts, 35 accounts) in the first four
+  categories and 1.17x (51 posts, 16 accounts) in the five new categories. Use a long post
   when the idea needs explanation. [evidence]
-- Quote posts scored 0.83x (897 posts, 112 accounts) in the first four categories and
-  0.91x in the five new categories. Do not default to quote posts. [evidence]
+- Quote posts scored 0.83x (886 posts, 105 accounts) in the first four categories and
+  0.83x in the five new categories. Do not default to quote posts. [evidence]
 - Posts whose main content is a link scored 0.79x (100 posts, 28 accounts). Put the point
   in the post itself. If the user supplies a link and wants readers to visit it, include
   it. If engagement matters more, offer a second version without the link. The effect of
   moving a link to a reply was not measured. [evidence: first four categories]
-- Thread starters (1.10x, 11 posts, 9 accounts) and Articles (1.18x, 25 posts, 16
-  accounts) are small samples. Use a thread only when the idea genuinely needs several
-  steps. [weak evidence]
+- Articles (1.18x, 25 posts, 16 accounts) are a small sample. Use a thread only when the idea genuinely needs several steps. [weak evidence]
 - Hashtags are optional; posts with and without them both scored 1.00x on X. [evidence]
 
 ## Step 2. Offer angles
@@ -149,3 +146,7 @@ CADENCE NOTE: ...
 - Do not invent facts or engagement numbers.
 - Label history-based choices vs defaults.
 - This skill writes posts. It does not post anything.
+
+---
+
+by [RadarPost.ai](https://radarpost.ai)

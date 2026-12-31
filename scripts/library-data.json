@@ -1,0 +1,654 @@
+{
+  "networks": [
+    {
+      "slug": "linkedin",
+      "name": "LinkedIn",
+      "path": "/tools/linkedin-post-generator/",
+      "limit": 3000
+    },
+    {
+      "slug": "x",
+      "name": "X",
+      "path": "/tools/tweet-generator/",
+      "limit": 280
+    },
+    {
+      "slug": "instagram",
+      "name": "Instagram",
+      "path": "/tools/instagram-caption-generator/",
+      "limit": 2200
+    },
+    {
+      "slug": "threads",
+      "name": "Threads",
+      "path": "/tools/threads-post-generator/",
+      "limit": 500
+    },
+    {
+      "slug": "tiktok",
+      "name": "TikTok",
+      "path": "/tools/tiktok-caption-generator/",
+      "limit": 2200
+    },
+    {
+      "slug": "facebook",
+      "name": "Facebook",
+      "path": "/tools/facebook-post-generator/",
+      "limit": 5000
+    },
+    {
+      "slug": "youtube",
+      "name": "YouTube",
+      "path": "/tools/youtube-description-generator/",
+      "limit": 5000
+    },
+    {
+      "slug": "bluesky",
+      "name": "Bluesky",
+      "path": "/tools/bluesky-post-generator/",
+      "limit": 300
+    }
+  ],
+  "items": [
+    {
+      "id": "instagram-01",
+      "slug": "instagram",
+      "type": "format",
+      "title": "Carousel for steady engagement",
+      "why": "Splits a process into steps that readers can swipe through.",
+      "exampleClean": "Slide 1: Meal prep in 20 minutes. Slides 2–5: one step each."
+    },
+    {
+      "id": "instagram-02",
+      "slug": "instagram",
+      "type": "format",
+      "title": "Reels for breakout reach",
+      "why": "Gives more chances of a post far exceeding the account's usual engagement.",
+      "exampleClean": "A 15-second clip of the Sunday meal prep."
+    },
+    {
+      "id": "instagram-03",
+      "slug": "instagram",
+      "type": "hook",
+      "title": "Giveaway announcement",
+      "why": "A prize prompts likes and comments; comments themselves count as engagement.",
+      "exampleClean": "Our biggest giveaway yet: one year of free meal plans, drawn Sunday."
+    },
+    {
+      "id": "instagram-04",
+      "slug": "instagram",
+      "type": "format",
+      "title": "Before-and-after for local services",
+      "why": "Makes the result of the work immediately visible.",
+      "exampleClean": "Left: the faded deck. Right: the same deck after refinishing."
+    },
+    {
+      "id": "instagram-05",
+      "slug": "instagram",
+      "type": "format",
+      "title": "Multi-angle carousel for local and home services",
+      "why": "Shows more of a job than a single photo can.",
+      "exampleClean": "The finished kitchen: wide shot, counter detail, hardware close-up."
+    },
+    {
+      "id": "instagram-06",
+      "slug": "instagram",
+      "type": "format",
+      "title": "Single product image for e-commerce",
+      "why": "Matches the format with the highest median for e-commerce accounts.",
+      "exampleClean": "A single jar of overnight oats on a clean background."
+    },
+    {
+      "id": "instagram-07",
+      "slug": "instagram",
+      "type": "hook",
+      "title": "Personal story opening",
+      "why": "Places the product inside a specific everyday situation.",
+      "exampleClean": "We're moving this weekend, so breakfast had to be quick and high protein."
+    },
+    {
+      "id": "instagram-08",
+      "slug": "instagram",
+      "type": "hook",
+      "title": "Specific numbers for a quick routine",
+      "why": "States the result and how little effort it takes.",
+      "exampleClean": "Breakfast, solved for the week: 5 jars, 20 minutes."
+    },
+    {
+      "id": "instagram-09",
+      "slug": "instagram",
+      "type": "hook",
+      "title": "Niche humor",
+      "why": "Uses a joke that a specific community recognizes and can pass along.",
+      "exampleClean": "Meal prep influencers on Sunday vs. me on Wednesday."
+    },
+    {
+      "id": "instagram-10",
+      "slug": "instagram",
+      "type": "hook",
+      "title": "Surprising demonstration",
+      "why": "Combines two unexpected things and offers a resource for people who want to try it.",
+      "exampleClean": "People are meal prepping a whole week in one pan. Comment “pan” and I'll send the plan."
+    },
+    {
+      "id": "instagram-11",
+      "slug": "instagram",
+      "type": "hook",
+      "title": "Unexpected combination",
+      "why": "Puts a familiar object into an unfamiliar setting to create curiosity.",
+      "exampleClean": "Overnight oats, but it's 1885."
+    },
+    {
+      "id": "instagram-12",
+      "slug": "instagram",
+      "type": "hook",
+      "title": "Story-led personal announcement",
+      "why": "Leads with an unusual event and promises the explanation.",
+      "exampleClean": "I meal prepped for 30 days straight. Here's what happened."
+    },
+    {
+      "id": "instagram-13",
+      "slug": "instagram",
+      "type": "hook",
+      "title": "Playful everyday anecdote",
+      "why": "Shows the product through a light personal story rather than a product description.",
+      "exampleClean": "My roommate ate all five jars of my meal prep. All of them."
+    },
+    {
+      "id": "instagram-14",
+      "slug": "instagram",
+      "type": "format",
+      "title": "Creator styling or outfit walkthrough",
+      "why": "Shows products being chosen and worn in a seasonal situation.",
+      "exampleClean": "A stylist picks a holiday outfit from one brand."
+    },
+    {
+      "id": "instagram-15",
+      "slug": "instagram",
+      "type": "hook",
+      "title": "Product upgrade in a recipe",
+      "why": "Introduces the product through a finished result that viewers can see.",
+      "exampleClean": "This hummus just got a major upgrade with roasted garlic."
+    },
+    {
+      "id": "instagram-16",
+      "slug": "instagram",
+      "type": "hook",
+      "title": "Practical warning",
+      "why": "Connects a small action now with avoiding a larger problem later.",
+      "exampleClean": "Twenty minutes of meal prep now saves five rushed mornings later."
+    },
+    {
+      "id": "instagram-17",
+      "slug": "instagram",
+      "type": "format",
+      "title": "Comment for a specific resource",
+      "why": "Offers a concrete resource in exchange for a comment; results vary widely by category.",
+      "exampleClean": "Comment “jars” to get the full meal prep plan."
+    },
+    {
+      "id": "instagram-18",
+      "slug": "instagram",
+      "type": "format",
+      "title": "Cross-post a proven creator Reel",
+      "why": "Reuses a tested video without filming a separate version.",
+      "exampleClean": "The top TikTok meal prep clip, posted as a Reel."
+    },
+    {
+      "id": "instagram-19",
+      "slug": "instagram",
+      "type": "format",
+      "title": "Creator carousel",
+      "why": "Gives readers several slides of information to work through.",
+      "exampleClean": "A creator's carousel on planning a week of content."
+    },
+    {
+      "id": "instagram-20",
+      "slug": "instagram",
+      "type": "hook",
+      "title": "Short statement on the first carousel slide",
+      "why": "Tells readers quickly what the carousel contains.",
+      "exampleClean": "Five breakfasts. Twenty minutes. One pan."
+    },
+    {
+      "id": "instagram-21",
+      "slug": "instagram",
+      "type": "format",
+      "title": "Relevant topic hashtags",
+      "why": "Labels the topic; the measured difference is small and doesn't prove hashtags caused it.",
+      "exampleClean": "#mealprep #highprotein #breakfastideas"
+    },
+    {
+      "id": "x-01",
+      "slug": "x",
+      "type": "hook",
+      "title": "Direct launch announcement",
+      "why": "Tells readers immediately what is new.",
+      "exampleClean": "Introducing instant scheduling: type a prompt, get a week of posts."
+    },
+    {
+      "id": "x-02",
+      "slug": "x",
+      "type": "format",
+      "title": "Short standalone text post",
+      "why": "Lets the idea stand on its own; link posts and quote posts did worse.",
+      "exampleClean": "Most onboarding flows fail because they explain the product before showing it."
+    },
+    {
+      "id": "x-03",
+      "slug": "x",
+      "type": "format",
+      "title": "Original video",
+      "why": "Videos made up a larger share of breakout posts than of all X posts during the holidays.",
+      "exampleClean": "A 30-second screen recording of a post going from idea to scheduled."
+    },
+    {
+      "id": "x-04",
+      "slug": "x",
+      "type": "hook",
+      "title": "Offer a reusable resource",
+      "why": "Gives readers something they can save and use.",
+      "exampleClean": "Steal this: our hook checklist for product launches."
+    },
+    {
+      "id": "x-05",
+      "slug": "x",
+      "type": "hook",
+      "title": "What I'd do if starting over",
+      "why": "Frames advice as a concrete situation with constraints.",
+      "exampleClean": "If I had to book 20 meetings in 30 days with no budget, here's what I'd do:"
+    },
+    {
+      "id": "x-06",
+      "slug": "x",
+      "type": "hook",
+      "title": "Lead with a research finding",
+      "why": "Offers a finding grounded in observed data.",
+      "exampleClean": "We looked at 500 onboarding flows. The ones that activated users did one thing."
+    },
+    {
+      "id": "x-07",
+      "slug": "x",
+      "type": "hook",
+      "title": "Call out a specific audience",
+      "why": "Tells a defined group that the post is for them.",
+      "exampleClean": "PSA to anyone rebuilding onboarding:"
+    },
+    {
+      "id": "x-08",
+      "slug": "x",
+      "type": "format",
+      "title": "Screenshot proof",
+      "why": "Provides visible evidence and a reference readers can save.",
+      "exampleClean": "Activation doubled after we cut four steps. Screenshot of the chart attached."
+    },
+    {
+      "id": "x-09",
+      "slug": "x",
+      "type": "format",
+      "title": "Very short post",
+      "why": "Keeps a single idea quick to read.",
+      "exampleClean": "Shorter onboarding, more activated users."
+    },
+    {
+      "id": "x-10",
+      "slug": "x",
+      "type": "hook",
+      "title": "Opening question",
+      "why": "Starts the post with something the reader may want answered; X studies disagree on this hook.",
+      "exampleClean": "What's the one onboarding step your users always skip?"
+    },
+    {
+      "id": "linkedin-01",
+      "slug": "linkedin",
+      "type": "format",
+      "title": "Single relevant image",
+      "why": "Pairs the written point with one visual.",
+      "exampleClean": "The 2026 onboarding playbook is here. One page, every step we cut."
+    },
+    {
+      "id": "linkedin-02",
+      "slug": "linkedin",
+      "type": "hook",
+      "title": "First-person or recent story",
+      "why": "Starts with a personal, recent situation.",
+      "exampleClean": "Yesterday we deleted four onboarding screens. Sign-ups finished setup twice as often."
+    },
+    {
+      "id": "linkedin-03",
+      "slug": "linkedin",
+      "type": "hook",
+      "title": "Launch announcement",
+      "why": "Makes the news clear before the post is expanded.",
+      "exampleClean": "New: schedule a week of posts from one prompt."
+    },
+    {
+      "id": "linkedin-04",
+      "slug": "linkedin",
+      "type": "hook",
+      "title": "Company milestone with a comparison",
+      "why": "Adds context that shows how the result changed over time.",
+      "exampleClean": "We just passed 10,000 customers. The first 5,000 took three years. The next 5,000 took seven months."
+    },
+    {
+      "id": "linkedin-05",
+      "slug": "linkedin",
+      "type": "hook",
+      "title": "Personal plea followed by steps",
+      "why": "Combines a strong personal opinion with a promise of practical steps.",
+      "exampleClean": "I'm begging you to block two hours a week with no meetings. Here's how I protect them:"
+    },
+    {
+      "id": "linkedin-06",
+      "slug": "linkedin",
+      "type": "format",
+      "title": "Multiple images",
+      "why": "Was the second-highest common LinkedIn format by median.",
+      "exampleClean": "Four screenshots: the old setup flow, the drop-off chart, the new flow, the result."
+    },
+    {
+      "id": "linkedin-07",
+      "slug": "linkedin",
+      "type": "format",
+      "title": "Show the app with a screenshot or demo",
+      "why": "Lets readers see the product instead of reading only text or a link card.",
+      "exampleClean": "Here's the new calendar view, with every network in one week."
+    },
+    {
+      "id": "linkedin-08",
+      "slug": "linkedin",
+      "type": "hook",
+      "title": "Free resource for a comment",
+      "why": "Generates comments by offering a resource; comments increase the engagement count.",
+      "exampleClean": "Comment “playbook” and I'll send our onboarding teardown."
+    },
+    {
+      "id": "linkedin-09",
+      "slug": "linkedin",
+      "type": "format",
+      "title": "Tour or place walkthrough",
+      "why": "Gives readers a concrete look at something they haven't seen.",
+      "exampleClean": "A walk through our new studio: the edit bay, the shoot wall, the kitchen where ideas start."
+    },
+    {
+      "id": "linkedin-10",
+      "slug": "linkedin",
+      "type": "format",
+      "title": "Text post sharing a lesson",
+      "why": "Worked relatively well for creators, coaches and educators, unlike most other LinkedIn categories.",
+      "exampleClean": "We cut onboarding from 6 steps to 2. Here's what we learned about removing friction."
+    },
+    {
+      "id": "threads-01",
+      "slug": "threads",
+      "type": "hook",
+      "title": "Ask one niche group for a one-word answer",
+      "why": "Makes replying easy for a clearly named group.",
+      "exampleClean": "social media managers, describe your week in one word"
+    },
+    {
+      "id": "threads-02",
+      "slug": "threads",
+      "type": "hook",
+      "title": "Relatable industry joke",
+      "why": "Captures a shared frustration in a very short post.",
+      "exampleClean": "the algorithm: “we love authentic content”. my content calendar: 🙃"
+    },
+    {
+      "id": "threads-03",
+      "slug": "threads",
+      "type": "format",
+      "title": "Carousel",
+      "why": "Gives readers more than one frame to engage with.",
+      "exampleClean": "Three slides: the weekly plan, the drafts, the scheduled week."
+    },
+    {
+      "id": "threads-04",
+      "slug": "threads",
+      "type": "hook",
+      "title": "Ask for recommendations",
+      "why": "Invites people to share a personal preference.",
+      "exampleClean": "there are good posts about launches, but what are the best posts about lessons learned?"
+    },
+    {
+      "id": "threads-05",
+      "slug": "threads",
+      "type": "hook",
+      "title": "Personal anecdote",
+      "why": "Opens with a specific personal experience.",
+      "exampleClean": "I once scheduled a month of posts in one afternoon. Here's what broke."
+    },
+    {
+      "id": "threads-06",
+      "slug": "threads",
+      "type": "format",
+      "title": "Share a practical guide",
+      "why": "Lets readers get the information without leaving Threads.",
+      "exampleClean": "How I plan a week of posts in 30 minutes: 1. Pick three topics…"
+    },
+    {
+      "id": "threads-07",
+      "slug": "threads",
+      "type": "hook",
+      "title": "Bold opinion",
+      "why": "States a clear position that readers can agree or disagree with.",
+      "exampleClean": "Marketers can't be specialists anymore."
+    },
+    {
+      "id": "threads-08",
+      "slug": "threads",
+      "type": "format",
+      "title": "Put the full idea in the main post",
+      "why": "Keeps the reader in the conversation.",
+      "exampleClean": "The full planning routine in the post; the template link in the first reply."
+    },
+    {
+      "id": "threads-09",
+      "slug": "threads",
+      "type": "format",
+      "title": "Planned multi-part thread",
+      "why": "Spreads one idea across a connected conversation.",
+      "exampleClean": "Part 1: why weekly planning fails. Part 2: the 30-minute routine. Part 3: the template."
+    },
+    {
+      "id": "tiktok-01",
+      "slug": "tiktok",
+      "type": "hook",
+      "title": "Time-based curiosity",
+      "why": "Creates curiosity about an answer the viewer hasn't heard yet.",
+      "exampleClean": "asking my cofounder questions I've never asked in 3 years (his answers surprised me)"
+    },
+    {
+      "id": "tiktok-02",
+      "slug": "tiktok",
+      "type": "hook",
+      "title": "POV from a specific situation",
+      "why": "Puts the viewer directly into a recognizable situation.",
+      "exampleClean": "POV: it's Sunday night and next week's posts are already scheduled"
+    },
+    {
+      "id": "tiktok-03",
+      "slug": "tiktok",
+      "type": "hook",
+      "title": "Before-and-after relationship change",
+      "why": "Names a familiar problem and signals that it improved.",
+      "exampleClean": "3 launches later and our content finally feels planned, not rushed"
+    },
+    {
+      "id": "tiktok-04",
+      "slug": "tiktok",
+      "type": "format",
+      "title": "Personal diary video",
+      "why": "Starts with a personal feeling before showing the product; the teardown cites this as a consistently strong format.",
+      "exampleClean": "I kept forgetting to post, and I didn't want to admit how far behind I was…"
+    },
+    {
+      "id": "tiktok-05",
+      "slug": "tiktok",
+      "type": "format",
+      "title": "Reveal an unexpected answer",
+      "why": "Encourages viewers to try the same question with their own partner.",
+      "exampleClean": "We asked 10 founders what they post when they have no ideas."
+    },
+    {
+      "id": "tiktok-06",
+      "slug": "tiktok",
+      "type": "hook",
+      "title": "Question list to send to someone",
+      "why": "Gives viewers a reason to tag or message another person.",
+      "exampleClean": "who's more likely to forget to post on launch day?"
+    },
+    {
+      "id": "tiktok-07",
+      "slug": "tiktok",
+      "type": "format",
+      "title": "Problem first, one product feature later",
+      "why": "Avoids opening like an advertisement.",
+      "exampleClean": "Open on the messy drafts folder, show the weekly scramble, then one feature, then the scheduled week."
+    },
+    {
+      "id": "tiktok-08",
+      "slug": "tiktok",
+      "type": "format",
+      "title": "Show the product's role instead of unrelated memes",
+      "why": "Connects the entertainment to a reason to try the product.",
+      "exampleClean": "A recurring bit where every Monday starts with the week's posts already scheduled."
+    },
+    {
+      "id": "youtube-01",
+      "slug": "youtube",
+      "type": "hook",
+      "title": "Show how you run a function with a tool",
+      "why": "Promises a concrete walkthrough of an actual workflow.",
+      "exampleClean": "How We Run Content With an AI Assistant"
+    },
+    {
+      "id": "youtube-02",
+      "slug": "youtube",
+      "type": "hook",
+      "title": "Tool transformed my work",
+      "why": "Promises a clear change in a specific area of work.",
+      "exampleClean": "This AI Workflow Completely Transformed My Marketing"
+    },
+    {
+      "id": "youtube-03",
+      "slug": "youtube",
+      "type": "hook",
+      "title": "Reframe a familiar topic",
+      "why": "Connects a new subject to one the audience already knows.",
+      "exampleClean": "AI Agents Are The New Content Calendar"
+    },
+    {
+      "id": "youtube-04",
+      "slug": "youtube",
+      "type": "hook",
+      "title": "Unexpected result, then explain",
+      "why": "States an unusual result and promises the method.",
+      "exampleClean": "Our Small Team Now Publishes Like an Agency. Here's How"
+    },
+    {
+      "id": "youtube-05",
+      "slug": "youtube",
+      "type": "format",
+      "title": "Practical build-along walkthrough",
+      "why": "Focuses on something the viewer can build and use.",
+      "exampleClean": "How To Build an AI Content Engine You Can Actually Use"
+    },
+    {
+      "id": "facebook-01",
+      "slug": "facebook",
+      "type": "format",
+      "title": "Before-and-after transformation",
+      "why": "Makes the change easy to compare.",
+      "exampleClean": "Before: yellow, chipped cabinets. After: deep green with brass handles."
+    },
+    {
+      "id": "facebook-02",
+      "slug": "facebook",
+      "type": "format",
+      "title": "Tour or listing",
+      "why": "Lets people look around without visiting.",
+      "exampleClean": "A walk-through of the renovated kitchen and dining room."
+    },
+    {
+      "id": "facebook-03",
+      "slug": "facebook",
+      "type": "format",
+      "title": "Video for occasional spikes",
+      "why": "Was more likely than photos to produce very high engagement in the newer categories.",
+      "exampleClean": "A 20-second clip of the repaint."
+    },
+    {
+      "id": "facebook-04",
+      "slug": "facebook",
+      "type": "hook",
+      "title": "Two-choice question",
+      "why": "Lets viewers try to answer before the lesson continues.",
+      "exampleClean": "Matte or gloss for kitchen cabinets? Most people guess wrong."
+    },
+    {
+      "id": "facebook-05",
+      "slug": "facebook",
+      "type": "hook",
+      "title": "Remind people of something they skip",
+      "why": "Connects a short tip to a routine the reader already follows.",
+      "exampleClean": "You booked the painter, but did you clear the walls first?"
+    },
+    {
+      "id": "facebook-06",
+      "slug": "facebook",
+      "type": "hook",
+      "title": "Timely industry update",
+      "why": "Puts the subject and the change at the beginning.",
+      "exampleClean": "Cabinet paint finishes: what's changing in 2027."
+    },
+    {
+      "id": "facebook-07",
+      "slug": "facebook",
+      "type": "hook",
+      "title": "Year-end motivation",
+      "why": "Ties a short motivational message to a seasonal moment.",
+      "exampleClean": "Finish the year the way you want to start the next one."
+    },
+    {
+      "id": "facebook-08",
+      "slug": "facebook",
+      "type": "format",
+      "title": "Cross-post proven creator video",
+      "why": "Gets additional distribution without another shoot.",
+      "exampleClean": "The top TikTok renovation clip, posted to Facebook."
+    },
+    {
+      "id": "bluesky-01",
+      "slug": "bluesky",
+      "type": "format",
+      "title": "Image with a clear caption",
+      "why": "Performed better than the same accounts' usual posts.",
+      "exampleClean": "Screenshot of the reporting template, with a caption on what each column tracks."
+    },
+    {
+      "id": "bluesky-02",
+      "slug": "bluesky",
+      "type": "format",
+      "title": "Short self-thread",
+      "why": "Allows a longer explanation while staying within Bluesky's post length.",
+      "exampleClean": "1/3 We open-sourced our reporting template. 2/3 What's inside. 3/3 Where to get it."
+    },
+    {
+      "id": "bluesky-03",
+      "slug": "bluesky",
+      "type": "format",
+      "title": "Share a link alongside an image",
+      "why": "Avoids the two formats that underperformed in the study.",
+      "exampleClean": "Link to the template, plus a screenshot of it."
+    },
+    {
+      "id": "bluesky-04",
+      "slug": "bluesky",
+      "type": "timing",
+      "title": "Prioritize format over posting hour",
+      "why": "In this study, the choice of format was associated with a larger difference than timing.",
+      "exampleClean": "Choose image, thread or link-plus-image first; timing mattered much less."
+    }
+  ]
+}

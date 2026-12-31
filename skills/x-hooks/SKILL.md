@@ -47,14 +47,12 @@ skill in this pack (see [Credits](../../CREDITS.md)).
 
 ## What the research says about X openings
 
-- B2B SaaS launch openings ("Introducing...", "NEW:", "Meet...") scored 2.76x (56 posts,
-  23 accounts). [evidence: first four categories, within-account]
-- AI and indie founder posts opening with "I", "We" or "My" scored 1.17x (141 posts, 44
-  accounts). [evidence]
+- B2B SaaS launch openings ("Introducing...", "NEW:", "Meet...") scored 2.76x (55 posts, 22 accounts). [evidence: first four categories, within-account]
+- AI and indie founder posts opening with "I", "We" or "My" scored 1.17x (140 posts, 43 accounts). [evidence]
 - Number-led openings were about typical: 1.00x for B2B SaaS (263 posts, 44 accounts) and
-  1.03x for AI and indie founders (380 posts, 48 accounts). [evidence]
+  1.03x for AI and indie founders (378 posts, 46 accounts). [evidence]
 - Question openings on X scored 1.04x for AI and indie founders (43 posts, 23 accounts)
-  and 1.23x in the five new categories (55 posts, 22 accounts). A genuine question can
+  and 1.21x in the five new categories (54 posts, 21 accounts). A genuine question can
   work on X. [evidence; the new-category result is one dataset]
 - Hook labels come from simple rules on the first line. The author's own results win.
 
@@ -108,3 +106,7 @@ Recommended: #[n], because ...
 
 - Do not invent facts.
 - Label history-based vs editorial choices.
+
+---
+
+by [RadarPost.ai](https://radarpost.ai)

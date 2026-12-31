@@ -1,0 +1,22 @@
+# Changelog
+
+Changes to RadarPost AI Social Skills, by [RadarPost.ai](https://radarpost.ai). The log is reviewed each week, and a new entry is added when the contents change.
+
+## 2026-12-31
+
+### Added
+
+- Post Templates & Hooks for LinkedIn, X, Instagram, Threads, TikTok, Facebook, YouTube and Bluesky: 35 templates, 39 hooks and one timing note, with examples, explanations and public citations.
+- `scripts/generate-library.mjs` to regenerate the library from RadarPost's template data.
+- Install steps for Claude, ChatGPT, Grok, Gemini, Cursor and generic agents.
+- `AGENTS.md`, this changelog and the RadarPost logo.
+
+### Changed
+
+- Updated the writing and review skills and research references to match the published social media engagement study.
+- Added RadarPost.ai branding to each skill.
+
+### Initial release
+
+- 14 writing and review skills for LinkedIn, Instagram and X.
+- Research references, sample post histories, credits and the MIT License.

@@ -43,7 +43,7 @@ Written for the RadarPost Starter Pack (see [Credits](../../CREDITS.md)).
 
 Launch posts were the biggest reliable lift in the research. On X, B2B SaaS posts that
 open with a launch ("Introducing...", "NEW:", "Meet...") scored 2.76x the account's usual
-engagement, and 60% reached 2x (56 posts, 23 accounts). They stayed strong later in the
+engagement, and 60% reached 2x (55 posts, 22 accounts). They stayed strong later in the
 period (2.90x). [evidence: first four categories, within-account] For AI and indie
 founders, launch posts scored 2.10x, but from only 8 posts and 4 accounts, so treat that
 as a hint. [weak evidence] Other categories had too few launch posts to judge.
@@ -84,13 +84,12 @@ Rank them by specificity and by how clearly the first line says what launched.
 
 - Say what launched and who it is for in the first line or two.
 - One or two concrete benefits, not a feature list.
-- Pair it with a visual: demo video, GIF or screenshot. Video scored 1.09x on X (1,191
-  posts, 130 accounts). [evidence: first four categories]
+- Pair it with a visual: demo video, GIF or screenshot. Video scored 1.09x on X (1,185 posts, 126 accounts). [evidence: first four categories]
 - Keep the main point in the post. Posts whose main content is a link scored 0.79x (100
   posts, 28 accounts). [evidence] If the launch needs visits, put the supplied link in the
   main post and add a link-free alternative for testing engagement. The effect of moving a
   link to a reply was not measured.
-- Quote posts scored 0.83x (897 posts, 112 accounts), so do not plan the launch as a
+- Quote posts scored 0.83x (886 posts, 105 accounts), so do not plan the launch as a
   quote post of an earlier teaser. [evidence]
 - Never invent numbers, customers or quotes. Use `{{your number}}` placeholders.
 
@@ -131,3 +130,7 @@ NOTE: [history-based or research default, plus one line on judging the result ag
 
 - Do not invent facts, numbers or customers.
 - This skill writes posts. It does not post anything.
+
+---
+
+by [RadarPost.ai](https://radarpost.ai)

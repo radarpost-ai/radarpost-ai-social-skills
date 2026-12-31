@@ -82,15 +82,11 @@ follower count, business category, personal vs brand account.
 
 Use these only where the account has too little history, and label them as defaults:
 
-- First four categories: video 1.09x (1,191 posts, 130 accounts), short text 1.08x (811
-  posts, 111 accounts), long posts 1.06x (99 posts, 34 accounts), multi-photo 1.00x (356
-  posts, 86 accounts), photo 0.97x (842 posts, 125 accounts), quote posts 0.83x (897
-  posts, 112 accounts), link posts 0.79x (100 posts, 28 accounts). [evidence]
-- AI and indie founders: short text 1.27x (336 posts, 45 accounts); quote posts 0.82x
-  (577 posts, 48 accounts) even though they are their most common format. [evidence]
-- Five new categories: long posts 1.30x (51 posts, 16 accounts), quote posts 0.91x.
+- First four categories: video 1.09x (1,185 posts, 126 accounts), short text 1.08x (811 posts, 104 accounts), long posts 1.06x (100 posts, 35 accounts), multi-photo 1.00x (353 posts, 83 accounts), photo 0.97x (837 posts, 122 accounts), quote posts 0.83x (886 posts, 105 accounts), link posts 0.79x (100 posts, 28 accounts). [evidence]
+- AI and indie founders: short text 1.27x (336 posts, 44 accounts); quote posts 0.82x (571 posts, 45 accounts) even though they are their most common format. [evidence]
+- Five new categories: long posts 1.17x (51 posts, 16 accounts), quote posts 0.83x.
   [evidence]
-- B2B SaaS launch posts: 2.76x (56 posts, 23 accounts). [evidence]
+- B2B SaaS launch posts: 2.76x (55 posts, 22 accounts). [evidence]
 
 ## Step 5. Small-audience check
 
@@ -141,3 +137,7 @@ RECOMMENDATIONS
 - Never invent numbers. Missing counts are missing, not zero.
 - Label history-based findings vs defaults.
 - Work only from supplied data; do not claim any analytics integration.
+
+---
+
+by [RadarPost.ai](https://radarpost.ai)

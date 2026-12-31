@@ -78,7 +78,7 @@ whom, and what did it cost or return?
 - **Comment-to-DM Reel**: the user asks for it or offers something to send, and the goal is comments and DM conversations, and the user has a real
   resource to send. See Step 5.
 
-Evidence for comment-to-DM [evidence: within-account]: Instagram results vary by category. In the first four categories, comment prompts (including giveaways) scored 1.00x for B2B SaaS (84 posts, 18 accounts) and 1.18x for consumer apps (74 posts, 19 accounts). DTC scored 3.02x (54 posts, 20 accounts), largely driven by giveaways; other DTC comment prompts scored 1.37x (28 posts, 12 accounts, **weak: small sample**). In the five new categories, comment-to-DM posts scored 0.83x (280 posts, 33 accounts). Treat it as a tactic to test, not a guarantee.
+Evidence for comment-to-DM [evidence: within-account]: Instagram results vary by category. In the first four categories, comment prompts (including giveaways) scored 1.00x for B2B SaaS (84 posts, 18 accounts) and 1.18x for consumer apps (74 posts, 19 accounts). DTC scored 3.02x (54 posts, 20 accounts), largely driven by giveaways; other DTC comment prompts scored 1.33x (31 posts, 14 accounts). In the five new categories, comment-to-DM posts scored 0.83x (280 posts, 33 accounts). Treat it as a tactic to test, not a guarantee.
 
 ## Step 3. Hooks
 
@@ -174,3 +174,7 @@ This skill writes a script. It does not post anything.
 See `../../references/evidence-2026.md` for the 2026 findings, sample sizes and limitations.
 
 If the reference files are not available (for example, when this skill was pasted into a chat on its own), skip the category note and rely on the guidance in this skill.
+
+---
+
+by [RadarPost.ai](https://radarpost.ai)

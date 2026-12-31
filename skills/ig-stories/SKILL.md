@@ -138,3 +138,7 @@ See `../../references/evidence-2026.md` for the 2026 findings, sample sizes and 
 Stories were not measured.
 
 If the reference files are not available (for example, when this skill was pasted into a chat on its own), skip the category note and rely on the guidance in this skill.
+
+---
+
+by [RadarPost.ai](https://radarpost.ai)

@@ -124,19 +124,19 @@ action. Offer the fallback baseline below as a starting point to test, and ask f
 past posts so the next review can be history-based.
 
 Fallback baseline when there is no history [heuristic, supported directionally]:
-- LinkedIn single-image posts led with a median ratio of 1.12x (1,201 posts, 102 accounts),
-  ahead of multi-image 1.05x (326 posts, 83 accounts), video 1.04x (1,460 posts, 92 accounts),
-  text-only 0.79x (445 posts, 90 accounts) and article/link 0.75x (376 posts, 68 accounts).
+- LinkedIn single-image posts led with a median ratio of 1.12x (1,194 posts, 98 accounts),
+  ahead of multi-image 1.05x (322 posts, 80 accounts), video 1.04x (1,457 posts, 91 accounts),
+  text-only 0.79x (443 posts, 88 accounts) and article/link 0.75x (374 posts, 67 accounts).
   [evidence: first four categories, within-account]
 - In the five new categories, single images (1.10x, 948 posts) beat video (0.75x, 532 posts)
   for 27 of 29 comparable accounts. Do not treat LinkedIn video as weak in the first four
   categories. [evidence: 53 LinkedIn accounts in the new categories]
-- PDF documents: 0.88x, 12.6% reached 2x (293 posts, 56 accounts). Do not recommend a PDF as
+- PDF documents: 0.91x, 12.4% reached 2x (291 posts, 56 accounts). Do not recommend a PDF as
   the default; it is still reasonable for an idea that needs several steps. [evidence: first
   four categories, within-account]
 - Article/link cards underperformed, so make sure the post itself carries the main point.
   Do not penalize relevant hashtags by default: LinkedIn posts with and without hashtags both
-  scored 1.00x (520 posts from 62 accounts with hashtags; 3,591 without). [evidence: first
+  scored 1.00x (520 posts from 60 accounts with hashtags; 3,585 without). [evidence: first
   four categories, within-account]
 
 ## Step 6. Cadence and small-audience check
@@ -199,3 +199,7 @@ with a placeholder.
 See `../../references/evidence-2026.md` for the 2026 findings, sample sizes and limitations.
 
 If the reference files are not available (for example, when this skill was pasted into a chat on its own), skip the category note and rely on the guidance in this skill.
+
+---
+
+by [RadarPost.ai](https://radarpost.ai)

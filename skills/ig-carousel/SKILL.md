@@ -42,7 +42,7 @@ Adapted from `ig-carousel` in Jakeschincariol/instagram-agent-skill (MIT, Copyri
 
 ## Format notes
 
-- Carousels, Reels and single images are close on engagement. In the first four categories, the three formats had close median ratios within accounts (carousel 1.03x, 1,669 posts, 122 accounts; Reel 0.98x, 2,474 posts, 121 accounts; single-image 1.00x, 544 posts, 97 accounts). In the five new categories, carousels had a slight edge (1.07x, 913 posts) over Reels (1.00x, 1,909 posts) and single images (0.85x, 466 posts). These data measure engagement, not dwell time. [evidence: within-account]
+- Carousels, Reels and single images are close on engagement. In the first four categories, the three formats had close median ratios within accounts (carousel 1.03x, 1,667 posts, 120 accounts; Reel 0.98x, 2,471 posts, 120 accounts; single-image 1.00x, 543 posts, 96 accounts). In the five new categories, carousels had a slight edge (1.07x, 913 posts) over Reels (1.00x, 1,908 posts) and single images (0.85x, 466 posts). These data measure engagement, not dwell time. [evidence: within-account]
 - Format choice is based on the idea and the user's own history.
 - The last slide can carry an optional comment-keyword ask.
 
@@ -112,3 +112,7 @@ This skill writes carousel copy. It does not post anything.
 See `../../references/evidence-2026.md` for the 2026 findings, sample sizes and limitations.
 
 If the reference files are not available (for example, when this skill was pasted into a chat on its own), rely on the guidance in this skill.
+
+---
+
+by [RadarPost.ai](https://radarpost.ai)

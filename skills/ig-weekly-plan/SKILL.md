@@ -42,11 +42,9 @@ Adapted from `ig-plan` in Jakeschincariol/instagram-agent-skill (MIT, Copyright 
 
 ## Format mix
 
-- In the first four categories, median engagement ratios were close: Reels 0.98x (2,474
-  posts, 121 accounts), carousels 1.03x (1,669 posts, 122 accounts), single images 1.00x
-  (544 posts, 97 accounts). Reels reached 2x somewhat more often (25.7% vs 21.6% for
+- In the first four categories, median engagement ratios were close: Reels 0.98x (2,471 posts, 120 accounts), carousels 1.03x (1,667 posts, 120 accounts), single images 1.00x (543 posts, 96 accounts). Reels reached 2x somewhat more often (25.7% vs 21.6% for
   carousels and 23.4% for single images). [evidence: first four categories, within-account]
-- In the five new categories, carousels scored 1.07x (913 posts), Reels 1.00x (1,909 posts)
+- In the five new categories, carousels scored 1.07x (913 posts), Reels 1.00x (1,908 posts)
   and single images 0.85x (466 posts). Reels reached 5x more often: 10.1% vs 5.6% for
   carousels and 5.8% for single images. [evidence: 76 Instagram accounts]
 - Choose the format mix from the user's own history, keeping Reels in the mix for breakout
@@ -140,3 +138,7 @@ This skill writes a plan. It does not schedule or post anything.
 See `../../references/evidence-2026.md` for the 2026 findings, sample sizes and limitations.
 
 If the reference files are not available (for example, when this skill was pasted into a chat on its own), skip the category note and rely on the guidance in this skill.
+
+---
+
+by [RadarPost.ai](https://radarpost.ai)

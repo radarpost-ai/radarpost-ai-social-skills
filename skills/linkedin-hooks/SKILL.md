@@ -48,10 +48,10 @@ allowed when they are genuine. [heuristic]
   36 accounts) and consumer apps (0.87x, 49 posts, 15 accounts). AI/indie founders: 0.98x
   (26 posts, 6 accounts, **weak: small sample**). Allow genuine questions, but do not use a
   question as the default hook. [evidence: first four categories, within-account]
-- B2B SaaS launch openings scored 1.36x on LinkedIn (81 posts, 28 accounts). Consumer apps'
-  founder or team story openings scored 1.33x on LinkedIn (53 posts, 20 accounts); founder stories were lower in the other three of the first four categories: B2B SaaS 1.00x (113 posts, 34 accounts), AI/indie founders 0.94x (69 posts, 12 accounts), DTC 0.87x (29 posts, 11 accounts, **weak: small sample**). [evidence: first four
+- B2B SaaS launch openings scored 1.38x on LinkedIn (81 posts, 28 accounts). Consumer apps'
+  founder or team story openings scored 1.33x on LinkedIn (53 posts, 20 accounts); founder stories were lower in the other three of the first four categories: B2B SaaS 0.99x (112 posts, 33 accounts), AI/indie founders 0.94x (69 posts, 12 accounts), DTC 0.87x (28 posts, 11 accounts, **weak: small sample**). [evidence: first four
   categories, within-account]
-- In the five new categories, question openings on X scored 1.23x (55 posts, 22 accounts).
+- In the five new categories, question openings on X scored 1.21x (54 posts, 21 accounts).
   **Weak for LinkedIn:** this was measured on a different channel.
 - Hook labels in this research come from simple rules on the first line. Prefer the author's
   own results.
@@ -117,3 +117,7 @@ Use `../../references/category-notes.md` for one line of category context when k
 See `../../references/evidence-2026.md` for the 2026 findings, sample sizes and limitations.
 
 If the reference files are not available (for example, when this skill was pasted into a chat on its own), skip the category note and rely on the guidance in this skill.
+
+---
+
+by [RadarPost.ai](https://radarpost.ai)

@@ -53,9 +53,7 @@ A post that offers something specific in exchange for a comment keyword, for exa
 Instagram comment prompts, within each account [evidence]:
 - B2B SaaS: 1.00x (84 posts, 18 accounts).
 - Consumer apps: 1.18x (74 posts, 19 accounts).
-- E-commerce/DTC: 3.02x (54 posts, 20 accounts). Giveaways alone scored 6.7x (26 posts,
-  15 accounts, **weak: small sample**); other comment prompts scored 1.37x (28 posts,
-  12 accounts, **weak: small sample**).
+- E-commerce/DTC: 3.02x (54 posts, 20 accounts). Comment prompts mentioning a giveaway scored 7.04x (23 posts, 13 accounts, **weak: small sample**); other comment prompts scored 1.33x (31 posts, 14 accounts).
 - AI/indie founders: 2.08x (12 posts, 3 accounts, **weak: small sample**).
 - Five new categories: comment-to-DM posts scored 0.83x (280 posts, 33 accounts).
 
@@ -155,3 +153,7 @@ This skill writes the post and messages. It does not post or send anything.
 See `../../references/evidence-2026.md` for the 2026 findings, sample sizes and limitations.
 
 If the reference files are not available (for example, when this skill was pasted into a chat on its own), skip the category note and rely on the guidance in this skill.
+
+---
+
+by [RadarPost.ai](https://radarpost.ai)
