@@ -2,6 +2,12 @@
 
 Changes to RadarPost AI Social Skills, by [RadarPost.ai](https://radarpost.ai). The log is reviewed each week, and a new entry is added when the contents change.
 
+## 2026-12-31 — 2026.12.31-4
+
+### Added
+
+- A full example post for each of the 112 templates and hooks: real posts linked to their originals, or samples labelled as written by RadarPost.
+
 ## 2026-12-31 — 2026.12.31-3
 
 ### Added

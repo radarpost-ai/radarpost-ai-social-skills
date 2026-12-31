@@ -56,7 +56,11 @@
       "type": "format",
       "title": "Carousel for steady engagement",
       "why": "Splits a process into steps that readers can swipe through.",
-      "exampleClean": "Slide 1: Meal prep in 20 minutes. Slides 2–5: one step each."
+      "exampleClean": "Slide 1: Meal prep in 20 minutes. Slides 2–5: one step each.",
+      "example_post": "Slide 1: One sheet pan, a week of lunches. Save this for Sunday.\nSlide 2: Toss 2 pounds of chicken thighs, 4 chopped sweet potatoes and 2 red onions in olive oil, salt and smoked paprika.\nSlide 3: Spread everything on a sheet pan and roast at 425°F for 35 minutes.\nSlide 4: Add a bag of green beans for the last 15 minutes so they stay a little crisp.\nSlide 5: Divide into containers. Mix plain yogurt with lemon juice and garlic for the sauce.\n\nCaption: This is the meal prep I make when I know the week is going to be busy. It tastes just as good cold.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "instagram-02",
@@ -64,7 +68,11 @@
       "type": "format",
       "title": "Reels for breakout reach",
       "why": "Gives more chances of a post far exceeding the account's usual engagement.",
-      "exampleClean": "A 15-second clip of the Sunday meal prep."
+      "exampleClean": "A 15-second clip of the Sunday meal prep.",
+      "example_post": "0–3 sec\nOn screen: The $20 fix for a wobbly chair\nScene: A woodworker pushes a café chair and it rocks across the floor.\nSay: \"Don't throw this chair out. Watch.\"\n\n3–12 sec\nOn screen: Take the leg apart\nScene: Close-up of the loose leg coming out of the seat.\nSay: \"The glue dried out. Scrape off what's left on both sides.\"\n\n12–22 sec\nOn screen: Reglue and clamp\nScene: Brushing on wood glue, tapping the leg back in, tightening a clamp.\nSay: \"A little wood glue, put it back together, and clamp it overnight.\"\n\n22–28 sec\nOn screen: Good as new\nScene: The woodworker sits down and leans back. The chair doesn't move.\nSay: \"This chair has another ten years in it.\"\n\nCaption: We repaired 40 chairs like this for a café downtown last spring.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "instagram-03",
@@ -72,7 +80,11 @@
       "type": "hook",
       "title": "Giveaway announcement",
       "why": "A prize prompts likes and comments; comments themselves count as engagement.",
-      "exampleClean": "Our biggest giveaway yet: one year of free meal plans, drawn Sunday."
+      "exampleClean": "Our biggest giveaway yet: one year of free meal plans, drawn Sunday.",
+      "example_post": "My biggest giveaway ever? I bought 100 cars and this Sunday I’ll be live on @whatnot giving them to you for free!\n\nCome join the stream Sunday at 2pm ET, link in bio :)",
+      "example_kind": "real",
+      "example_url": "https://www.instagram.com/p/DgQ999Mi7Xm/",
+      "example_author": "@whatnot"
     },
     {
       "id": "instagram-04",
@@ -80,7 +92,11 @@
       "type": "format",
       "title": "Before-and-after for local services",
       "why": "Makes the result of the work immediately visible.",
-      "exampleClean": "Left: the faded deck. Right: the same deck after refinishing."
+      "exampleClean": "Left: the faded deck. Right: the same deck after refinishing.",
+      "example_post": "Slide 1: Before. This driveway hadn't been cleaned in ten years.\nSlide 2: After. One afternoon of pressure washing.\n\nCaption: You can't tell from the first photo, but there's nice concrete under all that moss. We washed this driveway and front walk in Oak Park yesterday.\n\nWe also do patios, decks and house siding. Send us a photo of yours and we'll give you a price.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "instagram-05",
@@ -88,7 +104,11 @@
       "type": "format",
       "title": "Multi-angle carousel for local and home services",
       "why": "Shows more of a job than a single photo can.",
-      "exampleClean": "The finished kitchen: wide shot, counter detail, hardware close-up."
+      "exampleClean": "The finished kitchen: wide shot, counter detail, hardware close-up.",
+      "example_post": "Slide 1: The finished kitchen, seen from the dining room.\nSlide 2: The island. White oak cabinets with deep drawers for pots and pans.\nSlide 3: Above the stove, handmade tile runs all the way to the ceiling.\nSlide 4: The pantry we built into the space under the stairs.\nSlide 5: Pull-out trash and recycling bins next to the sink. Our favorite detail on every job.\n\nCaption: A full kitchen remodel in Lakeview, six weeks from demolition to the first dinner. Which detail would you want in your kitchen?",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "instagram-06",
@@ -96,7 +116,11 @@
       "type": "format",
       "title": "Single product image for e-commerce",
       "why": "Matches the format with the highest median for e-commerce accounts.",
-      "exampleClean": "A single jar of overnight oats on a clean background."
+      "exampleClean": "A single jar of overnight oats on a clean background.",
+      "example_post": "Brownie batter fans, this one’s for you. Introducing our Limited Batch Brownie Batter Coffee Creamer. Gooey, rich, and chocolaty. Made with only natural ingredients for the ultimate fudgy brownie lover.\n\nFind it on shelves near you soon 🤎",
+      "example_kind": "real",
+      "example_url": "https://www.instagram.com/p/DhGdMUHRRTE/",
+      "example_author": "@chobani"
     },
     {
       "id": "instagram-07",
@@ -104,7 +128,11 @@
       "type": "hook",
       "title": "Personal story opening",
       "why": "Places the product inside a specific everyday situation.",
-      "exampleClean": "We're moving this weekend, so breakfast had to be quick and high protein."
+      "exampleClean": "We're moving this weekend, so breakfast had to be quick and high protein.",
+      "example_post": "Photo: A handwritten list of guest names beside a stack of folded napkins.\n\nCaption: My sister asked me to host Thanksgiving for 20 people this year, and I realized I didn't own enough chairs. So I borrowed every folding chair from the community center and made a seating plan on the back of an envelope.\n\nIt went so well that she asked me to host the next one too. If you're the one who always ends up hosting, save this as a reminder: borrow the chairs early.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "instagram-08",
@@ -112,7 +140,11 @@
       "type": "hook",
       "title": "Specific numbers for a quick routine",
       "why": "States the result and how little effort it takes.",
-      "exampleClean": "Breakfast, solved for the week: 5 jars, 20 minutes."
+      "exampleClean": "Breakfast, solved for the week: 5 jars, 20 minutes.",
+      "example_post": "Slide 1: Weeknight dinner, solved. 20 minutes, 5 ingredients, 4 servings.\nSlide 2: Cook 12 ounces of pasta and save a cup of the pasta water.\nSlide 3: Toss 2 cups of cherry tomatoes into a hot pan with olive oil.\nSlide 4: Add the pasta, a handful of spinach, and some parmesan.\nSlide 5: Stir in a splash of pasta water until it turns into a sauce.\n\nCaption: This is what I make on days when practice runs late.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "instagram-09",
@@ -120,7 +152,11 @@
       "type": "hook",
       "title": "Niche humor",
       "why": "Uses a joke that a specific community recognizes and can pass along.",
-      "exampleClean": "Meal prep influencers on Sunday vs. me on Wednesday."
+      "exampleClean": "Meal prep influencers on Sunday vs. me on Wednesday.",
+      "example_post": "HR didn’t come to play this Christmas. 😭\n\n#corporatehumor #workmemes #officehumor",
+      "example_kind": "real",
+      "example_url": "https://www.instagram.com/p/DhTKsf6oSbj/",
+      "example_author": "@clickup"
     },
     {
       "id": "instagram-10",
@@ -128,7 +164,11 @@
       "type": "hook",
       "title": "Surprising demonstration",
       "why": "Combines two unexpected things and offers a resource for people who want to try it.",
-      "exampleClean": "People are meal prepping a whole week in one pan. Comment “pan” and I'll send the plan."
+      "exampleClean": "People are meal prepping a whole week in one pan. Comment “pan” and I'll send the plan.",
+      "example_post": "People are connecting Claude to their 1994 Jeeps. Comment “jeep”, follow me and I’ll send you the GitHub repo.",
+      "example_kind": "real",
+      "example_url": "https://www.instagram.com/p/DgLjKMqtOkG/",
+      "example_author": "@gregisenberg"
     },
     {
       "id": "instagram-11",
@@ -136,7 +176,11 @@
       "type": "hook",
       "title": "Unexpected combination",
       "why": "Puts a familiar object into an unfamiliar setting to create curiosity.",
-      "exampleClean": "Overnight oats, but it's 1885."
+      "exampleClean": "Overnight oats, but it's 1885.",
+      "example_post": "Tesla Cybertruck, but in 1885 🤠\n\nI turned the Wild West into a cinematic Tesla commercial with just one single prompt using @emergentlabs Video Agent\n\nCreate your first AI video for FREE and win upto $25,000 in prize money\n\nHere’s how to enter:\n- Join Emergent AI Video Fest\n- Create videos from scratch or explore 300+ templates\n- Share your video on social media handle\n\nComment “Emergent” and I’ll send you the link\n\n#EmergentVideoAgent #Contest",
+      "example_kind": "real",
+      "example_url": "https://www.instagram.com/p/Dg-gphihs3X/",
+      "example_author": "@emergentlabs"
     },
     {
       "id": "instagram-12",
@@ -144,7 +188,11 @@
       "type": "hook",
       "title": "Story-led personal announcement",
       "why": "Leads with an unusual event and promises the explanation.",
-      "exampleClean": "I meal prepped for 30 days straight. Here's what happened."
+      "exampleClean": "I meal prepped for 30 days straight. Here's what happened.",
+      "example_post": "I was paid $112,000 to race in Hyrox Izmir. Here’s the story. Thanks for the warm welcome @hyroxturk and for making such a beautiful sport @hyroxworld. My bidding site: https://hyrox.marclou.com #hyroxworld #hyrox",
+      "example_kind": "real",
+      "example_url": "https://www.instagram.com/p/DdlnxiHNCnr/",
+      "example_author": "@marclouvion"
     },
     {
       "id": "instagram-13",
@@ -152,7 +200,11 @@
       "type": "hook",
       "title": "Playful everyday anecdote",
       "why": "Shows the product through a light personal story rather than a product description.",
-      "exampleClean": "My roommate ate all five jars of my meal prep. All of them."
+      "exampleClean": "My roommate ate all five jars of my meal prep. All of them.",
+      "example_post": "Photo: A cat sleeping inside an empty cardboard box at a stationery shop.\n\nCaption: We bought the shop cat a very nice bed last month. She's spent the whole week sleeping in the box it came in.\n\nThe bed is still empty by the window. Anyone know a cat with better taste in furniture?",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "instagram-14",
@@ -160,7 +212,11 @@
       "type": "format",
       "title": "Creator styling or outfit walkthrough",
       "why": "Shows products being chosen and worn in a seasonal situation.",
-      "exampleClean": "A stylist picks a holiday outfit from one brand."
+      "exampleClean": "A stylist picks a holiday outfit from one brand.",
+      "example_post": "0–4 sec\nOn screen: My brother picks my outfit for the fall market\nScene: A creator stands in front of an open closet while her brother pulls out a brown jacket.\n\n4–12 sec\nOn screen: First pick: the corduroy jacket\nScene: She puts on the jacket over a cream sweater.\n\n12–20 sec\nOn screen: Second pick: dark jeans and boots\nScene: Cut to her lacing up brown boots.\n\n20–26 sec\nOn screen: Final look\nScene: She turns around in front of a mirror.\nSay: \"Okay, I'll admit it. He did a good job.\"\n\nCaption: I usually dress myself, but I might hand this job over for the winter market too.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "instagram-15",
@@ -168,7 +224,11 @@
       "type": "hook",
       "title": "Product upgrade in a recipe",
       "why": "Introduces the product through a finished result that viewers can see.",
-      "exampleClean": "This hummus just got a major upgrade with roasted garlic."
+      "exampleClean": "This hummus just got a major upgrade with roasted garlic.",
+      "example_post": "Photo: A bowl of tomato soup topped with crispy chili onions.\n\nCaption: Smooth, tangy and a lot more interesting, this tomato soup gets a crunchy topping with our crispy chili onions.\n\nWhat you need:\n- 2 cans of crushed tomatoes\n- 1 small yellow onion, chopped\n- 2 cloves garlic\n- 1 cup vegetable broth\n- A jar of our crispy chili onions\n\nCook the onion and garlic in a little olive oil until soft. Add the tomatoes and broth, simmer for 20 minutes, then blend. Sprinkle the crispy chili onions on top just before serving.\n\n#TomatoSoup #SoupSeason #PantryRecipes",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "instagram-16",
@@ -176,7 +236,11 @@
       "type": "hook",
       "title": "Practical warning",
       "why": "Connects a small action now with avoiding a larger problem later.",
-      "exampleClean": "Twenty minutes of meal prep now saves five rushed mornings later."
+      "exampleClean": "Twenty minutes of meal prep now saves five rushed mornings later.",
+      "example_post": "#DidYouKnow heating problems often show up when your system starts working again after months off?\n\nDusty smells, strange noises, weak airflow, or uneven heating can all be signs your system needs attention.\n\nSmiley says don’t wait for a chilly surprise. 😊 Schedule heating service with R.S. Andrews.\n\n#Heating #HeatingServices #RSAndrews #HomeTips",
+      "example_kind": "real",
+      "example_url": "https://www.instagram.com/p/Deh3KtXlxie/",
+      "example_author": "@rsandrewsatl"
     },
     {
       "id": "instagram-17",
@@ -184,7 +248,11 @@
       "type": "format",
       "title": "Comment for a specific resource",
       "why": "Offers a concrete resource in exchange for a comment; results vary widely by category.",
-      "exampleClean": "Comment “jars” to get the full meal prep plan."
+      "exampleClean": "Comment “jars” to get the full meal prep plan.",
+      "example_post": "learn how to dj, guitar hero-style\n\ncomment “dj” so we can send you deck hero!\n\nand tag that friend who just told you “yeah i’m starting to dj” (aka basically everyone in your life)",
+      "example_kind": "real",
+      "example_url": "https://www.instagram.com/p/DgJElE9M7AD/",
+      "example_author": "@lovable.dev"
     },
     {
       "id": "instagram-18",
@@ -192,7 +260,11 @@
       "type": "format",
       "title": "Cross-post a proven creator Reel",
       "why": "Reuses a tested video without filming a separate version.",
-      "exampleClean": "The top TikTok meal prep clip, posted as a Reel."
+      "exampleClean": "The top TikTok meal prep clip, posted as a Reel.",
+      "example_post": "0–3 sec\nOn screen: Packing 100 orders before lunch\nScene: Time-lapse of a candle maker lining up jars on a long table.\nSay: (no dialogue, music only)\n\n3–10 sec\nOn screen: Every candle gets a handwritten note\nScene: Close-up of the maker writing a name on a card and tucking it into the box.\n\n10–18 sec\nOn screen: The holiday rush at our studio\nScene: Pull back to show stacks of sealed boxes, then the maker drops into a chair and laughs.\n\nCaption: Every order this week has a little handwritten note inside. Holiday orders close December 10. #handmade #candlemaking",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "instagram-19",
@@ -200,7 +272,11 @@
       "type": "format",
       "title": "Creator carousel",
       "why": "Gives readers several slides of information to work through.",
-      "exampleClean": "A creator's carousel on planning a week of content."
+      "exampleClean": "A creator's carousel on planning a week of content.",
+      "example_post": "Slide 1: How I plan a month of podcast episodes in one afternoon\nSlide 2: Open one doc with every question listeners sent me that month.\nSlide 3: Group similar questions. Each group becomes one episode.\nSlide 4: For each episode, write one sentence: what will the listener be able to do afterward?\nSlide 5: Pick the guest by looking for someone I've already had a great private conversation with.\nSlide 6: Record all four episodes on the same day, with a 20-minute break between each.\nSlide 7: Keep the doc going all month, so next month starts half done.\n\nCaption: I used to plan every episode the night before recording. Batching gave me my evenings back.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "instagram-20",
@@ -208,7 +284,11 @@
       "type": "hook",
       "title": "Short statement on the first carousel slide",
       "why": "Tells readers quickly what the carousel contains.",
-      "exampleClean": "Five breakfasts. Twenty minutes. One pan."
+      "exampleClean": "Five breakfasts. Twenty minutes. One pan.",
+      "example_post": "Slide 1: Five things to pack for every road trip\nSlide 2: A cooler bag. Gas station snacks get old by hour three.\nSlide 3: Downloaded playlists and maps for places with no signal.\nSlide 4: A small first-aid kit and a phone charger for every seat.\nSlide 5: A trash bag clipped to the back of the seat.\nSlide 6: A change of socks. You'll thank yourself eventually.\n\nCaption: Save this before your next trip, and add what you always bring in the comments.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "instagram-21",
@@ -216,7 +296,11 @@
       "type": "format",
       "title": "Relevant topic hashtags",
       "why": "Labels the topic; the measured difference is small and doesn't prove hashtags caused it.",
-      "exampleClean": "#mealprep #highprotein #breakfastideas"
+      "exampleClean": "#mealprep #highprotein #breakfastideas",
+      "example_post": "Photo: A tray of fresh cinnamon rolls being pulled out of the oven.\n\nCaption: Our Saturday cinnamon rolls are out at 7 AM. We make 120 of them, and last week they were gone before 10. If you want a whole box, call us on Friday and we'll set one aside.\n\n#CinnamonRolls #NeighborhoodBakery #WeekendBreakfast #FreshBaked",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "x-01",
@@ -224,7 +308,11 @@
       "type": "hook",
       "title": "Direct launch announcement",
       "why": "Tells readers immediately what is new.",
-      "exampleClean": "Introducing instant scheduling: type a prompt, get a week of posts."
+      "exampleClean": "Introducing instant scheduling: type a prompt, get a week of posts.",
+      "example_post": "Introducing Gift Studio.\n\nThis year, make them a gift instead of buying one.\n\nAnswer a few questions about someone you love. Create a one-of-a-kind app just for them, wrap it, and send it.",
+      "example_kind": "real",
+      "example_url": "https://x.com/Lovable/status/2132499586174669194",
+      "example_author": "@Lovable"
     },
     {
       "id": "x-02",
@@ -232,7 +320,11 @@
       "type": "format",
       "title": "Short standalone text post",
       "why": "Lets the idea stand on its own; link posts and quote posts did worse.",
-      "exampleClean": "Most onboarding flows fail because they explain the product before showing it."
+      "exampleClean": "Most onboarding flows fail because they explain the product before showing it.",
+      "example_post": "Next big thing is to enhance AI collaboration, not delegation.\n\nDesigned with AI, not designed by AI.\n\nFaster feedback loop is super satisfying!",
+      "example_kind": "real",
+      "example_url": "https://x.com/tdinh_me/status/2134557259560857827",
+      "example_author": "@tdinh_me"
     },
     {
       "id": "x-03",
@@ -240,7 +332,11 @@
       "type": "format",
       "title": "Original video",
       "why": "Videos made up a larger share of breakout posts than of all X posts during the holidays.",
-      "exampleClean": "A 30-second screen recording of a post going from idea to scheduled."
+      "exampleClean": "A 30-second screen recording of a post going from idea to scheduled.",
+      "example_post": "You can now build native mobile apps with Lovable.\n\nConvert an existing web app or start a new one. Lovable prepares your listing, checks against app store guidelines, and helps you iterate to get it approved.",
+      "example_kind": "real",
+      "example_url": "https://x.com/Lovable/status/2133564132884713865",
+      "example_author": "@Lovable"
     },
     {
       "id": "x-04",
@@ -248,7 +344,11 @@
       "type": "hook",
       "title": "Offer a reusable resource",
       "why": "Gives readers something they can save and use.",
-      "exampleClean": "Steal this: our hook checklist for product launches."
+      "exampleClean": "Steal this: our hook checklist for product launches.",
+      "example_post": "Steal this. We open-sourced a hook-steal skill that watches top accounts in your space and builds a library of short-form formats worth shooting.\n\nDrop it into Claude Code or whatever agent you use, then say...\n\n\"Read this file. Watch these 3 to 6 Instagram accounts, pull their last 25 posts each, classify every post as STEAL, WATCH or SKIP, and refresh our hook shelf with templates and 3 filled examples for our topics.\"\n\n…",
+      "example_kind": "real",
+      "example_url": "https://x.com/ericosiu/status/2135495606747459923",
+      "example_author": "@ericosiu"
     },
     {
       "id": "x-05",
@@ -256,7 +356,11 @@
       "type": "hook",
       "title": "What I'd do if starting over",
       "why": "Frames advice as a concrete situation with constraints.",
-      "exampleClean": "If I had to book 20 meetings in 30 days with no budget, here's what I'd do:"
+      "exampleClean": "If I had to book 20 meetings in 30 days with no budget, here's what I'd do:",
+      "example_post": "If I had to start marketing a business tomorrow with a $0 software budget, these are the tools I’d use.\n\nI could see what my competitors are advertising, find out what customers are searching for, identify SEO opportunities and see where visitors are dropping off my website.\n\nAll without paying for a subscription.\n\nI put together 30 tools across six marketing categories that you can start using for free.",
+      "example_kind": "real",
+      "example_url": "https://x.com/neilpatel/status/2137322651018273086",
+      "example_author": "@neilpatel"
     },
     {
       "id": "x-06",
@@ -264,7 +368,11 @@
       "type": "hook",
       "title": "Lead with a research finding",
       "why": "Offers a finding grounded in observed data.",
-      "exampleClean": "We looked at 500 onboarding flows. The ones that activated users did one thing."
+      "exampleClean": "We looked at 500 onboarding flows. The ones that activated users did one thing.",
+      "example_post": "We analyzed 500+ sites to benchmark GA4 engagement rate by industry.\n\nThe median was 51%, with e-commerce and retail leading the way.\n\nIf your rate sits below your industry's median, the answer may not be more content. It may be matching what you publish to the traffic's intent.",
+      "example_kind": "real",
+      "example_url": "https://x.com/siegemedia/status/2093067928979538037",
+      "example_author": "@siegemedia"
     },
     {
       "id": "x-07",
@@ -272,7 +380,11 @@
       "type": "hook",
       "title": "Call out a specific audience",
       "why": "Tells a defined group that the post is for them.",
-      "exampleClean": "PSA to anyone rebuilding onboarding:"
+      "exampleClean": "PSA to anyone rebuilding onboarding:",
+      "example_post": "Founders: Have a standard 'going dark' sequence:\n\n1. Friendly check-in\n2. Share new case study/ROI data\n3. Direct 'still interested?' ask\n4. Break up email\n\nDon't let deals die from neglect.",
+      "example_kind": "real",
+      "example_url": "https://x.com/Kazanjy/status/2127162714120126515",
+      "example_author": "@Kazanjy"
     },
     {
       "id": "x-08",
@@ -280,7 +392,11 @@
       "type": "format",
       "title": "Screenshot proof",
       "why": "Provides visible evidence and a reference readers can save.",
-      "exampleClean": "Activation doubled after we cut four steps. Screenshot of the chart attached."
+      "exampleClean": "Activation doubled after we cut four steps. Screenshot of the chart attached.",
+      "example_post": "You are not thinking big enough with your AEO/SEO asks.\n\nMost teams ask AI to write SEO posts faster.\n\nToo small.\n\nAsk your bots for the AEO work no human team could ever staff.\n\nBe unreasonable.\n\nCheck 5,000 buyer questions across 6 AI models. Every day.\n\nAsk the same question 100 ways: 10 personas, 4 regions, real buyer wording.\n\nLog every citation a competitor earns, and diff who got cited and who vanished each morning.\n\nAudit what each model believes about you vs rivals, then fix the gaps.\n\nPlant canary facts and watch which ones AI picks up and spreads.\n\n…",
+      "example_kind": "real",
+      "example_url": "https://x.com/ericosiu/status/2126371390928642249",
+      "example_author": "@ericosiu"
     },
     {
       "id": "x-09",
@@ -288,7 +404,11 @@
       "type": "format",
       "title": "Very short post",
       "why": "Keeps a single idea quick to read.",
-      "exampleClean": "Shorter onboarding, more activated users."
+      "exampleClean": "Shorter onboarding, more activated users.",
+      "example_post": "A lot of founders are using AI to get even better at avoiding distribution.",
+      "example_kind": "real",
+      "example_url": "https://x.com/hnshah/status/2137976190799401019",
+      "example_author": "@hnshah"
     },
     {
       "id": "x-10",
@@ -296,7 +416,11 @@
       "type": "hook",
       "title": "Opening question",
       "why": "Starts the post with something the reader may want answered; X studies disagree on this hook.",
-      "exampleClean": "What's the one onboarding step your users always skip?"
+      "exampleClean": "What's the one onboarding step your users always skip?",
+      "example_post": "Is the SaaSpocalypse real?\n\nI looked at 9,700+ startups on TrustMRR. They made $341M in the last 12 months, verified by Stripe and other payment providers.\n\n🔻 Monthly churn, same 352 startups:\n\n- Dec 2025: 10.6%\n- Dec 2026: 10.5%\n\n🌱 Startups growing 3 months after joining (2,187 startups):\n\n- Joined Nov–Feb: 37%\n- Joined Mar–Jul: 39%\n\n(data mostly medium-small SaaS, AI tools and mobile apps)",
+      "example_kind": "real",
+      "example_url": "https://x.com/marclou/status/2136426995223580856",
+      "example_author": "@marclou"
     },
     {
       "id": "linkedin-01",
@@ -304,7 +428,11 @@
       "type": "format",
       "title": "Single relevant image",
       "why": "Pairs the written point with one visual.",
-      "exampleClean": "The 2026 onboarding playbook is here. One page, every step we cut."
+      "exampleClean": "The 2026 onboarding playbook is here. One page, every step we cut.",
+      "example_post": "The Company Brain Playbook 2026 is here.\n\nHow to put 1 brain in your team chat that every person and every AI on your team works from.\n\nI'm giving it away for free.\n\nIncluding the part where a new hire asks it how you price a deal and gets the answer your best person would give.\n\nIt's the setup I'd hand a CEO on day 1, built from how we run Single Grain's own brain and bots in Slack.\n\nWhat's inside:\n\n1/ Why your team's AI keeps giving different answers\nEach person's AI only knows what that person told it, so the same question gets 3 different answers.\n\n2/ Where the brain reads from\nYour CRM, your recorded sales calls, your docs and your analytics, connected once.\n\n3/ Putting it in Slack\nYour team asks it questions where they already talk.\n\n…",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/ericosiu_the-company-brain-playbook-2026-is-here-activity-7525240924726087681-f68v",
+      "example_author": "@ericosiu"
     },
     {
       "id": "linkedin-02",
@@ -312,7 +440,11 @@
       "type": "hook",
       "title": "First-person or recent story",
       "why": "Starts with a personal, recent situation.",
-      "exampleClean": "Yesterday we deleted four onboarding screens. Sign-ups finished setup twice as often."
+      "exampleClean": "Yesterday we deleted four onboarding screens. Sign-ups finished setup twice as often.",
+      "example_post": "Last week, I shared a demo of an app I built to make assembling IKEA furniture easier. It ended up getting 12k likes & 1M+ impressions on X & LinkedIn.\n\nToday, I'm officially launching it: Introducing Bygga! 🎉\n\nBygga walks you through assembling IKEA furniture step by step, with interactive 3D visuals and voice instructions.\n\nJust search for your IKEA product, and it'll guide you through the entire assembly process, including which parts, screws, and tools you need for each step.\n\n100% free, open source, and powered by Together AI.\n\nTry it out (link in comments 👇)\n#ai",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/nutlope_ai-activity-7520949763140153345-S2qN",
+      "example_author": "@nutlope"
     },
     {
       "id": "linkedin-03",
@@ -320,7 +452,11 @@
       "type": "hook",
       "title": "Launch announcement",
       "why": "Makes the news clear before the post is expanded.",
-      "exampleClean": "New: schedule a week of posts from one prompt."
+      "exampleClean": "New: schedule a week of posts from one prompt.",
+      "example_post": "Introducing Lovable’s App Studio: a pop-up store where you don’t buy software. You make it yourself.\n\nOn December 2, join us at Ponce City Market in Atlanta.\n\nWalk in with an idea for your business, your community, or someone you care about. Walk out with real software that only you could have made.\n\nEvent details: makeityourself.app",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/lovable-dev_introducing-lovables-app-studio-a-pop-up-activity-7529545150734331904-oL2W",
+      "example_author": "@lovable-dev"
     },
     {
       "id": "linkedin-04",
@@ -328,7 +464,11 @@
       "type": "hook",
       "title": "Company milestone with a comparison",
       "why": "Adds context that shows how the result changed over time.",
-      "exampleClean": "We just passed 10,000 customers. The first 5,000 took three years. The next 5,000 took seven months."
+      "exampleClean": "We just passed 10,000 customers. The first 5,000 took three years. The next 5,000 took seven months.",
+      "example_post": "We just hit $100M ARR\n\n$1M to $50M took us 3 years and 10 months. $50M to $100M took just 7 months\n\nTo the 15,000+ of you who pay us, thank you\n\nTo the 500,000+ teams who use PostHog for free, thanks for being part of our journey too\n\nHere's what we're building for you next:\n\n- A new, cleaner UI\n\n- A mobile app\n\n- Rebuilt PostHog AI\n\n- MCP Analytics\n\n- Fully-managed Warehouse\n\n- We're also making great progress on model research, and plan to release a research paper about this work soon\n\n- A new venture: Gradiated",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/posthog_we-just-hit-100m-arr-1m-to-50m-took-us-activity-7538288881507577856-Oq5x",
+      "example_author": "@posthog"
     },
     {
       "id": "linkedin-05",
@@ -336,7 +476,11 @@
       "type": "hook",
       "title": "Personal plea followed by steps",
       "why": "Combines a strong personal opinion with a promise of practical steps.",
-      "exampleClean": "I'm begging you to block two hours a week with no meetings. Here's how I protect them:"
+      "exampleClean": "I'm begging you to block two hours a week with no meetings. Here's how I protect them:",
+      "example_post": "I am begging you to spend time away from screens to protect your ability to think.\n\nHere's how I do it:\n\n• Leave your phone at home as a default\n• Write 3 pages by hand every morning\n• Work out without headphones in\n• Plan your day by pen and paper\n• Read 10 pages of a physical book\n• Talk to people in real life throughout the day\n• Remove social media apps from your phone\n• Sit in silence for 10 minutes to destimulate\n• Think and make decisions without AI, then use AI to help you execute\n\nWith a clear mind, your creativity will skyrocket. And what should you do with those ideas?\n\nStart writing & publishing them on the internet.\n\nIf you're interested in that, click the link in my bio to join my upcoming 2-week \"Pillar Piece Method\" event to build your content strategy for 2027.",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/dickiebush_i-am-begging-you-to-spend-time-away-from-activity-7530624771449892864-EUQ_",
+      "example_author": "@dickiebush"
     },
     {
       "id": "linkedin-06",
@@ -344,7 +488,11 @@
       "type": "format",
       "title": "Multiple images",
       "why": "Was the second-highest common LinkedIn format by median.",
-      "exampleClean": "Four screenshots: the old setup flow, the drop-off chart, the new flow, the result."
+      "exampleClean": "Four screenshots: the old setup flow, the drop-off chart, the new flow, the result.",
+      "example_post": "Introducing Connection Assistant 2.0!\n\nNow know exactly what's ahead before you deplane, even if it's your first time at the airport, giving travelers all-new clarity in one of flying's most stressful moments. Connection Assistant now includes:\n\n🧭 Every step + its typical time\n🛂 Every checkpoint: customs, security, bag recheck\n🚊 Every train, tram, bus\n🌎 Every airport & airline\n 🪪 All tailored to your citizenship & seat class\n\nPlus, first-ever Gate Predictions! Another industry-first, to make you a stress-free travel pro.\n\n✨Get your gate before it's posted\n📆 Hours, days, or weeks in advance\n🙅🏻‍♂️ No more hovering around the board\n 🗺️ Map your connection days before\n\nAll now live in the app, and it works for Friends' Flights, too :)",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/flighty_introducing-connection-assistant-20-now-activity-7480319061524963330-S_Nn",
+      "example_author": "@flighty"
     },
     {
       "id": "linkedin-07",
@@ -352,7 +500,11 @@
       "type": "format",
       "title": "Show the app with a screenshot or demo",
       "why": "Lets readers see the product instead of reading only text or a link card.",
-      "exampleClean": "Here's the new calendar view, with every network in one week."
+      "exampleClean": "Here's the new calendar view, with every network in one week.",
+      "example_post": "News for readers: the #1 requested feature on Goodreads is here! 🎉\n\nHalf and quarter stars are now available. Give a book 4.5, 3.25, or a classic whole-star rating. Whatever your bookish heart desires! ⭐️⭐⭐⭐⭐\n\nTo try it out, go to any book page and start rating. Update your app to get started, and find full details here: https://lnkd.in/gzZAn_Wr",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/goodreads-com_news-for-readers-the-1-requested-feature-activity-7513047287778979840-hS4v",
+      "example_author": "@goodreads-com"
     },
     {
       "id": "linkedin-08",
@@ -360,7 +512,11 @@
       "type": "hook",
       "title": "Free resource for a comment",
       "why": "Generates comments by offering a resource; comments increase the engagement count.",
-      "exampleClean": "Comment “playbook” and I'll send our onboarding teardown."
+      "exampleClean": "Comment “playbook” and I'll send our onboarding teardown.",
+      "example_post": "I got 8.9 million views on one Short. The experiment brought in zero leads.\n\nI'd picked the wrong number. AI agents make that mistake more expensive, because they chase whatever number you give them.\n\nSo I wrote a 12-page field manual for the job I think fixes it: the Forward-Deployed Marketer. You sit with the customer, build the agents on their live data, and own one result.\n\nIt uses a real client, SmartRent, and our own systems:\n\n1. How SmartRent got 32.1% more demo requests from organic search\n2. How we call form leads in a median of 30 seconds\n3. The rules we use to keep, merge, or delete a page on singlegrain.com\n4. The prompts, the one-page agreement, the hard approval gates, and the 90-day plan\n5. The four things I ask when I'm hiring one\n\nComment \"unreasonable\" for our 43 unreasonable marketing plays.\n\nP.S. We're hiring Forward-Deployed Marketers. If that's you, DM me.\n\nfollow @ericosiu for more on AI, business, and marketing",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/ericosiu_fdm-field-manual-linkedin-pdf-activity-7542681454342832128-LDGo",
+      "example_author": "@ericosiu"
     },
     {
       "id": "linkedin-09",
@@ -368,7 +524,11 @@
       "type": "format",
       "title": "Tour or place walkthrough",
       "why": "Gives readers a concrete look at something they haven't seen.",
-      "exampleClean": "A walk through our new studio: the edit bay, the shoot wall, the kitchen where ideas start."
+      "exampleClean": "A walk through our new studio: the edit bay, the shoot wall, the kitchen where ideas start.",
+      "example_post": "Welcome to [solidcore] HQ💙\n\nJoin Olivia Escalante on this exclusive tour of our beloved HQ [community] - from the spaces where our teams collaborate every day, to the small details that make the space feel like home.\n\nWe would love for you to explore what it's like to build your career with us. Visit our careers page to see our open roles and take the first step toward joining the [team]: https://lnkd.in/eeBnWB8C\n\n#solidcore #WorkplaceCulture #community #FitnessCareers #StrongerForIT",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/solidcore_solidcore-workplaceculture-community-activity-7501383858001453056-nREp",
+      "example_author": "@solidcore"
     },
     {
       "id": "linkedin-10",
@@ -376,7 +536,11 @@
       "type": "format",
       "title": "Text post sharing a lesson",
       "why": "Worked relatively well for creators, coaches and educators, unlike most other LinkedIn categories.",
-      "exampleClean": "We cut onboarding from 6 steps to 2. Here's what we learned about removing friction."
+      "exampleClean": "We cut onboarding from 6 steps to 2. Here's what we learned about removing friction.",
+      "example_post": "As a founder, the best way to prepare for time off might be to take MORE time off.\n\nI asked Anna Reich (our integrator at Creator Science) what she'd do differently if we were preparing for my paternity leave all over again.\n\nShe said she'd make me take a weeklong vacation a few months BEFORE paternity leave.\n\nNo Slack. No email. Completely unreachable.\n\nIt's a great way to discover where your business still depends on you while you have plenty of time to do something about it.\n\nGood advice for any creator trying to build a business that can operate without them (even if you're not expecting a baby).",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/jayclouse_as-a-founder-the-best-way-to-prepare-for-activity-7544038743591010304-0Bhl",
+      "example_author": "@jayclouse"
     },
     {
       "id": "threads-01",
@@ -384,7 +548,11 @@
       "type": "hook",
       "title": "Ask one niche group for a one-word answer",
       "why": "Makes replying easy for a clearly named group.",
-      "exampleClean": "social media managers, describe your week in one word"
+      "exampleClean": "social media managers, describe your week in one word",
+      "example_post": "social media managers, describe your q4 in one word",
+      "example_kind": "real",
+      "example_url": "https://www.threads.com/@metricool/post/DecFY0yCABi",
+      "example_author": "@metricool"
     },
     {
       "id": "threads-02",
@@ -392,7 +560,11 @@
       "type": "hook",
       "title": "Relatable industry joke",
       "why": "Captures a shared frustration in a very short post.",
-      "exampleClean": "the algorithm: “we love authentic content”. my content calendar: 🙃"
+      "exampleClean": "the algorithm: “we love authentic content”. my content calendar: 🙃",
+      "example_post": "instagram \"we're pushing for long-form video\"\n\nsocial media managers: 😅🫣😶🙃",
+      "example_kind": "real",
+      "example_url": "https://www.threads.com/@metricool/post/De-CFzkmWiN",
+      "example_author": "@metricool"
     },
     {
       "id": "threads-03",
@@ -400,7 +572,11 @@
       "type": "format",
       "title": "Carousel",
       "why": "Gives readers more than one frame to engage with.",
-      "exampleClean": "Three slides: the weekly plan, the drafts, the scheduled week."
+      "exampleClean": "Three slides: the weekly plan, the drafts, the scheduled week.",
+      "example_post": "Slide 1: A customer came in for a trim. She left with a bob.\nSlide 2: We started by looking at how her hair grows at the back.\nSlide 3: Cutting it dry so we could see where it naturally falls.\nSlide 4: The finished bob, air-dried.\n\nCaption: She hadn't cut her hair past her shoulders in five years. The face she made when I spun the chair around is why I love this job.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "threads-04",
@@ -408,7 +584,11 @@
       "type": "hook",
       "title": "Ask for recommendations",
       "why": "Invites people to share a personal preference.",
-      "exampleClean": "there are good posts about launches, but what are the best posts about lessons learned?"
+      "exampleClean": "there are good posts about launches, but what are the best posts about lessons learned?",
+      "example_post": "there are some really good songs about love but what are the best songs about being a parent?",
+      "example_kind": "real",
+      "example_url": "https://www.threads.com/@jackfriks/post/Dgzy9XMFOX3",
+      "example_author": "@jackfriks"
     },
     {
       "id": "threads-05",
@@ -416,7 +596,11 @@
       "type": "hook",
       "title": "Personal anecdote",
       "why": "Opens with a specific personal experience.",
-      "exampleClean": "I once scheduled a month of posts in one afternoon. Here's what broke."
+      "exampleClean": "I once scheduled a month of posts in one afternoon. Here's what broke.",
+      "example_post": "I once went to a party at Paris Hilton’s house (I was a +1). There was free valet, food, and drinks. Food trucks were parked out front and waiters walked around offering trays to guests. Multiple open bars with good alcohol. Paris even made sure to do rounds and say hi to everyone. Anyway, it was fun, and it felt generous and appropriate.",
+      "example_kind": "real",
+      "example_url": "https://www.threads.com/@amandanat/post/Dgtm3-tny53",
+      "example_author": "@amandanat"
     },
     {
       "id": "threads-06",
@@ -424,7 +608,11 @@
       "type": "format",
       "title": "Share a practical guide",
       "why": "Lets readers get the information without leaving Threads.",
-      "exampleClean": "How I plan a week of posts in 30 minutes: 1. Pick three topics…"
+      "exampleClean": "How I plan a week of posts in 30 minutes: 1. Pick three topics…",
+      "example_post": "gpt-6.3 astra can watch video now, so here's a fun one for you:\n\n1. give it the 20 best performing videos in your niche\n2. have it break down the first 3 seconds of each\n3. ask what the top 5 have in common\n4. get 10 hooks in that format for your product\n\nfinding content format fit used to be weeks of scrolling",
+      "example_kind": "real",
+      "example_url": "https://www.threads.com/@gregisenberg/post/DhJPmtZgUcI",
+      "example_author": "@gregisenberg"
     },
     {
       "id": "threads-07",
@@ -432,7 +620,11 @@
       "type": "hook",
       "title": "Bold opinion",
       "why": "States a clear position that readers can agree or disagree with.",
-      "exampleClean": "Marketers can't be specialists anymore."
+      "exampleClean": "Marketers can't be specialists anymore.",
+      "example_post": "Marketers can’t be specialists anymore.\n\nEnter The Forward-Deployed Marketer.\n\nThe marketing generalist who builds and managed agents. The marketer with a business mind.\n\nAnd if that’s you, we’re hiring. DMs open.",
+      "example_kind": "real",
+      "example_url": "https://www.threads.com/@ericosiu/post/DheVs46CGCv",
+      "example_author": "@ericosiu"
     },
     {
       "id": "threads-08",
@@ -440,7 +632,11 @@
       "type": "format",
       "title": "Put the full idea in the main post",
       "why": "Keeps the reader in the conversation.",
-      "exampleClean": "The full planning routine in the post; the template link in the first reply."
+      "exampleClean": "The full planning routine in the post; the template link in the first reply.",
+      "example_post": "The simplest memory setup for an AI agent is 3 kinds of markdown files:\n\n1. Facts it reads on every run\n2. A logbook of what it did and when\n3. Lessons it learned from your corrections\n\nPut them in 1 folder. and that's most of what people mean when they say \"company brain\"",
+      "example_kind": "real",
+      "example_url": "https://www.threads.com/@gregisenberg/post/DhJHSN8G-wi",
+      "example_author": "@gregisenberg"
     },
     {
       "id": "threads-09",
@@ -448,7 +644,11 @@
       "type": "format",
       "title": "Planned multi-part thread",
       "why": "Spreads one idea across a connected conversation.",
-      "exampleClean": "Part 1: why weekly planning fails. Part 2: the 30-minute routine. Part 3: the template."
+      "exampleClean": "Part 1: why weekly planning fails. Part 2: the 30-minute routine. Part 3: the template.",
+      "example_post": "1/ I raised my coaching prices by 50% last year. Here's what happened, and what I'd tell anyone thinking about doing the same.\n\n2/ For the first month, bookings slowed down. I nearly switched back. The people who did book, though, showed up on time and did the work between sessions.\n\n3/ By month three I had fewer clients and was earning more. I also stopped taking calls on Friday afternoons.\n\n4/ If you're going to change your prices, tell existing clients early and give them time. Most of mine stayed. The ones who left were polite about it.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "tiktok-01",
@@ -456,7 +656,11 @@
       "type": "hook",
       "title": "Time-based curiosity",
       "why": "Creates curiosity about an answer the viewer hasn't heard yet.",
-      "exampleClean": "asking my cofounder questions I've never asked in 3 years (his answers surprised me)"
+      "exampleClean": "asking my cofounder questions I've never asked in 3 years (his answers surprised me)",
+      "example_post": "0–3 sec\nOn screen: asking my boss the questions I've had for 5 years\nScene: Two coworkers sitting across from each other in a break room.\nEmployee: \"Can I ask you something I've always wondered?\"\n\n3–12 sec\nOn screen: Question 1\nEmployee: \"Do you actually read all of my weekly reports?\"\nBoss: \"I read the last paragraph. That's where you put the important stuff.\"\n\n12–22 sec\nOn screen: Question 2\nEmployee: \"What made you promote me?\"\nBoss: \"You told me when a project was going to be late, before I had to ask.\"\n\n22–25 sec\nOn screen: Moving my summary to the top from now on\nScene: Employee stares at the camera.\n\nCaption: Managers, be honest. Do you read the whole report?",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "tiktok-02",
@@ -464,7 +668,11 @@
       "type": "hook",
       "title": "POV from a specific situation",
       "why": "Puts the viewer directly into a recognizable situation.",
-      "exampleClean": "POV: it's Sunday night and next week's posts are already scheduled"
+      "exampleClean": "POV: it's Sunday night and next week's posts are already scheduled",
+      "example_post": "0–4 sec\nOn screen: POV: you're a barista and the regulars walk in without saying a word\nScene: A customer enters the coffee shop and waves.\n\n4–12 sec\nOn screen: Large oat latte, extra hot\nScene: The barista starts making the drink before the customer reaches the counter.\n\n12–20 sec\nOn screen: They haven't ordered in 3 years\nScene: The barista hands over the cup. The customer taps their card and leaves.\n\n20–24 sec\nOn screen: See you tomorrow\nScene: The next customer walks in. The barista picks up a different cup.\n\nCaption: To our regulars: we know. We always know.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "tiktok-03",
@@ -472,7 +680,11 @@
       "type": "hook",
       "title": "Before-and-after relationship change",
       "why": "Names a familiar problem and signals that it improved.",
-      "exampleClean": "3 launches later and our content finally feels planned, not rushed"
+      "exampleClean": "3 launches later and our content finally feels planned, not rushed",
+      "example_post": "0–4 sec\nOn screen: 6 months of running later and I finally enjoy Saturday mornings\nScene: The creator lies in bed and turns off an alarm at 6 AM.\n\n4–12 sec\nOn screen: Before: dreading every run\nScene: Old clip of the creator walking up a small hill, out of breath, looking miserable.\n\n12–22 sec\nOn screen: Now: 5 miles with the dog\nScene: The creator jogs through a park with a dog, smiling, then stops to eat a pastry outside a bakery.\nSay: \"The trick was running so slowly that I could hold a conversation.\"\n\n22–26 sec\nOn screen: Slow runs count\nCaption: If you're just starting, go slower than you think you need to.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "tiktok-04",
@@ -480,7 +692,11 @@
       "type": "format",
       "title": "Personal diary video",
       "why": "Starts with a personal feeling before showing the product; the teardown cites this as a consistently strong format.",
-      "exampleClean": "I kept forgetting to post, and I didn't want to admit how far behind I was…"
+      "exampleClean": "I kept forgetting to post, and I didn't want to admit how far behind I was…",
+      "example_post": "0–4 sec\nOn screen: day 30 of living alone in a new city\nScene: The creator sits on the kitchen floor eating takeout.\nSay: \"I still don't know anyone here, and I'm starting to talk to my plants.\"\n\n4–14 sec\nOn screen: So I joined a pottery class\nScene: Clips of messy clay bowls and other students laughing.\nSay: \"I made a bowl that looks like a sad hat. But the woman next to me asked if I wanted to get dinner after.\"\n\n14–22 sec\nOn screen: Week 5 update coming soon\nScene: The creator puts the wobbly bowl on a shelf.\nSay: \"Worst bowl I've ever made. Best thing I've done since moving.\"\n\nCaption: If you moved somewhere new, this is your sign to sign up for the awkward class.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "tiktok-05",
@@ -488,7 +704,11 @@
       "type": "format",
       "title": "Reveal an unexpected answer",
       "why": "Encourages viewers to try the same question with their own partner.",
-      "exampleClean": "We asked 10 founders what they post when they have no ideas."
+      "exampleClean": "We asked 10 founders what they post when they have no ideas.",
+      "example_post": "0–4 sec\nOn screen: asking my dad what he'd do with $100,000\nScene: The creator and her father sit at the kitchen table.\nDaughter: \"Dad, if you got $100,000 tomorrow, what would you do?\"\n\n4–10 sec\nOn screen: Waiting for the boring answer...\nDad: \"I'd buy a food truck.\"\n\n10–20 sec\nOn screen: ?!\nDaughter: \"You don't even cook.\"\nDad: \"Exactly. I'd hire your mother. She makes the best lasagna in Ohio. I'd just take the money.\"\n\n20–25 sec\nOn screen: Ask your parents this one\nScene: Mom walks in and takes a bow.\n\nCaption: Now I need to know what your parents would say.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "tiktok-06",
@@ -496,7 +716,11 @@
       "type": "hook",
       "title": "Question list to send to someone",
       "why": "Gives viewers a reason to tag or message another person.",
-      "exampleClean": "who's more likely to forget to post on launch day?"
+      "exampleClean": "who's more likely to forget to post on launch day?",
+      "example_post": "0–4 sec\nOn screen: send this to your roommate\nScene: Two roommates sit on a couch holding mugs.\n\n4–18 sec\nOn screen: who's more likely to...\n1. leave dishes in the sink for a week\n2. adopt a stray cat without asking\n3. say \"I'll be ready in 5 minutes\" and take 30\n4. eat the other's leftovers\nScene: With each line, both roommates point at each other at the same time.\n\n18–22 sec\nOn screen: tag them\nScene: They clink their mugs.\n\nCaption: We live together by choice. Most days.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "tiktok-07",
@@ -504,7 +728,11 @@
       "type": "format",
       "title": "Problem first, one product feature later",
       "why": "Avoids opening like an advertisement.",
-      "exampleClean": "Open on the messy drafts folder, show the weekly scramble, then one feature, then the scheduled week."
+      "exampleClean": "Open on the messy drafts folder, show the weekly scramble, then one feature, then the scheduled week.",
+      "example_post": "0–3 sec\nOn screen: 11 PM and I still haven't sent this invoice\nScene: A freelance designer stares at a laptop on the couch.\nSay: \"I finished this project a week ago.\"\n\n3–10 sec\nOn screen: The usual routine\nScene: She scrolls through emails looking for an old invoice.\nSay: \"Find the old one, copy it, change the dates, forget to change the number...\"\n\n10–20 sec\nOn screen: Now I just tap the project\nScene: Screen recording of a fictional invoicing app. She taps a completed project and an invoice fills itself in.\nSay: \"The hours and the rate are already in here.\"\n\n20–25 sec\nOn screen: Sent. Going to bed.\nScene: She closes the laptop and turns off the lamp.\n\nCaption: The best part of invoice night is not having an invoice night.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "tiktok-08",
@@ -512,7 +740,11 @@
       "type": "format",
       "title": "Show the product's role instead of unrelated memes",
       "why": "Connects the entertainment to a reason to try the product.",
-      "exampleClean": "A recurring bit where every Monday starts with the week's posts already scheduled."
+      "exampleClean": "A recurring bit where every Monday starts with the week's posts already scheduled.",
+      "example_post": "0–3 sec\nOn screen: every Sunday, my family argues about dinner\nScene: A family group chat notification pops up repeatedly on a phone.\n\n3–10 sec\nOn screen: Mom wants soup. Dad wants tacos.\nScene: The creator reads the messages aloud in different voices.\n\n10–20 sec\nOn screen: So we all add a meal to the shared list\nScene: Screen recording of a fictional meal-planning app where family members add and vote on recipes.\nSay: \"Everyone picks one night. No trading, no complaining.\"\n\n20–25 sec\nOn screen: Sunday is still tacos\nScene: The family eats tacos together.\nSay: \"Some things never change.\"\n\nCaption: How does your family decide what's for dinner?",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "youtube-01",
@@ -520,7 +752,11 @@
       "type": "hook",
       "title": "Show how you run a function with a tool",
       "why": "Promises a concrete walkthrough of an actual workflow.",
-      "exampleClean": "How We Run Content With an AI Assistant"
+      "exampleClean": "How We Run Content With an AI Assistant",
+      "example_post": "Title: How We Run a 200-Student Music School With One Shared Calendar\n\n0–3 sec\nOn screen: 200 students, 12 teachers, 1 calendar\nSay: \"Every lesson, recital and makeup class at our school lives in this one calendar.\"\n\n3–15 sec\nOn screen: Teachers update their own availability\nScene: Screen recording of a teacher blocking off a week.\nSay: \"Teachers mark when they're away, and parents can only book open slots.\"\n\n15–28 sec\nOn screen: Friday check\nScene: The owner filters the calendar by missed lessons.\nSay: \"Every Friday I check missed lessons and send those families a link to rebook.\"\n\n28–35 sec\nOn screen: Full walkthrough below\nSay: \"The full setup is in the longer video on my channel.\"",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "youtube-02",
@@ -528,7 +764,11 @@
       "type": "hook",
       "title": "Tool transformed my work",
       "why": "Promises a clear change in a specific area of work.",
-      "exampleClean": "This AI Workflow Completely Transformed My Marketing"
+      "exampleClean": "This AI Workflow Completely Transformed My Marketing",
+      "example_post": "Title: This Label Printer Completely Transformed My Etsy Shop\n\n0–3 sec\nOn screen: From 3 hours of packing to 1\nScene: The creator splits a before clip of handwritten envelopes with an after clip of printed labels.\nSay: \"I used to spend every evening writing out shipping labels by hand.\"\n\n3–15 sec\nOn screen: Print the whole day's orders at once\nScene: The creator clicks print and labels come out of a small printer.\nSay: \"Now I download the day's orders and print every label in one go.\"\n\n15–27 sec\nOn screen: More time for making earrings\nScene: The creator working at a jewelry bench.\nSay: \"That's two extra hours a day at my bench, which is the part I actually like.\"\n\n27–32 sec\nOn screen: Worth it after the first busy week\nSay: \"If you ship more than ten orders a week, get one.\"",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "youtube-03",
@@ -536,7 +776,11 @@
       "type": "hook",
       "title": "Reframe a familiar topic",
       "why": "Connects a new subject to one the audience already knows.",
-      "exampleClean": "AI Agents Are The New Content Calendar"
+      "exampleClean": "AI Agents Are The New Content Calendar",
+      "example_post": "Title: Customer Support Is The New Product Team\n\n0–4 sec\nOn screen: Customer support is the new product team\nScene: A support lead sits in front of a wall covered in sticky notes.\nSay: \"Most of the features we shipped this year started as support tickets.\"\n\n4–16 sec\nOn screen: Read 50 tickets every Monday\nScene: Close-up of a spreadsheet grouping similar complaints.\nSay: \"Every Monday, our product manager reads 50 tickets before looking at the roadmap.\"\n\n16–28 sec\nOn screen: \"Can't find my receipt\" became a feature\nScene: Screen recording showing a receipt download button.\nSay: \"People kept asking for old receipts. We added a download button, and those tickets stopped coming in.\"\n\n28–33 sec\nOn screen: Your users are already telling you\nSay: \"Your support inbox is a list of what to build next.\"",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "youtube-04",
@@ -544,7 +788,11 @@
       "type": "hook",
       "title": "Unexpected result, then explain",
       "why": "States an unusual result and promises the method.",
-      "exampleClean": "Our Small Team Now Publishes Like an Agency. Here's How"
+      "exampleClean": "Our Small Team Now Publishes Like an Agency. Here's How",
+      "example_post": "Title: Our Restaurant Cut the Menu in Half and Sales Went Up. Here's How\n\n0–4 sec\nOn screen: 40 dishes → 20 dishes\nScene: A chef tears an old menu in half and holds up the new one.\nSay: \"We cut our menu in half last spring. Since then, we've been busier than ever.\"\n\n4–15 sec\nOn screen: Keep what people reorder\nScene: The chef points to a list on a clipboard.\nSay: \"We kept the dishes regulars ordered again and again, plus a few favorites from the kitchen.\"\n\n15–27 sec\nOn screen: Faster plates, less waste\nScene: Plates leaving the kitchen pass.\nSay: \"Food comes out faster, we throw away less, and the cooks finally get to know every dish.\"\n\n27–33 sec\nOn screen: What would you cut?\nSay: \"Look at what you're offering and ask what people would actually miss.\"",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "youtube-05",
@@ -552,7 +800,11 @@
       "type": "format",
       "title": "Practical build-along walkthrough",
       "why": "Focuses on something the viewer can build and use.",
-      "exampleClean": "How To Build an AI Content Engine You Can Actually Use"
+      "exampleClean": "How To Build an AI Content Engine You Can Actually Use",
+      "example_post": "Title: Build a Weekly Budget Spreadsheet in 10 Minutes\n\n0–4 sec\nOn screen: Build a weekly budget with me\nScene: A personal finance coach opens a blank spreadsheet.\nSay: \"Open a blank spreadsheet and follow along.\"\n\n4–14 sec\nOn screen: Column A: categories\nScene: Typing rent, groceries, transport, savings, fun.\nSay: \"List your categories down the first column.\"\n\n14–26 sec\nOn screen: Columns B and C: planned and spent\nScene: Entering $150 planned for groceries and $120 spent.\nSay: \"Put what you plan to spend next to what you actually spent.\"\n\n26–38 sec\nOn screen: Column D: what's left\nScene: Typing =B2-C2 and dragging it down.\nSay: \"Subtract spent from planned, then drag the formula down.\"\n\n38–43 sec\nOn screen: Update it every Sunday\nSay: \"Fill it in once a week. That's the whole system.\"",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "facebook-01",
@@ -560,7 +812,11 @@
       "type": "format",
       "title": "Before-and-after transformation",
       "why": "Makes the change easy to compare.",
-      "exampleClean": "Before: yellow, chipped cabinets. After: deep green with brass handles."
+      "exampleClean": "Before: yellow, chipped cabinets. After: deep green with brass handles.",
+      "example_post": "Photo 1: The backyard before, with bare dirt and a broken fence.\nPhoto 2: The same backyard now, with a stone patio, raised garden beds and a new cedar fence.\n\nCaption: Six weeks ago, this backyard was mostly mud. Today the whole family can sit outside for dinner.\n\nWe leveled the ground, laid a flagstone patio, built four raised beds for vegetables and replaced the fence along the back. The homeowners chose the plants themselves, and the tomatoes are already coming in.\n\nThanks to the Miller family for letting us share their yard. If you're thinking about a project for next spring, we're booking estimates now.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "facebook-02",
@@ -568,7 +824,11 @@
       "type": "format",
       "title": "Tour or listing",
       "why": "Lets people look around without visiting.",
-      "exampleClean": "A walk-through of the renovated kitchen and dining room."
+      "exampleClean": "A walk-through of the renovated kitchen and dining room.",
+      "example_post": "Mornings at AutoCamp Asheville start with coffee in your cabin and the relaxing sound of the French Broad River rushing outside.\n\nOnce the caffeine kicks in, head to Sunny Point Café for breakfast before setting out for the day. Wander through the River Arts District Asheville hike to Craggy Pinnacle, or take your pick from Asheville’s endless ways to explore; there’s something for everyone in your crew.\n\nCome evening, settle back at camp and light a fire outside your Airstream. Cook up one of our signature grill kits for dinner, roast s’mores for dessert, and swap stories from the day under the stars.\n\nAsheville is calling, and we’ve already mapped out the perfect three-day adventure. Discover the full itinerary through the link in our bio.\n\nvia stephanie buehler",
+      "example_kind": "real",
+      "example_url": "https://www.facebook.com/autocamp/posts/pfbid0XXyVDiZXZvG3Ueccuwof3u3Xcjtgsjr4PRj2T6iNcgQTgBLmagtkazhvW7ZJmGodl",
+      "example_author": "@autocamp"
     },
     {
       "id": "facebook-03",
@@ -576,7 +836,11 @@
       "type": "format",
       "title": "Video for occasional spikes",
       "why": "Was more likely than photos to produce very high engagement in the newer categories.",
-      "exampleClean": "A 20-second clip of the repaint."
+      "exampleClean": "A 20-second clip of the repaint.",
+      "example_post": "0–3 sec\nOn screen: Listen to this engine\nScene: A mechanic stands beside an open car hood while a squealing noise plays.\n\n3–12 sec\nOn screen: The culprit\nScene: Close-up of a worn, cracked belt.\nSay: \"This belt has been squeaking for months. It's held together by hope at this point.\"\n\n12–22 sec\nOn screen: Replacing it\nScene: Time-lapse of removing the old belt and fitting a new one.\n\n22–28 sec\nOn screen: Much better\nScene: The engine starts quietly. The mechanic nods.\n\nCaption: If your car has started making a noise it didn't make last month, come by and we'll take a look. Walk-ins are welcome on weekday mornings.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "facebook-04",
@@ -584,7 +848,11 @@
       "type": "hook",
       "title": "Two-choice question",
       "why": "Lets viewers try to answer before the lesson continues.",
-      "exampleClean": "Matte or gloss for kitchen cabinets? Most people guess wrong."
+      "exampleClean": "Matte or gloss for kitchen cabinets? Most people guess wrong.",
+      "example_post": "Made of or made from? 🧀 Gustavo got it wrong twice… and the cow knows the answer 🐄\n\n✅ Quick English lesson (A2):\n👉 made of = it’s still the same material\nThe table is made of wood. The jar is made of glass.\n👉 made from = it changed into something new\nCheese is made from milk. Ketchup is made from tomatoes.\n\n❌ Cheese is made of milk.\n✅ Cheese is made from milk.\n\n💡 Bonus:\nmade with = ingredients in a recipe → This cake is made with eggs and sugar.\nmade by = who made it → This video is made by Praktika.\nmade in = the country → My phone is made in China.\n\n👇 Your turn: what is bread made from? Tell me in the comments!\n\nPractice real English conversations every day with Praktika.\n\n#learnenglish #englishgrammar #englishlesson #englishtips #englishforbeginners a2english speakenglish englishvocabulary esl madeofmadefrom englishmistakes praktika",
+      "example_kind": "real",
+      "example_url": "https://www.facebook.com/reel/1161675463416806/",
+      "example_author": "Praktika"
     },
     {
       "id": "facebook-05",
@@ -592,7 +860,11 @@
       "type": "hook",
       "title": "Remind people of something they skip",
       "why": "Connects a short tip to a routine the reader already follows.",
-      "exampleClean": "You booked the painter, but did you clear the walls first?"
+      "exampleClean": "You booked the painter, but did you clear the walls first?",
+      "example_post": "We tick off the run, but are you ticking off your pre-run and post-run stretches? 🤷\n\nTaking just 5 minutes before and after your run for a warm-up and cool-down can make a big difference!\n\nIt helps improve mobility, prepare your muscles for the run, support recovery and ultimately help us become stronger, healthier Runnas! 💪\n\nRemember, it’s not just about the miles we run, but how we look after our bodies along the way! ❤️\n\n#running #runstretches #runna",
+      "example_kind": "real",
+      "example_url": "https://www.facebook.com/reel/1090062357391190/",
+      "example_author": "@runna"
     },
     {
       "id": "facebook-06",
@@ -600,7 +872,11 @@
       "type": "hook",
       "title": "Timely industry update",
       "why": "Puts the subject and the change at the beginning.",
-      "exampleClean": "Cabinet paint finishes: what's changing in 2027."
+      "exampleClean": "Cabinet paint finishes: what's changing in 2027.",
+      "example_post": "Google rankings in Ahrefs: what's changing\n\nOn December 16, Google began limiting logged-out users to three pages of search results. Open page four and you'll get a \"Sign in to continue\" prompt.\n\nThis affects every SERP data provider in the industry, including those we use.\n\nWhat it means for you: we still track up to 30 results—the ones that drive almost all clicks—for every keyword in Site Explorer, Rank Tracker, and our other ranking reports.\n\nRankings beyond position 30 won't show up for now.\n\nOur engineers are already working on ways to bring that deeper data back. We'll share updates as soon as we have news.",
+      "example_kind": "real",
+      "example_url": "https://www.facebook.com/Ahrefs/posts/pfbid0N4kqfGMpxTzXZxmQ4PEZTCQgjeGQ68QjeGrG2HXKcdW3benJaPM9iPQTgGfaavbPl",
+      "example_author": "@ahrefs"
     },
     {
       "id": "facebook-07",
@@ -608,7 +884,11 @@
       "type": "hook",
       "title": "Year-end motivation",
       "why": "Ties a short motivational message to a seasonal moment.",
-      "exampleClean": "Finish the year the way you want to start the next one."
+      "exampleClean": "Finish the year the way you want to start the next one.",
+      "example_post": "Finish the year the way you want to start the next one.\n\nYou don't need a brand-new routine on January 1. Come to one class this week. Bring a friend who's been saying they'll start. Walk, lift, stretch, whatever feels right.\n\nThank you for training with us this year. Our doors are open every day through the holidays, except Christmas Day.\n\nSee you on the floor.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "facebook-08",
@@ -616,7 +896,11 @@
       "type": "format",
       "title": "Cross-post proven creator video",
       "why": "Gets additional distribution without another shoot.",
-      "exampleClean": "The top TikTok renovation clip, posted to Facebook."
+      "exampleClean": "The top TikTok renovation clip, posted to Facebook.",
+      "example_post": "0–3 sec\nOn screen: Things my dog does when I say \"walk\"\nScene: A golden retriever lies asleep on a rug.\n\n3–10 sec\nOn screen: \"W-A-L-K\"\nScene: The owner spells the word. The dog opens one eye.\n\n10–18 sec\nOn screen: \"Want to go for a walk?\"\nScene: The dog leaps up, spins in a circle and runs to the door with a leash already in his mouth.\n\n18–22 sec\nOn screen: He was ready an hour ago\nScene: The owner laughs while trying to untangle the leash.\n\nCaption: Biscuit keeps the leashes, and our store keeps them stocked. What's the word your dog knows better than any other?",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "bluesky-01",
@@ -624,7 +908,11 @@
       "type": "format",
       "title": "Image with a clear caption",
       "why": "Performed better than the same accounts' usual posts.",
-      "exampleClean": "Screenshot of the reporting template, with a caption on what each column tracks."
+      "exampleClean": "Screenshot of the reporting template, with a caption on what each column tracks.",
+      "example_post": "After 1.5 months of either burning season or heavy rain season we finally have a clear day.\n\nFunny how much my mood depends on blue in the sky. Instantly feeling much better.",
+      "example_kind": "real",
+      "example_url": "https://bsky.app/profile/dannypostma.com/post/3ldmycfshv32w",
+      "example_author": "@dannypostma.com"
     },
     {
       "id": "bluesky-02",
@@ -632,7 +920,11 @@
       "type": "format",
       "title": "Short self-thread",
       "why": "Allows a longer explanation while staying within Bluesky's post length.",
-      "exampleClean": "1/3 We open-sourced our reporting template. 2/3 What's inside. 3/3 Where to get it."
+      "exampleClean": "1/3 We open-sourced our reporting template. 2/3 What's inside. 3/3 Where to get it.",
+      "example_post": "1/ I've edited other people's newsletters for ten years. The most common problem is starting three paragraphs before the story actually begins.\n\n2/ Find the first sentence where something happens or you make a claim. Read from there to the end.\n\n3/ If the piece still makes sense, delete everything above that sentence. Save the deleted part in another doc if it makes you feel better.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "bluesky-03",
@@ -640,7 +932,11 @@
       "type": "format",
       "title": "Share a link alongside an image",
       "why": "Avoids the two formats that underperformed in the study.",
-      "exampleClean": "Link to the template, plus a screenshot of it."
+      "exampleClean": "Link to the template, plus a screenshot of it.",
+      "example_post": "Image: Volunteers beside the finished garden beds.\n\nOur neighborhood garden opened this weekend. Twenty households built it together, and there's room for more growers next year.\n\nPhotos and sign-ups: https://example.org/community-garden",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "bluesky-04",
@@ -648,7 +944,11 @@
       "type": "timing",
       "title": "Prioritize format over posting hour",
       "why": "In this study, the choice of format was associated with a larger difference than timing.",
-      "exampleClean": "Choose image, thread or link-plus-image first; timing mattered much less."
+      "exampleClean": "Choose image, thread or link-plus-image first; timing mattered much less.",
+      "example_post": "Image: A blue-green handmade ceramic mug.\n\nThe new stoneware mugs came out of the kiln this morning. Each one holds about 12 ounces, and no two glazes are quite alike. In the shop on Saturday.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "x-new-w03-02",
@@ -656,7 +956,11 @@
       "type": "hook",
       "title": "Breaking-news response to press",
       "why": "Frames the founder's reply to a news story as news of its own.",
-      "exampleClean": "BREAKING: our CEO responds to this week's review."
+      "exampleClean": "BREAKING: our CEO responds to this week's review.",
+      "example_post": "BREAKING:\n\nCluely CEO officially responds to TechCrunch",
+      "example_kind": "real",
+      "example_url": "https://x.com/im_roy_lee/status/2031020809376932049",
+      "example_author": "@im_roy_lee"
     },
     {
       "id": "x-new-w03-04",
@@ -664,7 +968,11 @@
       "type": "hook",
       "title": "Answer a critic with a measurable result",
       "why": "States the criticism, then answers it with a specific result rather than an argument.",
-      "exampleClean": "People keep calling me a one-trick marketer. I designed, built and marketed a bootstrapped product to $1M profit in a few months."
+      "exampleClean": "People keep calling me a one-trick marketer. I designed, built and marketed a bootstrapped product to $1M profit in a few months.",
+      "example_post": "u twitter ppl are always trying to bucket me as being a one trick marketer\n\ni solo designed, built, and marketed a fully bootstrapped product interview coder to >$1,000,000 profit in months\n\n…",
+      "example_kind": "real",
+      "example_url": "https://x.com/im_roy_lee/status/2052916895393673339",
+      "example_author": "@im_roy_lee"
     },
     {
       "id": "x-new-w03-05",
@@ -672,7 +980,11 @@
       "type": "hook",
       "title": "Reframe the accusation with past examples",
       "why": "Turns the criticism launched at the product into an argument by comparing it to tools people now accept.",
-      "exampleClean": "They called calculators cheating. They called search engines cheating. People will say the same about AI."
+      "exampleClean": "They called calculators cheating. They called search engines cheating. People will say the same about AI.",
+      "example_post": "They called calculators cheating.\n\nThey called Google cheating.\n\nThe world will say the same about AI.\n\nWe're not stopping.\n\n@trycluely just raised a $5.3M pre-seed to build the future — faster.",
+      "example_kind": "real",
+      "example_url": "https://x.com/cluely/status/1914437287649140981",
+      "example_author": "@cluely"
     },
     {
       "id": "x-new-w03-06",
@@ -680,7 +992,11 @@
       "type": "hook",
       "title": "Mock announcement that brags",
       "why": "Opens like bad news and then reveals good news, so the brag reads as a joke.",
-      "exampleClean": "It's with a heavy heart that I announce we are still profitable."
+      "exampleClean": "It's with a heavy heart that I announce we are still profitable.",
+      "example_post": "It's with a heavy heart that I announce that Cluely is still profitable.\n\nI'm very sorry to all our investors. You gave us the money to spend it, and it breaks my heart to announce that we still haven't touched a single cent of it.\n\nAs a company, we will do better.",
+      "example_kind": "real",
+      "example_url": "https://x.com/cluely/status/1931190203378712992",
+      "example_author": "@cluely"
     },
     {
       "id": "tiktok-new-w03-01",
@@ -688,7 +1004,11 @@
       "type": "format",
       "title": "Numbered office sitcom series",
       "why": "A recurring series gives people a reason to come back. Entertainment that never shows the product can win views without winning users.",
-      "exampleClean": "Ep 3: the new hire finds out about the office group chat."
+      "exampleClean": "Ep 3: the new hire finds out about the office group chat.",
+      "example_post": "0–3 sec\nOn screen: Ep. 12: The office fridge\nScene: A small dental office break room. Three receptionists stare into an open fridge.\n\n3–10 sec\nOn screen: Someone ate Dana's yogurt\nDana: \"It had my name on it. In two places.\"\n\n10–20 sec\nOn screen: The investigation begins\nScene: Another receptionist holds up a spoon as if it were evidence.\nReceptionist: \"I only know that Marcus was in here at noon.\"\n\n20–27 sec\nOn screen: Marcus enters\nMarcus: \"I brought everyone yogurt.\"\nScene: He holds up a large bag of yogurt containers.\nDana: \"That's... not the same yogurt.\"\n\n27–30 sec\nOn screen: To be continued\nCaption: Every office has a fridge like this.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "youtube-new-w03-01",
@@ -696,7 +1016,11 @@
       "type": "format",
       "title": "Staged large-scale event video",
       "why": "A big event built around the company gives viewers an occasion to watch. Whether these videos were paid promotion or organic is not visible from the listing.",
-      "exampleClean": "I Threw the Biggest Team Offsite in Austin"
+      "exampleClean": "I Threw the Biggest Team Offsite in Austin",
+      "example_post": "Title: I Invited 500 Strangers to Build a Giant LEGO City in My Warehouse\n\n0–5 sec\nOn screen: 500 strangers. 1 warehouse. 100,000 bricks.\nScene: Wide shot of a warehouse floor covered in tables full of LEGO bricks as crowds walk in.\nSay: \"Today we're building an entire city in eight hours, and nobody knows what it's going to look like.\"\n\n5–20 sec\nOn screen: Hour 1\nScene: Teams sorting bricks by color and sketching street layouts.\nSay: \"Each table gets one block. They have to connect their roads to the tables next to them.\"\n\n20–35 sec\nOn screen: Hour 6\nScene: A group carefully carries a tall tower across the room.\nSay: \"This is where things got tense.\"\n\n35–45 sec\nOn screen: The finished city\nScene: Overhead shot of the completed city, with people cheering around it.\nSay: \"Same time next year?\"",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "x-new-w04-01",
@@ -704,7 +1028,11 @@
       "type": "format",
       "title": "Quote a post and add your own opinion",
       "why": "Joins a conversation already happening. The guide's rule is to have a real opinion, not just agree.",
-      "exampleClean": "Quote post: a thread on solo founders. Your take: teams of one will outbuild teams of ten, and here's why."
+      "exampleClean": "Quote post: a thread on solo founders. Your take: teams of one will outbuild teams of ten, and here's why.",
+      "example_post": "Jumping on the xQc hype train, I think what you can see here is how much experience (living life) and yes taste are going to be more and more important.\n\nHe has probably played a ton of games, which means unconsciously he knows what is fun, what game play mechanics make sense",
+      "example_kind": "real",
+      "example_url": "https://x.com/dannypostma/status/2133395685848539179",
+      "example_author": "@dannypostma"
     },
     {
       "id": "x-new-w04-03",
@@ -712,7 +1040,11 @@
       "type": "format",
       "title": "Place or travel note with photos",
       "why": "A personal observation about a real place, with photos, reads as everyday life rather than promotion.",
-      "exampleClean": "Back in Lisbon after four years. The coffee is still the best part. Three photos from the trip."
+      "exampleClean": "Back in Lisbon after four years. The coffee is still the best part. Three photos from the trip.",
+      "example_post": "One of my favorite coffee places is a Brazilian cafe called \"The Coffee\"\n\nIt's started by two guys from Curitiba (in Brazil) and ran from Brazil who act as if it's from Tokyo, Japan\n\nEven the logo has Japanese characters and their domain name is .jp!\n\nThey even opened a cafe in Tokyo to push it further\n\nGreat coffee and great LARP 😂",
+      "example_kind": "real",
+      "example_url": "https://x.com/levelsio/status/2136832586206814611",
+      "example_author": "@levelsio"
     },
     {
       "id": "instagram-new-w05-01",
@@ -720,7 +1052,11 @@
       "type": "format",
       "title": "Show what someone made with your product",
       "why": "Shows a fun finished app in use and describes it in one line, instead of opening with a feature list. Public data does not show whether the Reels were boosted.",
-      "exampleClean": "Meet a retro camera app built by one of our users. Comment “camera” for the build guide."
+      "exampleClean": "Meet a retro camera app built by one of our users. Comment “camera” for the build guide.",
+      "example_post": "film feelings, digital freedom: meet figicam\n\ncomment “figi” to get instructions on how to build your own!",
+      "example_kind": "real",
+      "example_url": "https://www.instagram.com/p/Df2PxYsBkcc/",
+      "example_author": "@lovable.dev"
     },
     {
       "id": "linkedin-new-w05-01",
@@ -728,7 +1064,11 @@
       "type": "format",
       "title": "Mission and community commitment",
       "why": "Responds to an event the community cares about and says what the company will do about it.",
-      "exampleClean": "After this year's scholarship program was cancelled, we're funding 50 places ourselves. Here's how to apply."
+      "exampleClean": "After this year's scholarship program was cancelled, we're funding 50 places ourselves. Here's how to apply.",
+      "example_post": "In the wake of Grace Hopper's cancellation, we're continuing to invest heavily in opportunities for women to get hands-on with AI and software creation, starting with SheBuilds: Learning Edition.\n\nSheBuilds has brought thousands of women together to build with AI through access and competition. This Learning Edition builds on that foundation with a week of virtual expert instruction, peer groups, and guided projects that help you learn as you create, without the pressure of competing.\n\nApply to join us November 9-13 for virtual hands-on sessions with the Lovable team and a few friends, and a community of women learning and building alongside you.\n\nBring an idea you've wanted to try, whether it's a personal portfolio, a tool for your personal life or a project for your work, and get support as you bring it to life.\n\nWe have room for up to 5k participants, credits included.\n\nApply to join us and start creating something of your own: shebuilds.lovable.app",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/lovable-dev_in-the-wake-of-grace-hoppers-cancellation-activity-7523745724635791360-DPCK",
+      "example_author": "@lovable-dev"
     },
     {
       "id": "x-new-w06-01",
@@ -736,7 +1076,11 @@
       "type": "format",
       "title": "Multi-image how-to carousel",
       "why": "Slides walk through the steps of a promised outcome, so readers save the post to use later.",
-      "exampleClean": "how to plan a month of posts in one afternoon. 8 slides, one step each."
+      "exampleClean": "how to plan a month of posts in one afternoon. 8 slides, one step each.",
+      "example_post": "Caption: how to plan your first 10K race in 8 weeks\n\nImage 1: how to plan your first 10K race in 8 weeks\nImage 2: Weeks 1–2: run 3 times a week, mixing 4 minutes of running with 1 minute of walking.\nImage 3: Weeks 3–5: keep one run longer each week. Add half a mile to your weekend run.\nImage 4: Weeks 6–7: add a few short, faster stretches to one midweek run.\nImage 5: Week 8: run less, sleep more, and lay out your clothes the night before.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "x-new-w06-02",
@@ -744,7 +1088,11 @@
       "type": "hook",
       "title": "How to reach an outcome by a set time",
       "why": "A lowercase line that names the outcome and a time or year.",
-      "exampleClean": "how to become a one-person marketing team in 2027:"
+      "exampleClean": "how to become a one-person marketing team in 2027:",
+      "example_post": "1/ how to write a month of emails for your online shop in about 60 minutes:\n\n2/ Open your customer inbox and copy down the 10 questions people asked most this month.\n\n3/ Turn each question into one short email. Answer it in the first two lines, then add a photo or a link to the product.\n\n4/ Schedule one every few days. You now have emails people actually want to read.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "x-new-w06-03",
@@ -752,7 +1100,11 @@
       "type": "format",
       "title": "Free crash course video",
       "why": "Presents a long video as a complete course and says it is free, which gives readers a reason to bookmark it.",
-      "exampleClean": "A 2-hour crash course on planning content with AI. Here it is, free."
+      "exampleClean": "A 2-hour crash course on planning content with AI. Here it is, free.",
+      "example_post": "how to become a top 1% marketing engineer (using ai agents + open source to grow your business)\n\n2 hour crash course\n\nhere it is for free",
+      "example_kind": "real",
+      "example_url": "https://x.com/gregisenberg/status/2137705438259085554",
+      "example_author": "@gregisenberg"
     },
     {
       "id": "x-new-w06-05",
@@ -760,7 +1112,11 @@
       "type": "hook",
       "title": "Name a new job title",
       "why": "Giving a role a new name makes familiar work sound like a new opportunity.",
-      "exampleClean": "The marketing engineer: a marketer who builds with AI agents. The most important hire of 2027."
+      "exampleClean": "The marketing engineer: a marketer who builds with AI agents. The most important hire of 2027.",
+      "example_post": "The customer translator is going to be the most useful hire at small software companies.\n\nThey sit in on support and sales calls, then make sure the person building a feature understands the person using it.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "x-new-w06-06",
@@ -768,7 +1124,11 @@
       "type": "hook",
       "title": "Send this to someone who would benefit",
       "why": "Describes the person who would benefit and asks the reader to share the resource with them.",
-      "exampleClean": "Send this to someone who wants to get great at AI agents in 2027."
+      "exampleClean": "Send this to someone who wants to get great at AI agents in 2027.",
+      "example_post": "Send this to someone who would benefit from becoming extraordinary at AI agents in 2027 (Claude, Grok, Gemini, Codex)\n\nI cover how to get dangerously good at AI agents in 53 minutes (evals, memory, self improvement loops, skills etc)",
+      "example_kind": "real",
+      "example_url": "https://x.com/gregisenberg/status/2135846771968655563",
+      "example_author": "@gregisenberg"
     },
     {
       "id": "youtube-new-w06-01",
@@ -776,7 +1136,11 @@
       "type": "hook",
       "title": "Predict how many people a tool will make rich",
       "why": "Pairs a named tool with a large predicted payoff.",
-      "exampleClean": "This AI Tool Will Create 1,000 Millionaires"
+      "exampleClean": "This AI Tool Will Create 1,000 Millionaires",
+      "example_post": "Title: Home 3D Printers Will Create 10,000 New Businesses\n\n0–4 sec\nOn screen: A business on your desk\nScene: A 3D printer finishes a small replacement part for a kitchen appliance.\nSay: \"I think home 3D printers are going to create thousands of small businesses.\"\n\n4–16 sec\nOn screen: Start with something people break\nScene: The creator shows a shelf of spare knobs, clips and brackets.\nSay: \"Look for small parts that companies won't sell on their own.\"\n\n16–28 sec\nOn screen: Sell locally first\nScene: The creator hands a bag to a customer at a repair shop.\nSay: \"Take a few samples to local repair shops before you build a website.\"\n\n28–33 sec\nOn screen: What would you print?\nSay: \"Tell me the thing in your house you wish you could replace.\"",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "linkedin-new-w06-03",
@@ -784,7 +1148,11 @@
       "type": "hook",
       "title": "Excited roundup of what is happening now",
       "why": "Signals that there is a lot of new activity and leads into a roundup.",
-      "exampleClean": "Things are moving fast right now:"
+      "exampleClean": "Things are moving fast right now:",
+      "example_post": "Things are insane right now:\n1. jensen is back\n2. google neon is low key elite\n3. have fable build a 4K blender film from one prompt and render it on rented GPUs for about $6\n4. let your agent rent its own GPUs from inside the chat\n5. point REA at any app you pay for and rebuild the feature you like\n6. have claude code make 100+ on brand static ads and upload them to facebook through the API\n\n…",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/gisenberg_things-are-insane-right-now-1-jensen-is-activity-7530641777590992897-cm12",
+      "example_author": "@gisenberg"
     },
     {
       "id": "tiktok-new-w07-01",
@@ -792,7 +1160,11 @@
       "type": "format",
       "title": "Product talks back to the user",
       "why": "The product reacting on camera is the entertainment, so the video shows the product without listing features. 98.6% of these hits had no call to action.",
-      "exampleClean": "A learner tries a phrase, the app roasts the attempt, and the learner reacts."
+      "exampleClean": "A learner tries a phrase, the app roasts the attempt, and the learner reacts.",
+      "example_post": "0–3 sec\nOn screen: me pretending I know how to cook\nScene: The creator confidently holds a wooden spoon toward a phone showing a fictional cooking app.\nCreator: \"I'm going to make a perfect risotto.\"\n\n3–10 sec\nOn screen: 2 minutes later\nCreator: \"Can I stop stirring now?\"\nApp: \"You can stop whenever you want. You can also serve wallpaper paste for dinner.\"\n\n10–18 sec\nOn screen: why is the app like this\nScene: The creator looks at the pot, then slowly resumes stirring.\nApp: \"There it is. A beautiful recovery.\"\n\n18–22 sec\nOn screen: the risotto was okay\nCaption: Never trusting a cooking app with sass again.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "tiktok-new-w07-02",
@@ -800,7 +1172,11 @@
       "type": "hook",
       "title": "Frustrated reaction question",
       "why": "The reaction sets up the attempt and the product's reply, and works for viewers who don't speak the language.",
-      "exampleClean": "Why is Spanish so hard?"
+      "exampleClean": "Why is Spanish so hard?",
+      "example_post": "0–3 sec\nOn screen: why is parallel parking so hard\nScene: The creator sits in a parked car, forehead resting on the steering wheel.\nCreator: \"I've been trying to park for twenty minutes.\"\n\n3–12 sec\nOn screen: Attempt number... I lost count\nScene: The car pulls forward and back at odd angles beside an empty curb space.\n\n12–20 sec\nOn screen: Then my driving instructor said this\nInstructor (off camera): \"Stop looking at the car behind you. Look at your mirror.\"\nScene: The car slides neatly into the space.\n\n20–24 sec\nOn screen: oh.\nScene: The creator sits up and fixes her hair, pretending nothing happened.\n\nCaption: Tell me I'm not the only one who struggled with this.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "tiktok-new-w07-04",
@@ -808,7 +1184,11 @@
       "type": "format",
       "title": "Re-upload an unchanged proven video",
       "why": "Some re-uploads of the same video went from hundreds of views to millions, though most posts still miss.",
-      "exampleClean": "The same top video, posted again a few weeks later."
+      "exampleClean": "The same top video, posted again a few weeks later.",
+      "example_post": "0–3 sec\nOn screen: when the customer says \"I'll just have something simple\"\nScene: A wedding florist smiles politely at the camera.\n\n3–12 sec\nOn screen: \"Simple\"\nScene: A list appears on screen: 200 centerpieces, an arch, bouquets for 12 bridesmaids, flowers for the car.\n\n12–20 sec\nOn screen: \"And maybe a few extra things\"\nScene: The florist slowly puts her head down on a table covered in roses. A single petal lands on her head.\n\nCaption: Simple is my favorite word.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "x-new-w08-01",
@@ -816,7 +1196,11 @@
       "type": "hook",
       "title": "Honest scorecard of wins and misses",
       "why": "Counting the failures next to the wins makes the claim believable, and the same post led on LinkedIn and Threads.",
-      "exampleClean": "Of my 50 projects: 6 worked, 44 didn't. Here's what the 6 had in common."
+      "exampleClean": "Of my 50 projects: 6 worked, 44 didn't. Here's what the 6 had in common.",
+      "example_post": "Of my 50 startups 🟢 6 made $100,000+ and 🔴 44 didn’t.",
+      "example_kind": "real",
+      "example_url": "https://x.com/marclou/status/2133529396518789317",
+      "example_author": "@marclou"
     },
     {
       "id": "x-new-w08-02",
@@ -824,7 +1208,11 @@
       "type": "format",
       "title": "Step-by-step plan in short lines",
       "why": "Short quoted lines lay out a play in order, and readers saved it: bookmarks beat likes.",
-      "exampleClean": "The weekend launch plan: > pick one product > price it at $49 > post it everywhere > reply to every comment"
+      "exampleClean": "The weekend launch plan: > pick one product > price it at $49 > post it everywhere > reply to every comment",
+      "example_post": "> productize this\n> $79\n> sell as “Christmas gift”\n> run Meta ads\n> 🤑",
+      "example_kind": "real",
+      "example_url": "https://x.com/marclou/status/2135282365547348214",
+      "example_author": "@marclou"
     },
     {
       "id": "x-new-w08-03",
@@ -832,7 +1220,11 @@
       "type": "format",
       "title": "Year-in-review list with results",
       "why": "A year-end list gives readers many checkable results in one post.",
-      "exampleClean": "2026 as a solo founder: - Launched 4 products - Reached 10,000 users - Hired my first teammate"
+      "exampleClean": "2026 as a solo founder: - Launched 4 products - Reached 10,000 users - Hired my first teammate",
+      "example_post": "2026 as a solo entrepreneur\n\n💰 Made $1.2M with my 43 startups\n📈 Made $102K in the stock market\n🧑‍💻 Grew my SaaS DataFast to $30K MRR\n🤝 Helped 254 founders get acquired on TrustMRR\n🐥 Reached 435K followers on 𝕏\n⛔️ 0 meetings\n📚 Wrote my first book (17,000 downloads)\n✈️ Traveled to 10 countries\n🇨🇾 Found my new home in Cyprus\n🏋️ Exercised for 337 days (426 hours)\n🌙 Slept 8h09 per night\n💦 Increased my VO₂ max from 57.4 to 61.9\n💪 Sold ads on my body for $112K\n🏃 Finished 5 HYROX races\n🦵 Squatted 125kg for 5 reps\n💪 Benched press 105kg for 5 reps\n❤️ Celebrated 10 years with my wife\n\nLast year I wished for peace of mind, discipline and more startups.\n\nI got all 3.\n\nSame again in 2027 please 🙏\n\nHappy New Year ✨",
+      "example_kind": "real",
+      "example_url": "https://x.com/marclou/status/2138239366292201547",
+      "example_author": "@marclou"
     },
     {
       "id": "linkedin-new-w08-01",
@@ -840,7 +1232,11 @@
       "type": "format",
       "title": "Monthly revenue report listing every product",
       "why": "Listing every source, including small ones, makes the total checkable. CaptureFlow calls it his signature template.",
-      "exampleClean": "We made $42,300 in November. Here's every product, down to the smallest:"
+      "exampleClean": "We made $42,300 in November. Here's every product, down to the smallest:",
+      "example_post": "I made $105,143 in November 2026.\n\n⭐️ TrustMRR — $40,023\n📈 DataFast — $25,850\n🏴‍☠️ Ship or Die — $25,423\n🐥 X — $5,827\n📧 MailCheap — $3,902\n🧑‍💻 CodeFast — $2,639\n⚡️ ShipFast — $548\n🍜 Indie Page — $300\n🧾 Zenvoice — $256\n🕵️‍♂️ Stalkr — $145\n🎞️ YouTube — $84\n🛡️ ByeDispute — $48\n🌱 HabitsGarden — $45\n🦐 SuperShrimp — $34\n💩 PoopUp — $19\n\nR.I.P. ShipFast and CodeFast.\n\nDataFast is down, but MailCheap is up!\n\nI spent 10 days in France with my family. We did a 16 km trail in the Alps with a 1,000 m elevation gain. My dad finished it in 2 hours and 58 minutes at 63. I'm super proud of him! 🤗",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/marclouvion_i-made-105143-in-november-2026-trustmrr-activity-7533133781197803520-15fv",
+      "example_author": "@marclouvion"
     },
     {
       "id": "linkedin-new-w08-03",
@@ -848,7 +1244,11 @@
       "type": "format",
       "title": "Side-by-side comparison of two paths",
       "why": "Two short lists make the contrast without explanation.",
-      "exampleClean": "Path A: 15 months to $5K MRR, $2M raised, team of 3. Path B: 2 months to $5K MRR, bootstrapped, just me."
+      "exampleClean": "Path A: 15 months to $5K MRR, $2M raised, team of 3. Path B: 2 months to $5K MRR, bootstrapped, just me.",
+      "example_post": "beehiiv:\n\n- 0 → $5K MRR in 15 months\n- $2.6M raised\n- team of 3\n\nMailCheap:\n\n- 0 → $5KMRR in 2 months\n- bootstrapped\n- me and my agents",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/marclouvion_beehiiv-0-5k-mrr-in-15-months-26m-activity-7537120768095318016-n3PU",
+      "example_author": "@marclouvion"
     },
     {
       "id": "youtube-new-w08-01",
@@ -856,7 +1256,11 @@
       "type": "hook",
       "title": "Money milestone in the title",
       "why": "Most of his recent titles lead with a revenue figure.",
-      "exampleClean": "I Made $20,000 in a Day With an App I Built in 24 Hours"
+      "exampleClean": "I Made $20,000 in a Day With an App I Built in 24 Hours",
+      "example_post": "Title: How My Weekend Market Stall Made $50,000 in Its First Year\n\n0–4 sec\nOn screen: $50,000 from a weekend stall\nScene: The creator stands behind a farmers market table filled with hot sauce bottles.\nSay: \"Last year I started selling hot sauce on Saturdays. Here's how it turned into $50,000.\"\n\n4–15 sec\nOn screen: Start with 3 flavors\nScene: Close-up of three bottles.\nSay: \"I only made three flavors, so I wasn't spending all week in the kitchen.\"\n\n15–27 sec\nOn screen: Samples sell the bottles\nScene: Customers tasting sauce on small chips.\nSay: \"Almost everyone who tried a sample bought a bottle.\"\n\n27–33 sec\nOn screen: Full breakdown on my channel\nSay: \"I go through all my costs in the full video.\"",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "linkedin-new-w09-01",
@@ -864,7 +1268,11 @@
       "type": "format",
       "title": "Insider meme with a one-line caption",
       "why": "A joke only people in the audience's job get, with a caption short enough that the image carries it.",
-      "exampleClean": "okay but do you pass this test?? (image of an inside joke for your field)"
+      "exampleClean": "okay but do you pass this test?? (image of an inside joke for your field)",
+      "example_post": "Image: A two-panel meme.\nPanel 1: \"Quick sync, 15 minutes.\" A calendar shows a short meeting.\nPanel 2: The same meeting, now with 14 attendees and a slide titled \"Pre-read (38 pages).\"\n\nCaption: nothing quick about it.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "linkedin-new-w09-02",
@@ -872,7 +1280,11 @@
       "type": "format",
       "title": "Scripted dialogue sketch about your job",
       "why": "A back-and-forth script shows how outsiders misunderstand the audience's job, which people in that job recognize.",
-      "exampleClean": "Explaining my job at dinner: Uncle: so what do you do? Me: I build automated reports for sales teams. Uncle: so... spreadsheets?"
+      "exampleClean": "Explaining my job at dinner: Uncle: so what do you do? Me: I build automated reports for sales teams. Uncle: so... spreadsheets?",
+      "example_post": "how to explain your job as a GTM engineer at thanksgiving:\n\nuncle: so what do you do\n\nyou: i build automated workflows that enrich prospect data across multiple providers\n\nuncle: huh?\n\nyou: i work in sales\n\nuncle: ohh so you’re a salesman\n\nyou: not exactly. i build the systems that find leads for the sales team\n\nuncle: so you’re an IT guy\n\nyou: also no\n\nuncle: ...\n\nyou: ...\n\nuncle: are you unemployed",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/grow-with-clay_how-to-explain-your-job-as-a-gtm-engineer-activity-7531432536812584960-u80u",
+      "example_author": "@grow-with-clay"
     },
     {
       "id": "linkedin-new-w09-04",
@@ -880,7 +1292,11 @@
       "type": "format",
       "title": "What's in and what's out list",
       "why": "Sorts familiar tactics into in and out, which invites readers to agree or argue.",
-      "exampleClean": "What's in and what's out for winning new customers:"
+      "exampleClean": "What's in and what's out for winning new customers:",
+      "example_post": "what's in and out for hiring designers this year\n\nOut: take-home projects that take a whole weekend\nIn: a paid hour working through a real problem together\n\nOut: judging people on how polished their portfolio site is\nIn: asking why they made one specific decision\n\nOut: five rounds of interviews with people who ask the same questions\nIn: two rounds, with each interviewer covering something different\n\nOut: \"we're a family\"\nIn: telling candidates the salary and the working hours up front",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "x-new-w10-01",
@@ -888,7 +1304,11 @@
       "type": "format",
       "title": "Doubt a viral claim, then test it live",
       "why": "Starts from a claim people are already discussing, states doubt openly, and promises a result, which gives people a reason to come back.",
-      "exampleClean": "I'd call this BS. Let me try it myself. I'll report back in an hour."
+      "exampleClean": "I'd call this BS. Let me try it myself. I'll report back in an hour.",
+      "example_post": "I'd call this BS.\n\nLet's me try this myself. Will report back in like an hour.",
+      "example_kind": "real",
+      "example_url": "https://x.com/tdinh_me/status/2133394138439819530",
+      "example_author": "@tdinh_me"
     },
     {
       "id": "x-new-w10-03",
@@ -896,7 +1316,11 @@
       "type": "format",
       "title": "Demo of a tool you built for yourself",
       "why": "A small tool made for your own use, shown working on video, is concrete and easy to judge.",
-      "exampleClean": "I built a tiny app to control my home server from my phone. Fast, and it just works. Demo below."
+      "exampleClean": "I built a tiny app to control my home server from my phone. Fast, and it just works. Demo below.",
+      "example_post": "I \"built\" an iPhone Duo app to let me use Skydive on my Mac Mini remotely.\n\nSuper fast. 60fps, audio supported.\n\nIt's called Skywire: https://t.co/uzoocFNeTK",
+      "example_kind": "real",
+      "example_url": "https://x.com/tdinh_me/status/2133439029626732722",
+      "example_author": "@tdinh_me"
     },
     {
       "id": "x-new-w11-01",
@@ -904,7 +1328,11 @@
       "type": "format",
       "title": "Ranked list of other companies in your market",
       "why": "A list of other companies gives everyone on it a reason to share the post, so the brand gets reach without promoting itself.",
-      "exampleClean": "Introducing the 100 fastest-growing small software companies of 2026."
+      "exampleClean": "Introducing the 100 fastest-growing small software companies of 2026.",
+      "example_post": "Ranking the email tools I'd recommend to a small online store:\n\n1. Klaviyo: best for detailed customer segments.\n2. MailerLite: easiest for a simple weekly newsletter.\n3. Kit: best for selling digital products.\n\nWhich one would you rank first?",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "x-new-w11-02",
@@ -912,7 +1340,11 @@
       "type": "format",
       "title": "Tease an event before it happens",
       "why": "The teaser gave people a date to look forward to; the recap after the show did much less.",
-      "exampleClean": "Fancy an encore? Our customer stories night is back. March 14."
+      "exampleClean": "Fancy an encore? Our customer stories night is back. March 14.",
+      "example_post": "Fancy an encore, London?\n\nBill Pay the Musical. IN THE WEST END. 14 December.",
+      "example_kind": "real",
+      "example_url": "https://x.com/tryramp/status/2130320556457079019",
+      "example_author": "@tryramp"
     },
     {
       "id": "linkedin-new-w11-01",
@@ -920,7 +1352,11 @@
       "type": "hook",
       "title": "Stunt recap opened with a contrast line",
       "why": "A one-line contrast sets up an unusual real-world event and makes people want the rest.",
-      "exampleClean": "Most companies ring the bell. We brought a skate ramp."
+      "exampleClean": "Most companies ring the bell. We brought a skate ramp.",
+      "example_post": "Most people ring the bell. Tony Hawk and Bam Margera dropped in.\n\nOn Saturday we built a quarter pipe outside the New York Stock Exchange and ran the finale of Tony Stock: Pro Trader in front of a live crowd.\n\nSkaters love ramps. Businesses do, too.",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/ramp_tony-stock-activity-7518335070370201602-wGMq",
+      "example_author": "@ramp"
     },
     {
       "id": "linkedin-new-w11-03",
@@ -928,7 +1364,11 @@
       "type": "format",
       "title": "Entertainment video that parodies a pop-culture release",
       "why": "Borrowing a well-known release people are waiting for gives a finance brand a joke everyone recognizes.",
-      "exampleClean": "Can't believe we got our product trailer before the next big game release."
+      "exampleClean": "Can't believe we got our product trailer before the next big game release.",
+      "example_post": "can’t believe we got Ramp GTA before we got GTA 6\nramp.com/grandthriftauto",
+      "example_kind": "real",
+      "example_url": "https://www.linkedin.com/posts/ramp_cant-believe-we-got-ramp-gta-before-we-got-activity-7528908789551636480-R8Hu",
+      "example_author": "@ramp"
     },
     {
       "id": "x-new-w12-01",
@@ -936,7 +1376,11 @@
       "type": "hook",
       "title": "Very short mission statement",
       "why": "A very short, bold statement with no setup drew far more engagement than his usual posts.",
-      "exampleClean": "New personal mission. Build the best headshot tool on the internet."
+      "exampleClean": "New personal mission. Build the best headshot tool on the internet.",
+      "example_post": "New personal mission: make booking a local repair as easy as ordering lunch.",
+      "example_kind": "sample",
+      "example_url": null,
+      "example_author": null
     },
     {
       "id": "x-new-w12-02",
@@ -944,7 +1388,11 @@
       "type": "format",
       "title": "Before-and-after cost story from your own business",
       "why": "Real before-and-after numbers from the founder's own business make a lesson concrete, and the punchline invites replies.",
-      "exampleClean": "When I launched, our ad clicks cost $0.30. Then competitors arrived and they went to $4."
+      "exampleClean": "When I launched, our ad clicks cost $0.30. Then competitors arrived and they went to $4.",
+      "example_post": "When I launched HeadshotPro, our Google Ads clicks were like $0.30. We converted at 5-10%.\n\nGolden few months for us. Massive profits.\n\nThen tons of competitors launched and our CPC went to $4.\n\nBidding wars until no one was making a profit anymore.\n\nExcept for Google.",
+      "example_kind": "real",
+      "example_url": "https://x.com/dannypostma/status/2135701068701217104",
+      "example_author": "@dannypostma"
     }
   ]
 }

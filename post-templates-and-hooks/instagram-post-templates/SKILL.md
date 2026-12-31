@@ -2,7 +2,7 @@
 name: instagram-post-templates
 description: "Draft Instagram posts using 11 templates, 11 hooks from RadarPost.ai. Use when writing or rewriting a Instagram post."
 metadata:
-  library_version: "2026.12.31-3"
+  library_version: "2026.12.31-4"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-3. Last updated Dec 31, 2026.
+Library version 2026.12.31-4. Last updated Dec 31, 2026.
 
 11 templates, 11 hooks. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 
@@ -29,6 +29,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** One step per slide
 - **Structure:** Cover slide with the promise, one step per slide, closing slide.
 - **Example:** Slide 1: Meal prep in 20 minutes. Slides 2–5: one step each.
+- **Full example post:** Sample written by RadarPost.
+  > Slide 1: One sheet pan, a week of lunches. Save this for Sunday.
+  > Slide 2: Toss 2 pounds of chicken thighs, 4 chopped sweet potatoes and 2 red onions in olive oil, salt and smoked paprika.
+  > Slide 3: Spread everything on a sheet pan and roast at 425°F for 35 minutes.
+  > Slide 4: Add a bag of green beans for the last 15 minutes so they stay a little crisp.
+  > Slide 5: Divide into containers. Mix plain yogurt with lemon juice and garlic for the sauce.
+  >
+  > Caption: This is the meal prep I make when I know the week is going to be busy. It tastes just as good cold.
 - **Why it works:** Splits a process into steps that readers can swipe through.
 - **When to use:** Workouts, recipes, processes, tutorials.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -38,6 +46,28 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Short vertical video for reach
 - **Structure:** Hook in the first seconds, the demo, caption.
 - **Example:** A 15-second clip of the Sunday meal prep.
+- **Full example post:** Sample written by RadarPost.
+  > 0–3 sec
+  > On screen: The $20 fix for a wobbly chair
+  > Scene: A woodworker pushes a café chair and it rocks across the floor.
+  > Say: "Don't throw this chair out. Watch."
+  >
+  > 3–12 sec
+  > On screen: Take the leg apart
+  > Scene: Close-up of the loose leg coming out of the seat.
+  > Say: "The glue dried out. Scrape off what's left on both sides."
+  >
+  > 12–22 sec
+  > On screen: Reglue and clamp
+  > Scene: Brushing on wood glue, tapping the leg back in, tightening a clamp.
+  > Say: "A little wood glue, put it back together, and clamp it overnight."
+  >
+  > 22–28 sec
+  > On screen: Good as new
+  > Scene: The woodworker sits down and leans back. The chair doesn't move.
+  > Say: "This chair has another ten years in it."
+  >
+  > Caption: We repaired 40 chairs like this for a café downtown last spring.
 - **Why it works:** Gives more chances of a post far exceeding the account's usual engagement.
 - **When to use:** Showing a product or idea in motion.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -47,6 +77,13 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Before, then after
 - **Structure:** Before image, after image, short caption.
 - **Example:** Left: the faded deck. Right: the same deck after refinishing.
+- **Full example post:** Sample written by RadarPost.
+  > Slide 1: Before. This driveway hadn't been cleaned in ten years.
+  > Slide 2: After. One afternoon of pressure washing.
+  >
+  > Caption: You can't tell from the first photo, but there's nice concrete under all that moss. We washed this driveway and front walk in Oak Park yesterday.
+  >
+  > We also do patios, decks and house siding. Send us a photo of yours and we'll give you a price.
 - **Why it works:** Makes the result of the work immediately visible.
 - **When to use:** Local services and transformations.
 - **Evidence:** Small sample. Test it on your own account.
@@ -57,6 +94,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** One job from several angles
 - **Structure:** Cover, then several angles or steps of the same job.
 - **Example:** The finished kitchen: wide shot, counter detail, hardware close-up.
+- **Full example post:** Sample written by RadarPost.
+  > Slide 1: The finished kitchen, seen from the dining room.
+  > Slide 2: The island. White oak cabinets with deep drawers for pots and pans.
+  > Slide 3: Above the stove, handmade tile runs all the way to the ceiling.
+  > Slide 4: The pantry we built into the space under the stairs.
+  > Slide 5: Pull-out trash and recycling bins next to the sink. Our favorite detail on every job.
+  >
+  > Caption: A full kitchen remodel in Lakeview, six weeks from demolition to the first dinner. Which detail would you want in your kitchen?
 - **Why it works:** Shows more of a job than a single photo can.
 - **When to use:** Local and home services showing completed work.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -66,6 +111,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** One product, one clear image
 - **Structure:** One product image, short caption.
 - **Example:** A single jar of overnight oats on a clean background.
+- **Full example post:** Real post by @chobani. [View original](https://www.instagram.com/p/DhGdMUHRRTE/)
+  > Brownie batter fans, this one’s for you. Introducing our Limited Batch Brownie Batter Coffee Creamer. Gooey, rich, and chocolaty. Made with only natural ingredients for the ultimate fudgy brownie lover.
+  >
+  > Find it on shelves near you soon 🤎
 - **Why it works:** Matches the format with the highest median for e-commerce accounts.
 - **When to use:** E-commerce product posts.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -75,6 +124,25 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Creator picks and wears the product
 - **Structure:** Creator intro, the picks, credit.
 - **Example:** A stylist picks a holiday outfit from one brand.
+- **Full example post:** Sample written by RadarPost.
+  > 0–4 sec
+  > On screen: My brother picks my outfit for the fall market
+  > Scene: A creator stands in front of an open closet while her brother pulls out a brown jacket.
+  >
+  > 4–12 sec
+  > On screen: First pick: the corduroy jacket
+  > Scene: She puts on the jacket over a cream sweater.
+  >
+  > 12–20 sec
+  > On screen: Second pick: dark jeans and boots
+  > Scene: Cut to her lacing up brown boots.
+  >
+  > 20–26 sec
+  > On screen: Final look
+  > Scene: She turns around in front of a mirror.
+  > Say: "Okay, I'll admit it. He did a good job."
+  >
+  > Caption: I usually dress myself, but I might hand this job over for the winter market too.
 - **Why it works:** Shows products being chosen and worn in a seasonal situation.
 - **When to use:** Fashion and seasonal styling.
 - **Evidence:** Single post. Test it on your own account.
@@ -85,6 +153,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** A specific resource for a comment
 - **Structure:** “Comment [word] to get [resource].”
 - **Example:** Comment “jars” to get the full meal prep plan.
+- **Full example post:** Real post by @lovable.dev. [View original](https://www.instagram.com/p/DgJElE9M7AD/)
+  > learn how to dj, guitar hero-style
+  >
+  > comment “dj” so we can send you deck hero!
+  >
+  > and tag that friend who just told you “yeah i’m starting to dj” (aka basically everyone in your life)
 - **Why it works:** Offers a concrete resource in exchange for a comment; results vary widely by category.
 - **When to use:** Consumer apps with guides or templates. Results vary by category.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -94,6 +168,21 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Reuse a Reel that already worked on TikTok
 - **Structure:** Proven vertical video, adapted caption.
 - **Example:** The top TikTok meal prep clip, posted as a Reel.
+- **Full example post:** Sample written by RadarPost.
+  > 0–3 sec
+  > On screen: Packing 100 orders before lunch
+  > Scene: Time-lapse of a candle maker lining up jars on a long table.
+  > Say: (no dialogue, music only)
+  >
+  > 3–10 sec
+  > On screen: Every candle gets a handwritten note
+  > Scene: Close-up of the maker writing a name on a card and tucking it into the box.
+  >
+  > 10–18 sec
+  > On screen: The holiday rush at our studio
+  > Scene: Pull back to show stacks of sealed boxes, then the maker drops into a chair and laughs.
+  >
+  > Caption: Every order this week has a little handwritten note inside. Holiday orders close December 10. #handmade #candlemaking
 - **Why it works:** Reuses a tested video without filming a separate version.
 - **When to use:** Repurposing proven creator videos.
 - **Citation:** [RadarPost, Flamme Social Teardown: 53M Views and the Hooks That Did It (December 2026)](https://radarpost.ai/blog/flamme-teardown/); [RadarPost, Cluely Social Teardown: How Controversy and Clippers Drove Millions of Views (December 2026)](https://radarpost.ai/blog/cluely-teardown/); [RadarPost, Pingo AI Social Teardown: Creator Accounts and the App That Talks Back (December 2026)](https://radarpost.ai/blog/pingo-ai-teardown/)
@@ -103,6 +192,16 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Several slides of useful information
 - **Structure:** Cover, information slides, closing slide.
 - **Example:** A creator's carousel on planning a week of content.
+- **Full example post:** Sample written by RadarPost.
+  > Slide 1: How I plan a month of podcast episodes in one afternoon
+  > Slide 2: Open one doc with every question listeners sent me that month.
+  > Slide 3: Group similar questions. Each group becomes one episode.
+  > Slide 4: For each episode, write one sentence: what will the listener be able to do afterward?
+  > Slide 5: Pick the guest by looking for someone I've already had a great private conversation with.
+  > Slide 6: Record all four episodes on the same day, with a 20-minute break between each.
+  > Slide 7: Keep the doc going all month, so next month starts half done.
+  >
+  > Caption: I used to plan every episode the night before recording. Batching gave me my evenings back.
 - **Why it works:** Gives readers several slides of information to work through.
 - **When to use:** Creators teaching or listing.
 - **Evidence:** Single account. Test it on your own account.
@@ -113,6 +212,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** A few hashtags tied to the topic
 - **Structure:** Caption, then 3–5 relevant hashtags.
 - **Example:** #mealprep #highprotein #breakfastideas
+- **Full example post:** Sample written by RadarPost.
+  > Photo: A tray of fresh cinnamon rolls being pulled out of the oven.
+  >
+  > Caption: Our Saturday cinnamon rolls are out at 7 AM. We make 120 of them, and last week they were gone before 10. If you want a whole box, call us on Friday and we'll set one aside.
+  >
+  > #CinnamonRolls #NeighborhoodBakery #WeekendBreakfast #FreshBaked
 - **Why it works:** Labels the topic; the measured difference is small and doesn't prove hashtags caused it.
 - **When to use:** Any post; the measured lift is small.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -122,6 +227,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Show a finished thing a user made with your product
 - **Structure:** The finished creation in use, one line describing it, an optional comment prompt.
 - **Example:** Meet a retro camera app built by one of our users. Comment “camera” for the build guide.
+- **Full example post:** Real post by @lovable.dev. [View original](https://www.instagram.com/p/Df2PxYsBkcc/)
+  > film feelings, digital freedom: meet figicam
+  >
+  > comment “figi” to get instructions on how to build your own!
 - **Why it works:** Shows a fun finished app in use and describes it in one line, instead of opening with a feature list. Public data does not show whether the Reels were boosted.
 - **When to use:** Products whose users create visible work.
 - **Evidence:** Single account. Test it on your own account.
@@ -134,6 +243,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Announce a prize
 - **Structure:** Giveaway line, the prize, how to enter, when.
 - **Example:** Our biggest giveaway yet: one year of free meal plans, drawn Sunday.
+- **Full example post:** Real post by @whatnot. [View original](https://www.instagram.com/p/DgQ999Mi7Xm/)
+  > My biggest giveaway ever? I bought 100 cars and this Sunday I’ll be live on @whatnot giving them to you for free!
+  >
+  > Come join the stream Sunday at 2pm ET, link in bio :)
 - **Why it works:** A prize prompts likes and comments; comments themselves count as engagement.
 - **When to use:** Giveaways and launches with a reward.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -143,6 +256,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Put the product in an everyday moment
 - **Structure:** Personal situation, then how the product fit.
 - **Example:** We're moving this weekend, so breakfast had to be quick and high protein.
+- **Full example post:** Sample written by RadarPost.
+  > Photo: A handwritten list of guest names beside a stack of folded napkins.
+  >
+  > Caption: My sister asked me to host Thanksgiving for 20 people this year, and I realized I didn't own enough chairs. So I borrowed every folding chair from the community center and made a seating plan on the back of an envelope.
+  >
+  > It went so well that she asked me to host the next one too. If you're the one who always ends up hosting, save this as a reminder: borrow the chairs early.
 - **Why it works:** Places the product inside a specific everyday situation.
 - **When to use:** Lifestyle products and routines.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -152,6 +271,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Result plus how little effort it takes
 - **Structure:** Result line with specific numbers.
 - **Example:** Breakfast, solved for the week: 5 jars, 20 minutes.
+- **Full example post:** Sample written by RadarPost.
+  > Slide 1: Weeknight dinner, solved. 20 minutes, 5 ingredients, 4 servings.
+  > Slide 2: Cook 12 ounces of pasta and save a cup of the pasta water.
+  > Slide 3: Toss 2 cups of cherry tomatoes into a hot pan with olive oil.
+  > Slide 4: Add the pasta, a handful of spinach, and some parmesan.
+  > Slide 5: Stir in a splash of pasta water until it turns into a sauce.
+  >
+  > Caption: This is what I make on days when practice runs late.
 - **Why it works:** States the result and how little effort it takes.
 - **When to use:** Quick routines and shortcuts.
 - **Evidence:** Single post. Test it on your own account.
@@ -162,6 +289,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** A joke one community recognizes
 - **Structure:** Setup and punchline, niche hashtags.
 - **Example:** Meal prep influencers on Sunday vs. me on Wednesday.
+- **Full example post:** Real post by @clickup. [View original](https://www.instagram.com/p/DhTKsf6oSbj/)
+  > HR didn’t come to play this Christmas. 😭
+  >
+  > #corporatehumor #workmemes #officehumor
 - **Why it works:** Uses a joke that a specific community recognizes and can pass along.
 - **When to use:** Brands with a clear niche audience.
 - **Evidence:** Single post. Test it on your own account.
@@ -172,6 +303,8 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Two unexpected things, plus a resource
 - **Structure:** Surprising combination, then a comment prompt.
 - **Example:** People are meal prepping a whole week in one pan. Comment “pan” and I'll send the plan.
+- **Full example post:** Real post by @gregisenberg. [View original](https://www.instagram.com/p/DgLjKMqtOkG/)
+  > People are connecting Claude to their 1994 Jeeps. Comment “jeep”, follow me and I’ll send you the GitHub repo.
 - **Why it works:** Combines two unexpected things and offers a resource for people who want to try it.
 - **When to use:** Demos that surprise, with something to send.
 - **Evidence:** Single post. Test it on your own account.
@@ -182,6 +315,21 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Familiar object, unfamiliar setting
 - **Structure:** “[Thing], but [unexpected setting]”.
 - **Example:** Overnight oats, but it's 1885.
+- **Full example post:** Real post by @emergentlabs. [View original](https://www.instagram.com/p/Dg-gphihs3X/)
+  > Tesla Cybertruck, but in 1885 🤠
+  >
+  > I turned the Wild West into a cinematic Tesla commercial with just one single prompt using @emergentlabs Video Agent
+  >
+  > Create your first AI video for FREE and win upto $25,000 in prize money
+  >
+  > Here’s how to enter:
+  > - Join Emergent AI Video Fest
+  > - Create videos from scratch or explore 300+ templates
+  > - Share your video on social media handle
+  >
+  > Comment “Emergent” and I’ll send you the link
+  >
+  > #EmergentVideoAgent #Contest
 - **Why it works:** Puts a familiar object into an unfamiliar setting to create curiosity.
 - **When to use:** Creative product visuals.
 - **Evidence:** Single post. Test it on your own account.
@@ -192,6 +340,8 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Unusual event, then the story
 - **Structure:** Unusual event, “Here's the story.”
 - **Example:** I meal prepped for 30 days straight. Here's what happened.
+- **Full example post:** Real post by @marclouvion. [View original](https://www.instagram.com/p/DdlnxiHNCnr/)
+  > I was paid $112,000 to race in Hyrox Izmir. Here’s the story. Thanks for the warm welcome @hyroxturk and for making such a beautiful sport @hyroxworld. My bidding site: https://hyrox.marclou.com #hyroxworld #hyrox
 - **Why it works:** Leads with an unusual event and promises the explanation.
 - **When to use:** Personal announcements.
 - **Evidence:** Single post. Test it on your own account.
@@ -202,6 +352,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Light personal story featuring the product
 - **Structure:** Small anecdote, playful turn.
 - **Example:** My roommate ate all five jars of my meal prep. All of them.
+- **Full example post:** Sample written by RadarPost.
+  > Photo: A cat sleeping inside an empty cardboard box at a stationery shop.
+  >
+  > Caption: We bought the shop cat a very nice bed last month. She's spent the whole week sleeping in the box it came in.
+  >
+  > The bed is still empty by the window. Anyone know a cat with better taste in furniture?
 - **Why it works:** Shows the product through a light personal story rather than a product description.
 - **When to use:** Consumer brands showing real use.
 - **Evidence:** Single post. Test it on your own account.
@@ -212,6 +368,21 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Show the upgrade in the finished result
 - **Structure:** Finished result, then what made it better.
 - **Example:** This hummus just got a major upgrade with roasted garlic.
+- **Full example post:** Sample written by RadarPost.
+  > Photo: A bowl of tomato soup topped with crispy chili onions.
+  >
+  > Caption: Smooth, tangy and a lot more interesting, this tomato soup gets a crunchy topping with our crispy chili onions.
+  >
+  > What you need:
+  > - 2 cans of crushed tomatoes
+  > - 1 small yellow onion, chopped
+  > - 2 cloves garlic
+  > - 1 cup vegetable broth
+  > - A jar of our crispy chili onions
+  >
+  > Cook the onion and garlic in a little olive oil until soft. Add the tomatoes and broth, simmer for 20 minutes, then blend. Sprinkle the crispy chili onions on top just before serving.
+  >
+  > #TomatoSoup #SoupSeason #PantryRecipes
 - **Why it works:** Introduces the product through a finished result that viewers can see.
 - **When to use:** Food and product improvements.
 - **Evidence:** Single post. Test it on your own account.
@@ -222,6 +393,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Small action now, bigger problem avoided
 - **Structure:** “[Action] now saves you from [problem] later.”
 - **Example:** Twenty minutes of meal prep now saves five rushed mornings later.
+- **Full example post:** Real post by @rsandrewsatl. [View original](https://www.instagram.com/p/Deh3KtXlxie/)
+  > #DidYouKnow heating problems often show up when your system starts working again after months off?
+  >
+  > Dusty smells, strange noises, weak airflow, or uneven heating can all be signs your system needs attention.
+  >
+  > Smiley says don’t wait for a chilly surprise. 😊 Schedule heating service with R.S. Andrews.
+  >
+  > #Heating #HeatingServices #RSAndrews #HomeTips
 - **Why it works:** Connects a small action now with avoiding a larger problem later.
 - **When to use:** Maintenance and prevention services.
 - **Evidence:** Single post. Test it on your own account.
@@ -232,6 +411,15 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** 6–10 words on the first slide
 - **Structure:** Short statement of 6–10 words on slide 1.
 - **Example:** Five breakfasts. Twenty minutes. One pan.
+- **Full example post:** Sample written by RadarPost.
+  > Slide 1: Five things to pack for every road trip
+  > Slide 2: A cooler bag. Gas station snacks get old by hour three.
+  > Slide 3: Downloaded playlists and maps for places with no signal.
+  > Slide 4: A small first-aid kit and a phone charger for every seat.
+  > Slide 5: A trash bag clipped to the back of the seat.
+  > Slide 6: A change of socks. You'll thank yourself eventually.
+  >
+  > Caption: Save this before your next trip, and add what you always bring in the comments.
 - **Why it works:** Tells readers quickly what the carousel contains.
 - **When to use:** Reference and list carousels.
 - **Citation:** [Top Carousels, Instagram Carousel Best Practices (31,969 carousels at the time of review, December 2026)](https://topcarousels.com/blog/instagram-carousel-best-practices)

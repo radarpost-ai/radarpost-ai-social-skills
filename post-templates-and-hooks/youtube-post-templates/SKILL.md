@@ -2,7 +2,7 @@
 name: youtube-post-templates
 description: "Draft YouTube posts using 2 templates, 6 hooks from RadarPost.ai. Use when writing or rewriting a YouTube post."
 metadata:
-  library_version: "2026.12.31-3"
+  library_version: "2026.12.31-4"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-3. Last updated Dec 31, 2026.
+Library version 2026.12.31-4. Last updated Dec 31, 2026.
 
 2 templates, 6 hooks. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 
@@ -31,6 +31,32 @@ Start a YouTube description with a hook, add 2–3 lines about the video, then l
 - **Angle:** Something the viewer can build and use
 - **Structure:** Opening hook, short summary of the video, links or subscribe CTA, hashtags.
 - **Example:** How To Build an AI Content Engine You Can Actually Use
+- **Full example post:** Sample written by RadarPost.
+  > Title: Build a Weekly Budget Spreadsheet in 10 Minutes
+  >
+  > 0–4 sec
+  > On screen: Build a weekly budget with me
+  > Scene: A personal finance coach opens a blank spreadsheet.
+  > Say: "Open a blank spreadsheet and follow along."
+  >
+  > 4–14 sec
+  > On screen: Column A: categories
+  > Scene: Typing rent, groceries, transport, savings, fun.
+  > Say: "List your categories down the first column."
+  >
+  > 14–26 sec
+  > On screen: Columns B and C: planned and spent
+  > Scene: Entering $150 planned for groceries and $120 spent.
+  > Say: "Put what you plan to spend next to what you actually spent."
+  >
+  > 26–38 sec
+  > On screen: Column D: what's left
+  > Scene: Typing =B2-C2 and dragging it down.
+  > Say: "Subtract spent from planned, then drag the formula down."
+  >
+  > 38–43 sec
+  > On screen: Update it every Sunday
+  > Say: "Fill it in once a week. That's the whole system."
 - **Why it works:** Focuses on something the viewer can build and use.
 - **When to use:** Tutorials and build-alongs.
 - **Evidence:** Single account. Test it on your own account.
@@ -41,6 +67,28 @@ Start a YouTube description with a hook, add 2–3 lines about the video, then l
 - **Angle:** Host a big event and title the video around its size
 - **Structure:** “I hosted / threw the biggest [event]”, the event footage, the payoff.
 - **Example:** I Threw the Biggest Team Offsite in Austin
+- **Full example post:** Sample written by RadarPost.
+  > Title: I Invited 500 Strangers to Build a Giant LEGO City in My Warehouse
+  >
+  > 0–5 sec
+  > On screen: 500 strangers. 1 warehouse. 100,000 bricks.
+  > Scene: Wide shot of a warehouse floor covered in tables full of LEGO bricks as crowds walk in.
+  > Say: "Today we're building an entire city in eight hours, and nobody knows what it's going to look like."
+  >
+  > 5–20 sec
+  > On screen: Hour 1
+  > Scene: Teams sorting bricks by color and sketching street layouts.
+  > Say: "Each table gets one block. They have to connect their roads to the tables next to them."
+  >
+  > 20–35 sec
+  > On screen: Hour 6
+  > Scene: A group carefully carries a tall tower across the room.
+  > Say: "This is where things got tense."
+  >
+  > 35–45 sec
+  > On screen: The finished city
+  > Scene: Overhead shot of the completed city, with people cheering around it.
+  > Say: "Same time next year?"
 - **Why it works:** A big event built around the company gives viewers an occasion to watch. Whether these videos were paid promotion or organic is not visible from the listing.
 - **When to use:** Events, parties and competitions built around the company.
 - **Citation:** [www.youtube.com](https://www.youtube.com/watch?v=xoneIe4x6Sw); [www.youtube.com](https://www.youtube.com/watch?v=FggIs07eIes); [www.youtube.com](https://www.youtube.com/watch?v=3R_UWQ7flK8)
@@ -52,6 +100,26 @@ Start a YouTube description with a hook, add 2–3 lines about the video, then l
 - **Angle:** Walkthrough of a real workflow
 - **Structure:** “How We Run [function] With [tool]”.
 - **Example:** How We Run Content With an AI Assistant
+- **Full example post:** Sample written by RadarPost.
+  > Title: How We Run a 200-Student Music School With One Shared Calendar
+  >
+  > 0–3 sec
+  > On screen: 200 students, 12 teachers, 1 calendar
+  > Say: "Every lesson, recital and makeup class at our school lives in this one calendar."
+  >
+  > 3–15 sec
+  > On screen: Teachers update their own availability
+  > Scene: Screen recording of a teacher blocking off a week.
+  > Say: "Teachers mark when they're away, and parents can only book open slots."
+  >
+  > 15–28 sec
+  > On screen: Friday check
+  > Scene: The owner filters the calendar by missed lessons.
+  > Say: "Every Friday I check missed lessons and send those families a link to rebook."
+  >
+  > 28–35 sec
+  > On screen: Full walkthrough below
+  > Say: "The full setup is in the longer video on my channel."
 - **Why it works:** Promises a concrete walkthrough of an actual workflow.
 - **When to use:** Showing how a team uses a tool.
 - **Evidence:** Single account. Test it on your own account.
@@ -62,6 +130,27 @@ Start a YouTube description with a hook, add 2–3 lines about the video, then l
 - **Angle:** Promise a clear change
 - **Structure:** “[Tool] Completely Transformed My [area]”.
 - **Example:** This AI Workflow Completely Transformed My Marketing
+- **Full example post:** Sample written by RadarPost.
+  > Title: This Label Printer Completely Transformed My Etsy Shop
+  >
+  > 0–3 sec
+  > On screen: From 3 hours of packing to 1
+  > Scene: The creator splits a before clip of handwritten envelopes with an after clip of printed labels.
+  > Say: "I used to spend every evening writing out shipping labels by hand."
+  >
+  > 3–15 sec
+  > On screen: Print the whole day's orders at once
+  > Scene: The creator clicks print and labels come out of a small printer.
+  > Say: "Now I download the day's orders and print every label in one go."
+  >
+  > 15–27 sec
+  > On screen: More time for making earrings
+  > Scene: The creator working at a jewelry bench.
+  > Say: "That's two extra hours a day at my bench, which is the part I actually like."
+  >
+  > 27–32 sec
+  > On screen: Worth it after the first busy week
+  > Say: "If you ship more than ten orders a week, get one."
 - **Why it works:** Promises a clear change in a specific area of work.
 - **When to use:** Tool reviews and results.
 - **Evidence:** Single account. Test it on your own account.
@@ -72,6 +161,27 @@ Start a YouTube description with a hook, add 2–3 lines about the video, then l
 - **Angle:** Connect a new topic to a known one
 - **Structure:** “[New thing] Is The New [known thing]”.
 - **Example:** AI Agents Are The New Content Calendar
+- **Full example post:** Sample written by RadarPost.
+  > Title: Customer Support Is The New Product Team
+  >
+  > 0–4 sec
+  > On screen: Customer support is the new product team
+  > Scene: A support lead sits in front of a wall covered in sticky notes.
+  > Say: "Most of the features we shipped this year started as support tickets."
+  >
+  > 4–16 sec
+  > On screen: Read 50 tickets every Monday
+  > Scene: Close-up of a spreadsheet grouping similar complaints.
+  > Say: "Every Monday, our product manager reads 50 tickets before looking at the roadmap."
+  >
+  > 16–28 sec
+  > On screen: "Can't find my receipt" became a feature
+  > Scene: Screen recording showing a receipt download button.
+  > Say: "People kept asking for old receipts. We added a download button, and those tickets stopped coming in."
+  >
+  > 28–33 sec
+  > On screen: Your users are already telling you
+  > Say: "Your support inbox is a list of what to build next."
 - **Why it works:** Connects a new subject to one the audience already knows.
 - **When to use:** Explaining emerging ideas.
 - **Evidence:** Single account. Test it on your own account.
@@ -82,6 +192,27 @@ Start a YouTube description with a hook, add 2–3 lines about the video, then l
 - **Angle:** Unusual result, then the method
 - **Structure:** “[Unexpected result]. Here's How”.
 - **Example:** Our Small Team Now Publishes Like an Agency. Here's How
+- **Full example post:** Sample written by RadarPost.
+  > Title: Our Restaurant Cut the Menu in Half and Sales Went Up. Here's How
+  >
+  > 0–4 sec
+  > On screen: 40 dishes → 20 dishes
+  > Scene: A chef tears an old menu in half and holds up the new one.
+  > Say: "We cut our menu in half last spring. Since then, we've been busier than ever."
+  >
+  > 4–15 sec
+  > On screen: Keep what people reorder
+  > Scene: The chef points to a list on a clipboard.
+  > Say: "We kept the dishes regulars ordered again and again, plus a few favorites from the kitchen."
+  >
+  > 15–27 sec
+  > On screen: Faster plates, less waste
+  > Scene: Plates leaving the kitchen pass.
+  > Say: "Food comes out faster, we throw away less, and the cooks finally get to know every dish."
+  >
+  > 27–33 sec
+  > On screen: What would you cut?
+  > Say: "Look at what you're offering and ask what people would actually miss."
 - **Why it works:** States an unusual result and promises the method.
 - **When to use:** Case studies.
 - **Evidence:** Single account. Test it on your own account.
@@ -92,6 +223,27 @@ Start a YouTube description with a hook, add 2–3 lines about the video, then l
 - **Angle:** Predict that a new tool will create many wealthy users
 - **Structure:** “[Tool] Will Create [large number] [winners]”.
 - **Example:** This AI Tool Will Create 1,000 Millionaires
+- **Full example post:** Sample written by RadarPost.
+  > Title: Home 3D Printers Will Create 10,000 New Businesses
+  >
+  > 0–4 sec
+  > On screen: A business on your desk
+  > Scene: A 3D printer finishes a small replacement part for a kitchen appliance.
+  > Say: "I think home 3D printers are going to create thousands of small businesses."
+  >
+  > 4–16 sec
+  > On screen: Start with something people break
+  > Scene: The creator shows a shelf of spare knobs, clips and brackets.
+  > Say: "Look for small parts that companies won't sell on their own."
+  >
+  > 16–28 sec
+  > On screen: Sell locally first
+  > Scene: The creator hands a bag to a customer at a repair shop.
+  > Say: "Take a few samples to local repair shops before you build a website."
+  >
+  > 28–33 sec
+  > On screen: What would you print?
+  > Say: "Tell me the thing in your house you wish you could replace."
 - **Why it works:** Pairs a named tool with a large predicted payoff.
 - **When to use:** Videos about new tools and opportunities.
 - **Citation:** [www.youtube.com](https://www.youtube.com/watch?v=tpZOU1ugODQ); [www.youtube.com](https://www.youtube.com/watch?v=Y3W1Es5xiMo); [x.com](https://x.com/gregisenberg/status/2137236965057830913)
@@ -101,6 +253,27 @@ Start a YouTube description with a hook, add 2–3 lines about the video, then l
 - **Angle:** Lead the title with a specific amount of money and how it was earned
 - **Structure:** The money figure, the time frame, how it was earned.
 - **Example:** I Made $20,000 in a Day With an App I Built in 24 Hours
+- **Full example post:** Sample written by RadarPost.
+  > Title: How My Weekend Market Stall Made $50,000 in Its First Year
+  >
+  > 0–4 sec
+  > On screen: $50,000 from a weekend stall
+  > Scene: The creator stands behind a farmers market table filled with hot sauce bottles.
+  > Say: "Last year I started selling hot sauce on Saturdays. Here's how it turned into $50,000."
+  >
+  > 4–15 sec
+  > On screen: Start with 3 flavors
+  > Scene: Close-up of three bottles.
+  > Say: "I only made three flavors, so I wasn't spending all week in the kitchen."
+  >
+  > 15–27 sec
+  > On screen: Samples sell the bottles
+  > Scene: Customers tasting sauce on small chips.
+  > Say: "Almost everyone who tried a sample bought a bottle."
+  >
+  > 27–33 sec
+  > On screen: Full breakdown on my channel
+  > Say: "I go through all my costs in the full video."
 - **Why it works:** Most of his recent titles lead with a revenue figure.
 - **When to use:** Build-in-public and income videos.
 - **Citation:** [marclou.com](https://marclou.com)

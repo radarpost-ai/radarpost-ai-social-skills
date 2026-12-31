@@ -2,7 +2,7 @@
 name: bluesky-post-templates
 description: "Draft Bluesky posts using 3 templates, 1 timing note from RadarPost.ai. Use when writing or rewriting a Bluesky post."
 metadata:
-  library_version: "2026.12.31-3"
+  library_version: "2026.12.31-4"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-3. Last updated Dec 31, 2026.
+Library version 2026.12.31-4. Last updated Dec 31, 2026.
 
 3 templates, 1 timing note. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 
@@ -29,6 +29,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Image plus a caption that explains it
 - **Structure:** Image, caption that explains it.
 - **Example:** Screenshot of the reporting template, with a caption on what each column tracks.
+- **Full example post:** Real post by @dannypostma.com. [View original](https://bsky.app/profile/dannypostma.com/post/3ldmycfshv32w)
+  > After 1.5 months of either burning season or heavy rain season we finally have a clear day.
+  >
+  > Funny how much my mood depends on blue in the sky. Instantly feeling much better.
 - **Why it works:** Performed better than the same accounts' usual posts.
 - **When to use:** Most posts; images beat plain text.
 - **Citation:** [Best time to post on Bluesky, and what matters more: data from 32,373 posts (Sep 2026)](https://telegra.ph/What-actually-gets-engagement-on-Bluesky-450-accounts-32373-posts-Sep-2026-09-28)
@@ -38,6 +42,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** One idea across 2–4 posts
 - **Structure:** 2–4 connected posts.
 - **Example:** 1/3 We open-sourced our reporting template. 2/3 What's inside. 3/3 Where to get it.
+- **Full example post:** Sample written by RadarPost.
+  > 1/ I've edited other people's newsletters for ten years. The most common problem is starting three paragraphs before the story actually begins.
+  >
+  > 2/ Find the first sentence where something happens or you make a claim. Read from there to the end.
+  >
+  > 3/ If the piece still makes sense, delete everything above that sentence. Save the deleted part in another doc if it makes you feel better.
 - **Why it works:** Allows a longer explanation while staying within Bluesky's post length.
 - **When to use:** Longer explanations.
 - **Citation:** [Best time to post on Bluesky, and what matters more: data from 32,373 posts (Sep 2026)](https://telegra.ph/What-actually-gets-engagement-on-Bluesky-450-accounts-32373-posts-Sep-2026-09-28)
@@ -47,6 +57,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Share a link with an image, not a bare link card
 - **Structure:** Caption, link, attached image.
 - **Example:** Link to the template, plus a screenshot of it.
+- **Full example post:** Sample written by RadarPost.
+  > Image: Volunteers beside the finished garden beds.
+  >
+  > Our neighborhood garden opened this weekend. Twenty households built it together, and there's room for more growers next year.
+  >
+  > Photos and sign-ups: https://example.org/community-garden
 - **Why it works:** Avoids the two formats that underperformed in the study.
 - **When to use:** Sharing other pages.
 - **Citation:** [Best time to post on Bluesky, and what matters more: data from 32,373 posts (Sep 2026)](https://telegra.ph/What-actually-gets-engagement-on-Bluesky-450-accounts-32373-posts-Sep-2026-09-28)
@@ -58,6 +74,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Pick the template before the hour
 - **Structure:** Not a post template. A planning note.
 - **Example:** Choose image, thread or link-plus-image first; timing mattered much less.
+- **Full example post:** Sample written by RadarPost.
+  > Image: A blue-green handmade ceramic mug.
+  >
+  > The new stoneware mugs came out of the kiln this morning. Each one holds about 12 ounces, and no two glazes are quite alike. In the shop on Saturday.
 - **Why it works:** In this study, the choice of format was associated with a larger difference than timing.
 - **When to use:** Planning what to post.
 - **Citation:** [Best time to post on Bluesky, and what matters more: data from 32,373 posts (Sep 2026)](https://telegra.ph/What-actually-gets-engagement-on-Bluesky-450-accounts-32373-posts-Sep-2026-09-28)

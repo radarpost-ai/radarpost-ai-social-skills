@@ -2,7 +2,7 @@
 name: x-post-templates
 description: "Draft X posts using 15 templates, 15 hooks from RadarPost.ai. Use when writing or rewriting a X post."
 metadata:
-  library_version: "2026.12.31-3"
+  library_version: "2026.12.31-4"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-3. Last updated Dec 31, 2026.
+Library version 2026.12.31-4. Last updated Dec 31, 2026.
 
 15 templates, 15 hooks. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 
@@ -29,6 +29,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** One original thought, standing alone
 - **Structure:** One to three short lines. No link, no quote.
 - **Example:** Most onboarding flows fail because they explain the product before showing it.
+- **Full example post:** Real post by @tdinh_me. [View original](https://x.com/tdinh_me/status/2134557259560857827)
+  > Next big thing is to enhance AI collaboration, not delegation.
+  >
+  > Designed with AI, not designed by AI.
+  >
+  > Faster feedback loop is super satisfying!
 - **Why it works:** Lets the idea stand on its own; link posts and quote posts did worse.
 - **When to use:** Opinions, lessons and observations without a link.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -38,6 +44,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Show the product or process in native video
 - **Structure:** Short caption, native video.
 - **Example:** A 30-second screen recording of a post going from idea to scheduled.
+- **Full example post:** Real post by @Lovable. [View original](https://x.com/Lovable/status/2133564132884713865)
+  > You can now build native mobile apps with Lovable.
+  >
+  > Convert an existing web app or start a new one. Lovable prepares your listing, checks against app store guidelines, and helps you iterate to get it approved.
 - **Why it works:** Videos made up a larger share of breakout posts than of all X posts during the holidays.
 - **When to use:** Demos, builds, before-and-after clips.
 - **Citation:** [RadarPost, Holiday Social Media: More Posts, Less Engagement (December 2026)](https://radarpost.ai/blog/holiday-social-media-2026/)
@@ -47,6 +57,28 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Back the claim with visible proof
 - **Structure:** Claim line, concrete detail, screenshot.
 - **Example:** Activation doubled after we cut four steps. Screenshot of the chart attached.
+- **Full example post:** Real post by @ericosiu. [View original](https://x.com/ericosiu/status/2126371390928642249) Excerpt. Long post (paid X account).
+  > You are not thinking big enough with your AEO/SEO asks.
+  >
+  > Most teams ask AI to write SEO posts faster.
+  >
+  > Too small.
+  >
+  > Ask your bots for the AEO work no human team could ever staff.
+  >
+  > Be unreasonable.
+  >
+  > Check 5,000 buyer questions across 6 AI models. Every day.
+  >
+  > Ask the same question 100 ways: 10 personas, 4 regions, real buyer wording.
+  >
+  > Log every citation a competitor earns, and diff who got cited and who vanished each morning.
+  >
+  > Audit what each model believes about you vs rivals, then fix the gaps.
+  >
+  > Plant canary facts and watch which ones AI picks up and spreads.
+  >
+  > …
 - **Why it works:** Provides visible evidence and a reference readers can save.
 - **When to use:** Results, dashboards, specs.
 - **Evidence:** Single account. Test it on your own account.
@@ -57,6 +89,8 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** One point in 140 characters or fewer
 - **Structure:** One line, 140 characters max.
 - **Example:** Shorter onboarding, more activated users.
+- **Full example post:** Real post by @hnshah. [View original](https://x.com/hnshah/status/2137976190799401019)
+  > A lot of founders are using AI to get even better at avoiding distribution.
 - **Why it works:** Keeps a single idea quick to read.
 - **When to use:** Sharp observations and one-liners.
 - **Citation:** [Sujan Patel, B2B X Viral Hooks: 6,055-Post Study](https://sujanpatel.com/ai-resources/b2b-x-viral-study/)
@@ -66,6 +100,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Join a conversation that's already happening with your own view
 - **Structure:** Quote a post people are discussing, add a clear view in 1–5 lines, and stop. Have a real opinion; don't just agree.
 - **Example:** Quote post: a thread on solo founders. Your take: teams of one will outbuild teams of ten, and here's why.
+- **Full example post:** Real post by @dannypostma. [View original](https://x.com/dannypostma/status/2133395685848539179)
+  > Jumping on the xQc hype train, I think what you can see here is how much experience (living life) and yes taste are going to be more and more important.
+  >
+  > He has probably played a ton of games, which means unconsciously he knows what is fun, what game play mechanics make sense
 - **Why it works:** Joins a conversation already happening. The guide's rule is to have a real opinion, not just agree.
 - **When to use:** Reacting to posts people are discussing.
 - **Citation:** [x.com](https://x.com/levelsio/status/2137130869139931146); [x.com](https://x.com/dannypostma/status/2133395685848539179)
@@ -75,6 +113,16 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Share a personal observation from a place you visited
 - **Structure:** A personal note about a real place, with photos.
 - **Example:** Back in Lisbon after four years. The coffee is still the best part. Three photos from the trip.
+- **Full example post:** Real post by @levelsio. [View original](https://x.com/levelsio/status/2136832586206814611) Long post (paid X account).
+  > One of my favorite coffee places is a Brazilian cafe called "The Coffee"
+  >
+  > It's started by two guys from Curitiba (in Brazil) and ran from Brazil who act as if it's from Tokyo, Japan
+  >
+  > Even the logo has Japanese characters and their domain name is .jp!
+  >
+  > They even opened a cafe in Tokyo to push it further
+  >
+  > Great coffee and great LARP 😂
 - **Why it works:** A personal observation about a real place, with photos, reads as everyday life rather than promotion.
 - **When to use:** Travel, events, conferences and everyday moments.
 - **Citation:** [x.com](https://x.com/levelsio/status/2136832586206814611); [x.com](https://x.com/levelsio/status/2137765288414241133); [www.linkedin.com](https://www.linkedin.com/posts/gisenberg_i-spent-48-hours-in-sf-with-billionaires-activity-7516183496734793728-waLL)
@@ -84,6 +132,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Promise an outcome, then walk through the steps across several images
 - **Structure:** Outcome in the first line, one step per image, closing slide.
 - **Example:** how to plan a month of posts in one afternoon. 8 slides, one step each.
+- **Full example post:** Sample written by RadarPost.
+  > Caption: how to plan your first 10K race in 8 weeks
+  >
+  > Image 1: how to plan your first 10K race in 8 weeks
+  > Image 2: Weeks 1–2: run 3 times a week, mixing 4 minutes of running with 1 minute of walking.
+  > Image 3: Weeks 3–5: keep one run longer each week. Add half a mile to your weekend run.
+  > Image 4: Weeks 6–7: add a few short, faster stretches to one midweek run.
+  > Image 5: Week 8: run less, sleep more, and lay out your clothes the night before.
 - **Why it works:** Slides walk through the steps of a promised outcome, so readers save the post to use later.
 - **When to use:** How-to guides readers will want to save.
 - **Evidence:** Single account. Test it on your own account.
@@ -94,6 +150,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Offer a long video as a complete free course
 - **Structure:** What the course teaches, how long it is, “here it is for free”, the video.
 - **Example:** A 2-hour crash course on planning content with AI. Here it is, free.
+- **Full example post:** Real post by @gregisenberg. [View original](https://x.com/gregisenberg/status/2137705438259085554)
+  > how to become a top 1% marketing engineer (using ai agents + open source to grow your business)
+  >
+  > 2 hour crash course
+  >
+  > here it is for free
 - **Why it works:** Presents a long video as a complete course and says it is free, which gives readers a reason to bookmark it.
 - **When to use:** Long tutorials and crash courses.
 - **Evidence:** Single account. Test it on your own account.
@@ -104,6 +166,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Lay out a practical plan as short lines in order
 - **Structure:** A title line, then one short step per line, in order.
 - **Example:** The weekend launch plan: > pick one product > price it at $49 > post it everywhere > reply to every comment
+- **Full example post:** Real post by @marclou. [View original](https://x.com/marclou/status/2135282365547348214)
+  > > productize this
+  > > $79
+  > > sell as “Christmas gift”
+  > > run Meta ads
+  > > 🤑
 - **Why it works:** Short quoted lines lay out a play in order, and readers saved it: bookmarks beat likes.
 - **When to use:** Playbooks and tactics readers will save.
 - **Citation:** [x.com](https://x.com/marclou/status/2135282365547348214); [x.com](https://x.com/gregisenberg/status/2134831458250326025)
@@ -113,6 +181,34 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** List a year of results in one post
 - **Structure:** “[Year] as a [role]”, then a list of results, optionally compared with a year ago.
 - **Example:** 2026 as a solo founder: - Launched 4 products - Reached 10,000 users - Hired my first teammate
+- **Full example post:** Real post by @marclou. [View original](https://x.com/marclou/status/2138239366292201547) Long post (paid X account).
+  > 2026 as a solo entrepreneur
+  >
+  > 💰 Made $1.2M with my 43 startups
+  > 📈 Made $102K in the stock market
+  > 🧑‍💻 Grew my SaaS DataFast to $30K MRR
+  > 🤝 Helped 254 founders get acquired on TrustMRR
+  > 🐥 Reached 435K followers on 𝕏
+  > ⛔️ 0 meetings
+  > 📚 Wrote my first book (17,000 downloads)
+  > ✈️ Traveled to 10 countries
+  > 🇨🇾 Found my new home in Cyprus
+  > 🏋️ Exercised for 337 days (426 hours)
+  > 🌙 Slept 8h09 per night
+  > 💦 Increased my VO₂ max from 57.4 to 61.9
+  > 💪 Sold ads on my body for $112K
+  > 🏃 Finished 5 HYROX races
+  > 🦵 Squatted 125kg for 5 reps
+  > 💪 Benched press 105kg for 5 reps
+  > ❤️ Celebrated 10 years with my wife
+  >
+  > Last year I wished for peace of mind, discipline and more startups.
+  >
+  > I got all 3.
+  >
+  > Same again in 2027 please 🙏
+  >
+  > Happy New Year ✨
 - **Why it works:** A year-end list gives readers many checkable results in one post.
 - **When to use:** Year-end reviews.
 - **Evidence:** Single post. Test it on your own account.
@@ -123,6 +219,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Question a popular claim, then test it and report back
 - **Structure:** The claim, your doubt, “let me try this myself”, then results as replies to your own post.
 - **Example:** I'd call this BS. Let me try it myself. I'll report back in an hour.
+- **Full example post:** Real post by @tdinh_me. [View original](https://x.com/tdinh_me/status/2133394138439819530)
+  > I'd call this BS.
+  >
+  > Let's me try this myself. Will report back in like an hour.
 - **Why it works:** Starts from a claim people are already discussing, states doubt openly, and promises a result, which gives people a reason to come back.
 - **When to use:** Viral claims, demos and trends worth checking.
 - **Evidence:** Single post. Test it on your own account.
@@ -133,6 +233,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Show a tool you built to solve your own problem
 - **Structure:** What you built and why, one or two lines on how it works, a video demo.
 - **Example:** I built a tiny app to control my home server from my phone. Fast, and it just works. Demo below.
+- **Full example post:** Real post by @tdinh_me. [View original](https://x.com/tdinh_me/status/2133439029626732722)
+  > I "built" an iPhone Duo app to let me use Skydive on my Mac Mini remotely.
+  >
+  > Super fast. 60fps, audio supported.
+  >
+  > It's called Skywire: https://t.co/uzoocFNeTK
 - **Why it works:** A small tool made for your own use, shown working on video, is concrete and easy to judge.
 - **When to use:** Side projects, internal tools and demos.
 - **Evidence:** Single account. Test it on your own account.
@@ -143,6 +249,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Rank other companies in your market so they share the post
 - **Structure:** Announce the list, say what it ranks, share the list or link.
 - **Example:** Introducing the 100 fastest-growing small software companies of 2026.
+- **Full example post:** Sample written by RadarPost.
+  > Ranking the email tools I'd recommend to a small online store:
+  >
+  > 1. Klaviyo: best for detailed customer segments.
+  > 2. MailerLite: easiest for a simple weekly newsletter.
+  > 3. Kit: best for selling digital products.
+  >
+  > Which one would you rank first?
 - **Why it works:** A list of other companies gives everyone on it a reason to share the post, so the brand gets reach without promoting itself.
 - **When to use:** Industry lists, rankings and reports.
 - **Citation:** [x.com](https://x.com/tryramp/status/2128572028538306893); [www.linkedin.com](https://www.linkedin.com/posts/ramp_introducing-ramp-rate-100-the-100-fastest-growing-activity-7534337736707723265-ClHD)
@@ -152,6 +266,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Give people a date to look forward to
 - **Structure:** A teaser question, the event name, the date, a clip or image.
 - **Example:** Fancy an encore? Our customer stories night is back. March 14.
+- **Full example post:** Real post by @tryramp. [View original](https://x.com/tryramp/status/2130320556457079019)
+  > Fancy an encore, London?
+  >
+  > Bill Pay the Musical. IN THE WEST END. 14 December.
 - **Why it works:** The teaser gave people a date to look forward to; the recap after the show did much less.
 - **When to use:** Events, launches and live shows before they happen.
 - **Citation:** [x.com](https://x.com/tryramp/status/2130320556457079019)
@@ -161,6 +279,16 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Tell how a cost in your own business changed, with your own numbers
 - **Structure:** The cost before, what changed, the cost after, a punchline.
 - **Example:** When I launched, our ad clicks cost $0.30. Then competitors arrived and they went to $4.
+- **Full example post:** Real post by @dannypostma. [View original](https://x.com/dannypostma/status/2135701068701217104)
+  > When I launched HeadshotPro, our Google Ads clicks were like $0.30. We converted at 5-10%.
+  >
+  > Golden few months for us. Massive profits.
+  >
+  > Then tons of competitors launched and our CPC went to $4.
+  >
+  > Bidding wars until no one was making a profit anymore.
+  >
+  > Except for Google.
 - **Why it works:** Real before-and-after numbers from the founder's own business make a lesson concrete, and the punchline invites replies.
 - **When to use:** Lessons from pricing, ads or operations.
 - **Evidence:** Single post. Test it on your own account.
@@ -173,6 +301,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Say what launched, immediately
 - **Structure:** “Introducing”, “NEW:” or “Meet” + what launched.
 - **Example:** Introducing instant scheduling: type a prompt, get a week of posts.
+- **Full example post:** Real post by @Lovable. [View original](https://x.com/Lovable/status/2132499586174669194)
+  > Introducing Gift Studio.
+  >
+  > This year, make them a gift instead of buying one.
+  >
+  > Answer a few questions about someone you love. Create a one-of-a-kind app just for them, wrap it, and send it.
 - **Why it works:** Tells readers immediately what is new.
 - **When to use:** Launch day posts and feature releases.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/); [RadarPost, Lovable Social Teardown: Why Reels of Finished Apps Beat Feature Announcements (December 2026)](https://radarpost.ai/blog/lovable-teardown/)
@@ -182,6 +316,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Give readers something to save and use
 - **Structure:** “Steal this:” + the resource, then what's inside.
 - **Example:** Steal this: our hook checklist for product launches.
+- **Full example post:** Real post by @ericosiu. [View original](https://x.com/ericosiu/status/2135495606747459923) Excerpt. Long post (paid X account).
+  > Steal this. We open-sourced a hook-steal skill that watches top accounts in your space and builds a library of short-form formats worth shooting.
+  >
+  > Drop it into Claude Code or whatever agent you use, then say...
+  >
+  > "Read this file. Watch these 3 to 6 Instagram accounts, pull their last 25 posts each, classify every post as STEAL, WATCH or SKIP, and refresh our hook shelf with templates and 3 filled examples for our topics."
+  >
+  > …
 - **Why it works:** Gives readers something they can save and use.
 - **When to use:** Templates, skills, checklists, open-source resources.
 - **Citation:** [Sujan Patel, B2B X Viral Hooks: 6,055-Post Study](https://sujanpatel.com/ai-resources/b2b-x-viral-study/); [RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)](https://radarpost.ai/blog/eric-siu-teardown/); [RadarPost, Cluely Social Teardown: How Controversy and Clippers Drove Millions of Views (December 2026)](https://radarpost.ai/blog/cluely-teardown/)
@@ -191,6 +333,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Advice framed by a concrete constraint
 - **Structure:** “If I had to [goal] in [time] with [constraint], here's what I'd do:”, then steps.
 - **Example:** If I had to book 20 meetings in 30 days with no budget, here's what I'd do:
+- **Full example post:** Real post by @neilpatel. [View original](https://x.com/neilpatel/status/2137322651018273086) Long post (paid X account).
+  > If I had to start marketing a business tomorrow with a $0 software budget, these are the tools I’d use.
+  >
+  > I could see what my competitors are advertising, find out what customers are searching for, identify SEO opportunities and see where visitors are dropping off my website.
+  >
+  > All without paying for a subscription.
+  >
+  > I put together 30 tools across six marketing categories that you can start using for free.
 - **Why it works:** Frames advice as a concrete situation with constraints.
 - **When to use:** Playbooks and how-to advice.
 - **Evidence:** Small sample. Test it on your own account.
@@ -201,6 +351,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Open with a finding from data
 - **Structure:** “We looked at [N] [things].” + what the best ones did.
 - **Example:** We looked at 500 onboarding flows. The ones that activated users did one thing.
+- **Full example post:** Real post by @siegemedia. [View original](https://x.com/siegemedia/status/2093067928979538037)
+  > We analyzed 500+ sites to benchmark GA4 engagement rate by industry.
+  >
+  > The median was 51%, with e-commerce and retail leading the way.
+  >
+  > If your rate sits below your industry's median, the answer may not be more content. It may be matching what you publish to the traffic's intent.
 - **Why it works:** Offers a finding grounded in observed data.
 - **When to use:** Research, benchmarks, teardowns.
 - **Evidence:** Small sample. Test it on your own account.
@@ -211,6 +367,15 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Name the group the post is for
 - **Structure:** “PSA to anyone [doing X]:” + the point.
 - **Example:** PSA to anyone rebuilding onboarding:
+- **Full example post:** Real post by @Kazanjy. [View original](https://x.com/Kazanjy/status/2127162714120126515)
+  > Founders: Have a standard 'going dark' sequence:
+  >
+  > 1. Friendly check-in
+  > 2. Share new case study/ROI data
+  > 3. Direct 'still interested?' ask
+  > 4. Break up email
+  >
+  > Don't let deals die from neglect.
 - **Why it works:** Tells a defined group that the post is for them.
 - **When to use:** Tips aimed at one role or niche.
 - **Citation:** [Sujan Patel, B2B X Viral Hooks: 6,055-Post Study](https://sujanpatel.com/ai-resources/b2b-x-viral-study/)
@@ -220,6 +385,22 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Start with a question
 - **Structure:** Question in the first line, optional context after.
 - **Example:** What's the one onboarding step your users always skip?
+- **Full example post:** Real post by @marclou. [View original](https://x.com/marclou/status/2136426995223580856) Long post (paid X account).
+  > Is the SaaSpocalypse real?
+  >
+  > I looked at 9,700+ startups on TrustMRR. They made $341M in the last 12 months, verified by Stripe and other payment providers.
+  >
+  > 🔻 Monthly churn, same 352 startups:
+  >
+  > - Dec 2025: 10.6%
+  > - Dec 2026: 10.5%
+  >
+  > 🌱 Startups growing 3 months after joining (2,187 startups):
+  >
+  > - Joined Nov–Feb: 37%
+  > - Joined Mar–Jul: 39%
+  >
+  > (data mostly medium-small SaaS, AI tools and mobile apps)
 - **Why it works:** Starts the post with something the reader may want answered; X studies disagree on this hook.
 - **When to use:** Conversation starters. Results are mixed across studies.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/); [Sujan Patel, B2B X Viral Hooks: 6,055-Post Study](https://sujanpatel.com/ai-resources/b2b-x-viral-study/)
@@ -229,6 +410,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Present your reply to a news story as news of its own
 - **Structure:** “BREAKING:” + who responds + to what, often with a video reply.
 - **Example:** BREAKING: our CEO responds to this week's review.
+- **Full example post:** Real post by @im_roy_lee. [View original](https://x.com/im_roy_lee/status/2031020809376932049)
+  > BREAKING:
+  >
+  > Cluely CEO officially responds to TechCrunch
 - **Why it works:** Frames the founder's reply to a news story as news of its own.
 - **When to use:** Responding to press coverage, reviews or public criticism.
 - **Evidence:** Single post. Test it on your own account.
@@ -239,6 +424,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Name the criticism, then answer with a specific result
 - **Structure:** The criticism in their words, then a measurable result that answers it.
 - **Example:** People keep calling me a one-trick marketer. I designed, built and marketed a bootstrapped product to $1M profit in a few months.
+- **Full example post:** Real post by @im_roy_lee. [View original](https://x.com/im_roy_lee/status/2052916895393673339) Excerpt.
+  > u twitter ppl are always trying to bucket me as being a one trick marketer
+  >
+  > i solo designed, built, and marketed a fully bootstrapped product interview coder to >$1,000,000 profit in months
+  >
+  > …
 - **Why it works:** States the criticism, then answers it with a specific result rather than an argument.
 - **When to use:** Answering critics or people who pigeonhole you.
 - **Evidence:** Single post. Test it on your own account.
@@ -249,6 +440,16 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Show that people once said the same about tools they now accept
 - **Structure:** “They called [old tool] [accusation].” repeated, then “They'll say the same about [new thing].”
 - **Example:** They called calculators cheating. They called search engines cheating. People will say the same about AI.
+- **Full example post:** Real post by @cluely. [View original](https://x.com/cluely/status/1914437287649140981)
+  > They called calculators cheating.
+  >
+  > They called Google cheating.
+  >
+  > The world will say the same about AI.
+  >
+  > We're not stopping.
+  >
+  > @trycluely just raised a $5.3M pre-seed to build the future — faster.
 - **Why it works:** Turns the criticism launched at the product into an argument by comparing it to tools people now accept.
 - **When to use:** Defending a new product or category against a common complaint.
 - **Evidence:** Single account. Test it on your own account.
@@ -259,6 +460,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Open like bad news, then reveal good news as a joke
 - **Structure:** A mock-sad announcement line, then the good news.
 - **Example:** It's with a heavy heart that I announce we are still profitable.
+- **Full example post:** Real post by @cluely. [View original](https://x.com/cluely/status/1931190203378712992)
+  > It's with a heavy heart that I announce that Cluely is still profitable.
+  >
+  > I'm very sorry to all our investors. You gave us the money to spend it, and it breaks my heart to announce that we still haven't touched a single cent of it.
+  >
+  > As a company, we will do better.
 - **Why it works:** Opens like bad news and then reveals good news, so the brag reads as a joke.
 - **When to use:** Sharing good results without sounding like a plain brag.
 - **Evidence:** Single post. Test it on your own account.
@@ -269,6 +476,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Name a specific outcome and when the reader can reach it
 - **Structure:** “how to [outcome] [in 2027 / in about 30 minutes]”, then the steps.
 - **Example:** how to become a one-person marketing team in 2027:
+- **Full example post:** Sample written by RadarPost.
+  > 1/ how to write a month of emails for your online shop in about 60 minutes:
+  >
+  > 2/ Open your customer inbox and copy down the 10 questions people asked most this month.
+  >
+  > 3/ Turn each question into one short email. Answer it in the first two lines, then add a photo or a link to the product.
+  >
+  > 4/ Schedule one every few days. You now have emails people actually want to read.
 - **Why it works:** A lowercase line that names the outcome and a time or year.
 - **When to use:** How-to posts, carousels and guides.
 - **Evidence:** Single account. Test it on your own account.
@@ -279,6 +494,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Give a changing kind of work a new job title
 - **Structure:** The new title, a short definition, why it matters now.
 - **Example:** The marketing engineer: a marketer who builds with AI agents. The most important hire of 2027.
+- **Full example post:** Sample written by RadarPost.
+  > The customer translator is going to be the most useful hire at small software companies.
+  >
+  > They sit in on support and sales calls, then make sure the person building a feature understands the person using it.
 - **Why it works:** Giving a role a new name makes familiar work sound like a new opportunity.
 - **When to use:** New roles created by new tools or ways of working.
 - **Evidence:** Single account. Test it on your own account.
@@ -289,6 +508,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Describe who would benefit and ask readers to share it with them
 - **Structure:** “Send this to someone who [would benefit]”, then the resource.
 - **Example:** Send this to someone who wants to get great at AI agents in 2027.
+- **Full example post:** Real post by @gregisenberg. [View original](https://x.com/gregisenberg/status/2135846771968655563)
+  > Send this to someone who would benefit from becoming extraordinary at AI agents in 2027 (Claude, Grok, Gemini, Codex)
+  >
+  > I cover how to get dangerously good at AI agents in 53 minutes (evals, memory, self improvement loops, skills etc)
 - **Why it works:** Describes the person who would benefit and asks the reader to share the resource with them.
 - **When to use:** Free resources, courses and guides.
 - **Evidence:** Single post. Test it on your own account.
@@ -299,6 +522,8 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Put the number of successes next to the number of failures
 - **Structure:** Total attempted, how many worked, how many didn't, then the lesson.
 - **Example:** Of my 50 projects: 6 worked, 44 didn't. Here's what the 6 had in common.
+- **Full example post:** Real post by @marclou. [View original](https://x.com/marclou/status/2133529396518789317)
+  > Of my 50 startups 🟢 6 made $100,000+ and 🔴 44 didn’t.
 - **Why it works:** Counting the failures next to the wins makes the claim believable, and the same post led on LinkedIn and Threads.
 - **When to use:** Reviews of your own projects, launches or experiments.
 - **Citation:** [x.com](https://x.com/marclou/status/2133529396518789317); [www.linkedin.com](https://www.linkedin.com/posts/marclouvion_of-my-50-startups-6-made-100000-and-activity-7539295097214058496-vOCD); [www.threads.com](https://www.threads.com/@marclouvion/post/DhDGtQ6G1K0)
@@ -308,6 +533,8 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Declare a bold mission or challenge in a few words
 - **Structure:** “New mission.” + the bold goal in a few words.
 - **Example:** New personal mission. Build the best headshot tool on the internet.
+- **Full example post:** Sample written by RadarPost.
+  > New personal mission: make booking a local repair as easy as ordering lunch.
 - **Why it works:** A very short, bold statement with no setup drew far more engagement than his usual posts.
 - **When to use:** Announcing a new direction or goal.
 - **Citation:** [x.com](https://x.com/dannypostma/status/2136096352488894878)

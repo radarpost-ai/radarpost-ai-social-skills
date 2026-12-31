@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const version = "2026.12.31-3";
+const version = "2026.12.31-4";
 const updated = "2026-12-31";
 const versionLine = "Library version " + version + ". Last updated Dec 31, 2026.";
 
@@ -142,6 +142,22 @@ const networkSlugs = new Set(networks.map((n) => n.slug));
 if (networkSlugs.size !== networks.length) fail("Duplicate network.");
 
 const ids = new Set();
+// Preserve full example posts when the library is regenerated from generator data.
+const savedExamples = new Map(
+  (fs.existsSync(abs(snapshotPath)) ? readJSON(abs(snapshotPath)).items || [] : [])
+    .filter((i) => i.example_post).map((i) => [i.id, i])
+);
+function exampleFields(i, id) {
+  if (typeof i.example_post !== "string" || !i.example_post.trim()) fail("Missing example post for " + id);
+  if (!["real", "sample"].includes(i.example_kind)) fail("Invalid example kind for " + id);
+  const out = { example_post: i.example_post, example_kind: i.example_kind, example_url: null, example_author: null };
+  if (i.example_kind === "real") {
+    out.example_author = optional(i.example_author);
+    out.example_url = citation({ label: out.example_author || "Original post", url: i.example_url }, id).url;
+  }
+  return out;
+}
+
 const items = data.items.map((i) => {
   if (!slugOK(i.id)) fail("Invalid item id.");
   if (ids.has(i.id)) fail("Duplicate item " + i.id);
@@ -156,6 +172,8 @@ const items = data.items.map((i) => {
     why: line(i.why, i.id + " why"),
     exampleClean: line(i.exampleClean, i.id + " example"),
   };
+  const exampleSource = i.example_post !== undefined ? i : savedExamples.get(i.id);
+  if (exampleSource && exampleSource.title === out.title) Object.assign(out, exampleFields(exampleSource, i.id));
   for (const k of ["angle", "structure", "when"]) if (optional(i[k])) out[k] = optional(i[k]);
   if (Array.isArray(i.citations)) out.citations = uniqueCitations(i.citations.map((c) => citation(c, i.id)));
   return out;
@@ -208,6 +226,22 @@ for (const item of items) {
   const evidence = r ? optional(r.evidence) : optional(old?.evidence);
   if (evidence) next.evidence = evidence;
   finalSupplement[item.id] = { title: item.title, ...next };
+}
+
+function renderExample(i, indent) {
+  const lines = [];
+  const safe = (s) => String(s).split(String.fromCharCode(91)).join('').split(String.fromCharCode(93)).join('').split('<').join('').split('>').join('');
+  if (i.example_kind === "real") {
+  lines.push(indent + "- **Full example post:** " + (i.example_author ? "Real post by " + safe(i.example_author) : "Real post") + ". [View original](" + i.example_url + ")");
+  } else {
+    lines.push(indent + "- **Full example post:** Sample written by RadarPost.");
+  }
+  const labels = [];
+  if (i.example_post.trimEnd().endsWith("…") || i.example_post.trimEnd().endsWith("...")) labels.push("Excerpt");
+  if (i.example_kind === "real" && String(i.id).startsWith("x-") && i.example_post.length > 280) labels.push("Long post (paid X account)");
+  if (labels.length) lines[lines.length - 1] += " " + labels.join(". ") + ".";
+  for (const l of i.example_post.split("\n")) lines.push(l ? indent + "  > " + l : indent + "  >");
+  return lines;
 }
 
 const count = (list, type) => list.filter((i) => i.type === type).length;
@@ -264,6 +298,7 @@ for (const n of networks) {
         if (v) out.push("- **" + label + ":** " + v);
       }
       out.push("- **Example:** " + i.exampleClean);
+      if (i.example_post) out.push(...renderExample(i, ""));
       out.push("- **Why it works:** " + i.why);
       const when = i.when || s.when;
       if (when) out.push("- **When to use:** " + when);

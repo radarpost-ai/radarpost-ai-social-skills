@@ -2,7 +2,7 @@
 name: linkedin-post-templates
 description: "Draft LinkedIn posts using 12 templates, 7 hooks from RadarPost.ai. Use when writing or rewriting a LinkedIn post."
 metadata:
-  library_version: "2026.12.31-3"
+  library_version: "2026.12.31-4"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-3. Last updated Dec 31, 2026.
+Library version 2026.12.31-4. Last updated Dec 31, 2026.
 
 12 templates, 7 hooks. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 
@@ -29,6 +29,29 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Pair the point with one visual
 - **Structure:** Hook line, 1–2 lines of context, one relevant image.
 - **Example:** The 2026 onboarding playbook is here. One page, every step we cut.
+- **Full example post:** Real post by @ericosiu. [View original](https://www.linkedin.com/posts/ericosiu_the-company-brain-playbook-2026-is-here-activity-7525240924726087681-f68v) Excerpt.
+  > The Company Brain Playbook 2026 is here.
+  >
+  > How to put 1 brain in your team chat that every person and every AI on your team works from.
+  >
+  > I'm giving it away for free.
+  >
+  > Including the part where a new hire asks it how you price a deal and gets the answer your best person would give.
+  >
+  > It's the setup I'd hand a CEO on day 1, built from how we run Single Grain's own brain and bots in Slack.
+  >
+  > What's inside:
+  >
+  > 1/ Why your team's AI keeps giving different answers
+  > Each person's AI only knows what that person told it, so the same question gets 3 different answers.
+  >
+  > 2/ Where the brain reads from
+  > Your CRM, your recorded sales calls, your docs and your analytics, connected once.
+  >
+  > 3/ Putting it in Slack
+  > Your team asks it questions where they already talk.
+  >
+  > …
 - **Why it works:** Pairs the written point with one visual.
 - **When to use:** Product news, a chart, or one strong photo that carries the post.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/); [RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)](https://radarpost.ai/blog/eric-siu-teardown/); [RadarPost, Greg Isenberg Social Teardown: How-To Carousels and Free Courses (December 2026)](https://radarpost.ai/blog/greg-isenberg-teardown/)
@@ -38,6 +61,25 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Show a process across several images
 - **Structure:** Hook line, short context, 3–4 images in order.
 - **Example:** Four screenshots: the old setup flow, the drop-off chart, the new flow, the result.
+- **Full example post:** Real post by @flighty. [View original](https://www.linkedin.com/posts/flighty_introducing-connection-assistant-20-now-activity-7480319061524963330-S_Nn)
+  > Introducing Connection Assistant 2.0!
+  >
+  > Now know exactly what's ahead before you deplane, even if it's your first time at the airport, giving travelers all-new clarity in one of flying's most stressful moments. Connection Assistant now includes:
+  >
+  > 🧭 Every step + its typical time
+  > 🛂 Every checkpoint: customs, security, bag recheck
+  > 🚊 Every train, tram, bus
+  > 🌎 Every airport & airline
+  >  🪪 All tailored to your citizenship & seat class
+  >
+  > Plus, first-ever Gate Predictions! Another industry-first, to make you a stress-free travel pro.
+  >
+  > ✨Get your gate before it's posted
+  > 📆 Hours, days, or weeks in advance
+  > 🙅🏻‍♂️ No more hovering around the board
+  >  🗺️ Map your connection days before
+  >
+  > All now live in the app, and it works for Friends' Flights, too :)
 - **Why it works:** Was the second-highest common LinkedIn format by median.
 - **When to use:** Step-by-step processes, screenshots, event photos.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -47,6 +89,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Let readers see the product
 - **Structure:** Hook line, one line on what the viewer sees, screenshot or short demo.
 - **Example:** Here's the new calendar view, with every network in one week.
+- **Full example post:** Real post by @goodreads-com. [View original](https://www.linkedin.com/posts/goodreads-com_news-for-readers-the-1-requested-feature-activity-7513047287778979840-hS4v)
+  > News for readers: the #1 requested feature on Goodreads is here! 🎉
+  >
+  > Half and quarter stars are now available. Give a book 4.5, 3.25, or a classic whole-star rating. Whatever your bookish heart desires! ⭐️⭐⭐⭐⭐
+  >
+  > To try it out, go to any book page and start rating. Update your app to get started, and find full details here: https://lnkd.in/gzZAn_Wr
 - **Why it works:** Lets readers see the product instead of reading only text or a link card.
 - **When to use:** App launches, feature updates, demos.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -56,6 +104,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Walk readers through a place
 - **Structure:** Hook line, then stops on the tour, one image per stop.
 - **Example:** A walk through our new studio: the edit bay, the shoot wall, the kitchen where ideas start.
+- **Full example post:** Real post by @solidcore. [View original](https://www.linkedin.com/posts/solidcore_solidcore-workplaceculture-community-activity-7501383858001453056-nREp)
+  > Welcome to [solidcore] HQ💙
+  >
+  > Join Olivia Escalante on this exclusive tour of our beloved HQ [community] - from the spaces where our teams collaborate every day, to the small details that make the space feel like home.
+  >
+  > We would love for you to explore what it's like to build your career with us. Visit our careers page to see our open roles and take the first step toward joining the [team]: https://lnkd.in/eeBnWB8C
+  >
+  > #solidcore #WorkplaceCulture #community #FitnessCareers #StrongerForIT
 - **Why it works:** Gives readers a concrete look at something they haven't seen.
 - **When to use:** Office openings, events, properties, behind the scenes.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -65,6 +121,18 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Share one lesson as text
 - **Structure:** Hook line, the story in 2–3 short lines, the lesson as a short list, closing line.
 - **Example:** We cut onboarding from 6 steps to 2. Here's what we learned about removing friction.
+- **Full example post:** Real post by @jayclouse. [View original](https://www.linkedin.com/posts/jayclouse_as-a-founder-the-best-way-to-prepare-for-activity-7544038743591010304-0Bhl)
+  > As a founder, the best way to prepare for time off might be to take MORE time off.
+  >
+  > I asked Anna Reich (our integrator at Creator Science) what she'd do differently if we were preparing for my paternity leave all over again.
+  >
+  > She said she'd make me take a weeklong vacation a few months BEFORE paternity leave.
+  >
+  > No Slack. No email. Completely unreachable.
+  >
+  > It's a great way to discover where your business still depends on you while you have plenty of time to do something about it.
+  >
+  > Good advice for any creator trying to build a business that can operate without them (even if you're not expecting a baby).
 - **Why it works:** Worked relatively well for creators, coaches and educators, unlike most other LinkedIn categories.
 - **When to use:** Creators, coaches and educators sharing what they learned.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -74,6 +142,18 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Respond to an event your community cares about and say what you'll do
 - **Structure:** The event, what it means for the community, what your company will do.
 - **Example:** After this year's scholarship program was cancelled, we're funding 50 places ourselves. Here's how to apply.
+- **Full example post:** Real post by @lovable-dev. [View original](https://www.linkedin.com/posts/lovable-dev_in-the-wake-of-grace-hoppers-cancellation-activity-7523745724635791360-DPCK)
+  > In the wake of Grace Hopper's cancellation, we're continuing to invest heavily in opportunities for women to get hands-on with AI and software creation, starting with SheBuilds: Learning Edition.
+  >
+  > SheBuilds has brought thousands of women together to build with AI through access and competition. This Learning Edition builds on that foundation with a week of virtual expert instruction, peer groups, and guided projects that help you learn as you create, without the pressure of competing.
+  >
+  > Apply to join us November 9-13 for virtual hands-on sessions with the Lovable team and a few friends, and a community of women learning and building alongside you.
+  >
+  > Bring an idea you've wanted to try, whether it's a personal portfolio, a tool for your personal life or a project for your work, and get support as you bring it to life.
+  >
+  > We have room for up to 5k participants, credits included.
+  >
+  > Apply to join us and start creating something of your own: shebuilds.lovable.app
 - **Why it works:** Responds to an event the community cares about and says what the company will do about it.
 - **When to use:** Community news, cancellations and industry changes.
 - **Evidence:** Single post. Test it on your own account.
@@ -84,6 +164,30 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Share monthly revenue and break it down by every product
 - **Structure:** Total for the month, then one line per product or income source.
 - **Example:** We made $42,300 in November. Here's every product, down to the smallest:
+- **Full example post:** Real post by @marclouvion. [View original](https://www.linkedin.com/posts/marclouvion_i-made-105143-in-november-2026-trustmrr-activity-7533133781197803520-15fv)
+  > I made $105,143 in November 2026.
+  >
+  > ⭐️ TrustMRR — $40,023
+  > 📈 DataFast — $25,850
+  > 🏴‍☠️ Ship or Die — $25,423
+  > 🐥 X — $5,827
+  > 📧 MailCheap — $3,902
+  > 🧑‍💻 CodeFast — $2,639
+  > ⚡️ ShipFast — $548
+  > 🍜 Indie Page — $300
+  > 🧾 Zenvoice — $256
+  > 🕵️‍♂️ Stalkr — $145
+  > 🎞️ YouTube — $84
+  > 🛡️ ByeDispute — $48
+  > 🌱 HabitsGarden — $45
+  > 🦐 SuperShrimp — $34
+  > 💩 PoopUp — $19
+  >
+  > R.I.P. ShipFast and CodeFast.
+  >
+  > DataFast is down, but MailCheap is up!
+  >
+  > I spent 10 days in France with my family. We did a 16 km trail in the Alps with a 1,000 m elevation gain. My dad finished it in 2 hours and 58 minutes at 63. I'm super proud of him! 🤗
 - **Why it works:** Listing every source, including small ones, makes the total checkable. CaptureFlow calls it his signature template.
 - **When to use:** Monthly build-in-public updates.
 - **Citation:** [www.linkedin.com](https://www.linkedin.com/posts/marclouvion_i-made-105143-in-november-2026-trustmrr-activity-7533133781197803520-15fv); [www.threads.com](https://www.threads.com/@marclouvion/post/DgXU8zGktXh); [www.instagram.com](https://www.instagram.com/p/DaMg1lYicaj/)
@@ -93,6 +197,18 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Compare two paths using the same measures
 - **Structure:** Two short lists with the same measures, side by side.
 - **Example:** Path A: 15 months to $5K MRR, $2M raised, team of 3. Path B: 2 months to $5K MRR, bootstrapped, just me.
+- **Full example post:** Real post by @marclouvion. [View original](https://www.linkedin.com/posts/marclouvion_beehiiv-0-5k-mrr-in-15-months-26m-activity-7537120768095318016-n3PU)
+  > beehiiv:
+  >
+  > - 0 → $5K MRR in 15 months
+  > - $2.6M raised
+  > - team of 3
+  >
+  > MailCheap:
+  >
+  > - 0 → $5KMRR in 2 months
+  > - bootstrapped
+  > - me and my agents
 - **Why it works:** Two short lists make the contrast without explanation.
 - **When to use:** Comparing approaches, tools or strategies.
 - **Evidence:** Single post. Test it on your own account.
@@ -103,6 +219,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Pair an image with a joke your audience's job will recognize
 - **Structure:** A one-line caption, then an image with the joke.
 - **Example:** okay but do you pass this test?? (image of an inside joke for your field)
+- **Full example post:** Sample written by RadarPost.
+  > Image: A two-panel meme.
+  > Panel 1: "Quick sync, 15 minutes." A calendar shows a short meeting.
+  > Panel 2: The same meeting, now with 14 attendees and a slide titled "Pre-read (38 pages)."
+  >
+  > Caption: nothing quick about it.
 - **Why it works:** A joke only people in the audience's job get, with a caption short enough that the image carries it.
 - **When to use:** Community and culture posts for a specific profession.
 - **Evidence:** Single account. Test it on your own account.
@@ -113,6 +235,30 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Show how outsiders misunderstand your audience's work
 - **Structure:** A setup line, then a short scripted exchange.
 - **Example:** Explaining my job at dinner: Uncle: so what do you do? Me: I build automated reports for sales teams. Uncle: so... spreadsheets?
+- **Full example post:** Real post by @grow-with-clay. [View original](https://www.linkedin.com/posts/grow-with-clay_how-to-explain-your-job-as-a-gtm-engineer-activity-7531432536812584960-u80u)
+  > how to explain your job as a GTM engineer at thanksgiving:
+  >
+  > uncle: so what do you do
+  >
+  > you: i build automated workflows that enrich prospect data across multiple providers
+  >
+  > uncle: huh?
+  >
+  > you: i work in sales
+  >
+  > uncle: ohh so you’re a salesman
+  >
+  > you: not exactly. i build the systems that find leads for the sales team
+  >
+  > uncle: so you’re an IT guy
+  >
+  > you: also no
+  >
+  > uncle: ...
+  >
+  > you: ...
+  >
+  > uncle: are you unemployed
 - **Why it works:** A back-and-forth script shows how outsiders misunderstand the audience's job, which people in that job recognize.
 - **When to use:** Relatable posts for a specific profession.
 - **Evidence:** Single post. Test it on your own account.
@@ -123,6 +269,20 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Sort familiar tactics into what's in and what's out
 - **Structure:** “What's in and out for [topic]”, then two lists.
 - **Example:** What's in and what's out for winning new customers:
+- **Full example post:** Sample written by RadarPost.
+  > what's in and out for hiring designers this year
+  >
+  > Out: take-home projects that take a whole weekend
+  > In: a paid hour working through a real problem together
+  >
+  > Out: judging people on how polished their portfolio site is
+  > In: asking why they made one specific decision
+  >
+  > Out: five rounds of interviews with people who ask the same questions
+  > In: two rounds, with each interviewer covering something different
+  >
+  > Out: "we're a family"
+  > In: telling candidates the salary and the working hours up front
 - **Why it works:** Sorts familiar tactics into in and out, which invites readers to agree or argue.
 - **When to use:** Opinion posts on trends in your field.
 - **Evidence:** Single post. Test it on your own account.
@@ -133,6 +293,9 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Borrow the style or joke of a well-known release
 - **Structure:** A one-line joke that references the release, plus the parody video.
 - **Example:** Can't believe we got our product trailer before the next big game release.
+- **Full example post:** Real post by @ramp. [View original](https://www.linkedin.com/posts/ramp_cant-believe-we-got-ramp-gta-before-we-got-activity-7528908789551636480-R8Hu)
+  > can’t believe we got Ramp GTA before we got GTA 6
+  > ramp.com/grandthriftauto
 - **Why it works:** Borrowing a well-known release people are waiting for gives a finance brand a joke everyone recognizes.
 - **When to use:** Brand entertainment and culture moments.
 - **Citation:** [www.linkedin.com](https://www.linkedin.com/posts/ramp_cant-believe-we-got-ramp-gta-before-we-got-activity-7528908789551636480-R8Hu); [x.com](https://x.com/tryramp/status/2123142908580884700)
@@ -144,6 +307,19 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Open with a personal, recent moment
 - **Structure:** “I”, “We” or “Yesterday” + what happened, then the lesson.
 - **Example:** Yesterday we deleted four onboarding screens. Sign-ups finished setup twice as often.
+- **Full example post:** Real post by @nutlope. [View original](https://www.linkedin.com/posts/nutlope_ai-activity-7520949763140153345-S2qN)
+  > Last week, I shared a demo of an app I built to make assembling IKEA furniture easier. It ended up getting 12k likes & 1M+ impressions on X & LinkedIn.
+  >
+  > Today, I'm officially launching it: Introducing Bygga! 🎉
+  >
+  > Bygga walks you through assembling IKEA furniture step by step, with interactive 3D visuals and voice instructions.
+  >
+  > Just search for your IKEA product, and it'll guide you through the entire assembly process, including which parts, screws, and tools you need for each step.
+  >
+  > 100% free, open source, and powered by Together AI.
+  >
+  > Try it out (link in comments 👇)
+  > #ai
 - **Why it works:** Starts with a personal, recent situation.
 - **When to use:** Lessons from something that just happened to you or your team.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -153,6 +329,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Say what's new in the first line
 - **Structure:** Launch line naming what is new, then what it does and who it helps.
 - **Example:** New: schedule a week of posts from one prompt.
+- **Full example post:** Real post by @lovable-dev. [View original](https://www.linkedin.com/posts/lovable-dev_introducing-lovables-app-studio-a-pop-up-activity-7529545150734331904-oL2W)
+  > Introducing Lovable’s App Studio: a pop-up store where you don’t buy software. You make it yourself.
+  >
+  > On December 2, join us at Ponce City Market in Atlanta.
+  >
+  > Walk in with an idea for your business, your community, or someone you care about. Walk out with real software that only you could have made.
+  >
+  > Event details: makeityourself.app
 - **Why it works:** Makes the news clear before the post is expanded.
 - **When to use:** Every launch or product update, one post each.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/); [RadarPost, Lovable Social Teardown: Why Reels of Finished Apps Beat Feature Announcements (December 2026)](https://radarpost.ai/blog/lovable-teardown/)
@@ -162,6 +346,30 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Put the milestone next to how long it took
 - **Structure:** Milestone, then the earlier stretch vs. the latest stretch.
 - **Example:** We just passed 10,000 customers. The first 5,000 took three years. The next 5,000 took seven months.
+- **Full example post:** Real post by @posthog. [View original](https://www.linkedin.com/posts/posthog_we-just-hit-100m-arr-1m-to-50m-took-us-activity-7538288881507577856-Oq5x)
+  > We just hit $100M ARR
+  >
+  > $1M to $50M took us 3 years and 10 months. $50M to $100M took just 7 months
+  >
+  > To the 15,000+ of you who pay us, thank you
+  >
+  > To the 500,000+ teams who use PostHog for free, thanks for being part of our journey too
+  >
+  > Here's what we're building for you next:
+  >
+  > - A new, cleaner UI
+  >
+  > - A mobile app
+  >
+  > - Rebuilt PostHog AI
+  >
+  > - MCP Analytics
+  >
+  > - Fully-managed Warehouse
+  >
+  > - We're also making great progress on model research, and plan to release a research paper about this work soon
+  >
+  > - A new venture: Gradiated
 - **Why it works:** Adds context that shows how the result changed over time.
 - **When to use:** Revenue, user or customer milestones.
 - **Evidence:** Single post. Test it on your own account.
@@ -172,6 +380,26 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Strong personal opinion, then practical steps
 - **Structure:** Plea or opinion, “Here's how I do it:”, numbered steps.
 - **Example:** I'm begging you to block two hours a week with no meetings. Here's how I protect them:
+- **Full example post:** Real post by @dickiebush. [View original](https://www.linkedin.com/posts/dickiebush_i-am-begging-you-to-spend-time-away-from-activity-7530624771449892864-EUQ_)
+  > I am begging you to spend time away from screens to protect your ability to think.
+  >
+  > Here's how I do it:
+  >
+  > • Leave your phone at home as a default
+  > • Write 3 pages by hand every morning
+  > • Work out without headphones in
+  > • Plan your day by pen and paper
+  > • Read 10 pages of a physical book
+  > • Talk to people in real life throughout the day
+  > • Remove social media apps from your phone
+  > • Sit in silence for 10 minutes to destimulate
+  > • Think and make decisions without AI, then use AI to help you execute
+  >
+  > With a clear mind, your creativity will skyrocket. And what should you do with those ideas?
+  >
+  > Start writing & publishing them on the internet.
+  >
+  > If you're interested in that, click the link in my bio to join my upcoming 2-week "Pillar Piece Method" event to build your content strategy for 2027.
 - **Why it works:** Combines a strong personal opinion with a promise of practical steps.
 - **When to use:** Advice you feel strongly about and can back with a routine.
 - **Evidence:** Single post. Test it on your own account.
@@ -182,6 +410,26 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Offer a resource in exchange for a comment
 - **Structure:** What the resource is, then “Comment [word] and I'll send it.”
 - **Example:** Comment “playbook” and I'll send our onboarding teardown.
+- **Full example post:** Real post by @ericosiu. [View original](https://www.linkedin.com/posts/ericosiu_fdm-field-manual-linkedin-pdf-activity-7542681454342832128-LDGo)
+  > I got 8.9 million views on one Short. The experiment brought in zero leads.
+  >
+  > I'd picked the wrong number. AI agents make that mistake more expensive, because they chase whatever number you give them.
+  >
+  > So I wrote a 12-page field manual for the job I think fixes it: the Forward-Deployed Marketer. You sit with the customer, build the agents on their live data, and own one result.
+  >
+  > It uses a real client, SmartRent, and our own systems:
+  >
+  > 1. How SmartRent got 32.1% more demo requests from organic search
+  > 2. How we call form leads in a median of 30 seconds
+  > 3. The rules we use to keep, merge, or delete a page on singlegrain.com
+  > 4. The prompts, the one-page agreement, the hard approval gates, and the 90-day plan
+  > 5. The four things I ask when I'm hiring one
+  >
+  > Comment "unreasonable" for our 43 unreasonable marketing plays.
+  >
+  > P.S. We're hiring Forward-Deployed Marketers. If that's you, DM me.
+  >
+  > follow @ericosiu for more on AI, business, and marketing
 - **Why it works:** Generates comments by offering a resource; comments increase the engagement count.
 - **When to use:** Playbooks, templates and lists you can send by DM.
 - **Evidence:** Single account. Test it on your own account.
@@ -192,6 +440,16 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Open with a strong reaction to recent news, then list the developments
 - **Structure:** An excited reaction line, then a numbered list of recent developments.
 - **Example:** Things are moving fast right now:
+- **Full example post:** Real post by @gisenberg. [View original](https://www.linkedin.com/posts/gisenberg_things-are-insane-right-now-1-jensen-is-activity-7530641777590992897-cm12) Excerpt.
+  > Things are insane right now:
+  > 1. jensen is back
+  > 2. google neon is low key elite
+  > 3. have fable build a 4K blender film from one prompt and render it on rented GPUs for about $6
+  > 4. let your agent rent its own GPUs from inside the chat
+  > 5. point REA at any app you pay for and rebuild the feature you like
+  > 6. have claude code make 100+ on brand static ads and upload them to facebook through the API
+  >
+  > …
 - **Why it works:** Signals that there is a lot of new activity and leads into a roundup.
 - **When to use:** Weekly or monthly roundups.
 - **Citation:** [www.linkedin.com](https://www.linkedin.com/posts/gisenberg_things-are-insane-right-now-1-jensen-is-activity-7530641777590992897-cm12); [www.instagram.com](https://www.instagram.com/p/DgFpncTRs8b/)
@@ -201,6 +459,12 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Recap an unusual event, starting with how it differed from the usual one
 - **Structure:** “Most people [usual thing]. We [unusual thing].”, then the recap.
 - **Example:** Most companies ring the bell. We brought a skate ramp.
+- **Full example post:** Real post by @ramp. [View original](https://www.linkedin.com/posts/ramp_tony-stock-activity-7518335070370201602-wGMq)
+  > Most people ring the bell. Tony Hawk and Bam Margera dropped in.
+  >
+  > On Saturday we built a quarter pipe outside the New York Stock Exchange and ran the finale of Tony Stock: Pro Trader in front of a live crowd.
+  >
+  > Skaters love ramps. Businesses do, too.
 - **Why it works:** A one-line contrast sets up an unusual real-world event and makes people want the rest.
 - **When to use:** Event recaps and stunts.
 - **Citation:** [www.linkedin.com](https://www.linkedin.com/posts/ramp_tony-stock-activity-7518335070370201602-wGMq); [www.linkedin.com](https://www.linkedin.com/posts/ramp_what-a-night-it-was-with-tony-hawk-and-bam-activity-7517591842306027520-smpJ)

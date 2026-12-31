@@ -2,7 +2,7 @@
 name: tiktok-post-templates
 description: "Draft TikTok posts using 7 templates, 5 hooks from RadarPost.ai. Use when writing or rewriting a TikTok post."
 metadata:
-  library_version: "2026.12.31-3"
+  library_version: "2026.12.31-4"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-3. Last updated Dec 31, 2026.
+Library version 2026.12.31-4. Last updated Dec 31, 2026.
 
 7 templates, 5 hooks. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 
@@ -29,6 +29,23 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Start with a personal feeling
 - **Structure:** Personal feeling, then the product in context.
 - **Example:** I kept forgetting to post, and I didn't want to admit how far behind I was…
+- **Full example post:** Sample written by RadarPost.
+  > 0–4 sec
+  > On screen: day 30 of living alone in a new city
+  > Scene: The creator sits on the kitchen floor eating takeout.
+  > Say: "I still don't know anyone here, and I'm starting to talk to my plants."
+  >
+  > 4–14 sec
+  > On screen: So I joined a pottery class
+  > Scene: Clips of messy clay bowls and other students laughing.
+  > Say: "I made a bowl that looks like a sad hat. But the woman next to me asked if I wanted to get dinner after."
+  >
+  > 14–22 sec
+  > On screen: Week 5 update coming soon
+  > Scene: The creator puts the wobbly bowl on a shelf.
+  > Say: "Worst bowl I've ever made. Best thing I've done since moving."
+  >
+  > Caption: If you moved somewhere new, this is your sign to sign up for the awkward class.
 - **Why it works:** Starts with a personal feeling before showing the product; the teardown cites this as a consistently strong format.
 - **When to use:** Diary-style videos.
 - **Evidence:** Campaign case study. Test it on your own account.
@@ -39,6 +56,26 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Reveal an answer viewers want to try
 - **Structure:** Question, reveal, reaction.
 - **Example:** We asked 10 founders what they post when they have no ideas.
+- **Full example post:** Sample written by RadarPost.
+  > 0–4 sec
+  > On screen: asking my dad what he'd do with $100,000
+  > Scene: The creator and her father sit at the kitchen table.
+  > Daughter: "Dad, if you got $100,000 tomorrow, what would you do?"
+  >
+  > 4–10 sec
+  > On screen: Waiting for the boring answer...
+  > Dad: "I'd buy a food truck."
+  >
+  > 10–20 sec
+  > On screen: ?!
+  > Daughter: "You don't even cook."
+  > Dad: "Exactly. I'd hire your mother. She makes the best lasagna in Ohio. I'd just take the money."
+  >
+  > 20–25 sec
+  > On screen: Ask your parents this one
+  > Scene: Mom walks in and takes a bow.
+  >
+  > Caption: Now I need to know what your parents would say.
 - **Why it works:** Encourages viewers to try the same question with their own partner.
 - **When to use:** Question-and-answer videos.
 - **Evidence:** Campaign case study. Test it on your own account.
@@ -49,6 +86,27 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Problem first, product later
 - **Structure:** Tension + time marker, familiar moment, one feature, result.
 - **Example:** Open on the messy drafts folder, show the weekly scramble, then one feature, then the scheduled week.
+- **Full example post:** Sample written by RadarPost.
+  > 0–3 sec
+  > On screen: 11 PM and I still haven't sent this invoice
+  > Scene: A freelance designer stares at a laptop on the couch.
+  > Say: "I finished this project a week ago."
+  >
+  > 3–10 sec
+  > On screen: The usual routine
+  > Scene: She scrolls through emails looking for an old invoice.
+  > Say: "Find the old one, copy it, change the dates, forget to change the number..."
+  >
+  > 10–20 sec
+  > On screen: Now I just tap the project
+  > Scene: Screen recording of a fictional invoicing app. She taps a completed project and an invoice fills itself in.
+  > Say: "The hours and the rate are already in here."
+  >
+  > 20–25 sec
+  > On screen: Sent. Going to bed.
+  > Scene: She closes the laptop and turns off the lamp.
+  >
+  > Caption: The best part of invoice night is not having an invoice night.
 - **Why it works:** Avoids opening like an advertisement.
 - **When to use:** Product videos that shouldn't feel like ads.
 - **Evidence:** Campaign case study. Test it on your own account.
@@ -59,6 +117,26 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Build around one real use of the product
 - **Structure:** Recurring use, shown in context.
 - **Example:** A recurring bit where every Monday starts with the week's posts already scheduled.
+- **Full example post:** Sample written by RadarPost.
+  > 0–3 sec
+  > On screen: every Sunday, my family argues about dinner
+  > Scene: A family group chat notification pops up repeatedly on a phone.
+  >
+  > 3–10 sec
+  > On screen: Mom wants soup. Dad wants tacos.
+  > Scene: The creator reads the messages aloud in different voices.
+  >
+  > 10–20 sec
+  > On screen: So we all add a meal to the shared list
+  > Scene: Screen recording of a fictional meal-planning app where family members add and vote on recipes.
+  > Say: "Everyone picks one night. No trading, no complaining."
+  >
+  > 20–25 sec
+  > On screen: Sunday is still tacos
+  > Scene: The family eats tacos together.
+  > Say: "Some things never change."
+  >
+  > Caption: How does your family decide what's for dinner?
 - **Why it works:** Connects the entertainment to a reason to try the product.
 - **When to use:** Replacing unrelated memes.
 - **Evidence:** Campaign case study. Test it on your own account.
@@ -69,6 +147,29 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Run a numbered comedy series with recurring characters
 - **Structure:** Episode number in the title, same characters and setting, one conflict per episode.
 - **Example:** Ep 3: the new hire finds out about the office group chat.
+- **Full example post:** Sample written by RadarPost.
+  > 0–3 sec
+  > On screen: Ep. 12: The office fridge
+  > Scene: A small dental office break room. Three receptionists stare into an open fridge.
+  >
+  > 3–10 sec
+  > On screen: Someone ate Dana's yogurt
+  > Dana: "It had my name on it. In two places."
+  >
+  > 10–20 sec
+  > On screen: The investigation begins
+  > Scene: Another receptionist holds up a spoon as if it were evidence.
+  > Receptionist: "I only know that Marcus was in here at noon."
+  >
+  > 20–27 sec
+  > On screen: Marcus enters
+  > Marcus: "I brought everyone yogurt."
+  > Scene: He holds up a large bag of yogurt containers.
+  > Dana: "That's... not the same yogurt."
+  >
+  > 27–30 sec
+  > On screen: To be continued
+  > Caption: Every office has a fridge like this.
 - **Why it works:** A recurring series gives people a reason to come back. Entertainment that never shows the product can win views without winning users.
 - **When to use:** Entertainment-led accounts that want repeat viewers.
 - **Citation:** [www.tiktok.com](https://www.tiktok.com/@cluely/video/7552668453300161810); [viral.app](https://viral.app/blog/insights/cluely-viral-strategy)
@@ -78,6 +179,25 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Show a user struggling, then the product replying in character
 - **Structure:** User tries, product replies in character, user reacts.
 - **Example:** A learner tries a phrase, the app roasts the attempt, and the learner reacts.
+- **Full example post:** Sample written by RadarPost.
+  > 0–3 sec
+  > On screen: me pretending I know how to cook
+  > Scene: The creator confidently holds a wooden spoon toward a phone showing a fictional cooking app.
+  > Creator: "I'm going to make a perfect risotto."
+  >
+  > 3–10 sec
+  > On screen: 2 minutes later
+  > Creator: "Can I stop stirring now?"
+  > App: "You can stop whenever you want. You can also serve wallpaper paste for dinner."
+  >
+  > 10–18 sec
+  > On screen: why is the app like this
+  > Scene: The creator looks at the pot, then slowly resumes stirring.
+  > App: "There it is. A beautiful recovery."
+  >
+  > 18–22 sec
+  > On screen: the risotto was okay
+  > Caption: Never trusting a cooking app with sass again.
 - **Why it works:** The product reacting on camera is the entertainment, so the video shows the product without listing features. 98.6% of these hits had no call to action.
 - **When to use:** Products with a personality or conversational interface.
 - **Citation:** [darkugc.com](https://darkugc.com/newsletter/how-pingo-ai-reached-6m-arr-with-108-creator-accounts-and-a-mean-tutor); [darkugc.com](https://darkugc.com/brands/Pingo%20AI)
@@ -87,6 +207,20 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Post a proven video again, unchanged
 - **Structure:** Pick a proven video and re-upload it unchanged. Results vary.
 - **Example:** The same top video, posted again a few weeks later.
+- **Full example post:** Sample written by RadarPost.
+  > 0–3 sec
+  > On screen: when the customer says "I'll just have something simple"
+  > Scene: A wedding florist smiles politely at the camera.
+  >
+  > 3–12 sec
+  > On screen: "Simple"
+  > Scene: A list appears on screen: 200 centerpieces, an arch, bouquets for 12 bridesmaids, flowers for the car.
+  >
+  > 12–20 sec
+  > On screen: "And maybe a few extra things"
+  > Scene: The florist slowly puts her head down on a table covered in roses. A single petal lands on her head.
+  >
+  > Caption: Simple is my favorite word.
 - **Why it works:** Some re-uploads of the same video went from hundreds of views to millions, though most posts still miss.
 - **When to use:** Videos that already performed well.
 - **Citation:** [darkugc.com](https://darkugc.com/newsletter/how-pingo-ai-reached-6m-arr-with-108-creator-accounts-and-a-mean-tutor)
@@ -98,6 +232,27 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Curiosity about an answer not heard yet
 - **Structure:** Time marker + question setup + tease.
 - **Example:** asking my cofounder questions I've never asked in 3 years (his answers surprised me)
+- **Full example post:** Sample written by RadarPost.
+  > 0–3 sec
+  > On screen: asking my boss the questions I've had for 5 years
+  > Scene: Two coworkers sitting across from each other in a break room.
+  > Employee: "Can I ask you something I've always wondered?"
+  >
+  > 3–12 sec
+  > On screen: Question 1
+  > Employee: "Do you actually read all of my weekly reports?"
+  > Boss: "I read the last paragraph. That's where you put the important stuff."
+  >
+  > 12–22 sec
+  > On screen: Question 2
+  > Employee: "What made you promote me?"
+  > Boss: "You told me when a project was going to be late, before I had to ask."
+  >
+  > 22–25 sec
+  > On screen: Moving my summary to the top from now on
+  > Scene: Employee stares at the camera.
+  >
+  > Caption: Managers, be honest. Do you read the whole report?
 - **Why it works:** Creates curiosity about an answer the viewer hasn't heard yet.
 - **When to use:** Question-and-answer videos.
 - **Evidence:** Campaign case study. Test it on your own account.
@@ -108,6 +263,24 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Put viewers in a recognizable situation
 - **Structure:** “POV:” + the situation.
 - **Example:** POV: it's Sunday night and next week's posts are already scheduled
+- **Full example post:** Sample written by RadarPost.
+  > 0–4 sec
+  > On screen: POV: you're a barista and the regulars walk in without saying a word
+  > Scene: A customer enters the coffee shop and waves.
+  >
+  > 4–12 sec
+  > On screen: Large oat latte, extra hot
+  > Scene: The barista starts making the drink before the customer reaches the counter.
+  >
+  > 12–20 sec
+  > On screen: They haven't ordered in 3 years
+  > Scene: The barista hands over the cup. The customer taps their card and leaves.
+  >
+  > 20–24 sec
+  > On screen: See you tomorrow
+  > Scene: The next customer walks in. The barista picks up a different cup.
+  >
+  > Caption: To our regulars: we know. We always know.
 - **Why it works:** Puts the viewer directly into a recognizable situation.
 - **When to use:** Relatable scenarios.
 - **Evidence:** Campaign case study. Test it on your own account.
@@ -118,6 +291,23 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Familiar problem, then the improvement
 - **Structure:** [time] later and [before] became [after].
 - **Example:** 3 launches later and our content finally feels planned, not rushed
+- **Full example post:** Sample written by RadarPost.
+  > 0–4 sec
+  > On screen: 6 months of running later and I finally enjoy Saturday mornings
+  > Scene: The creator lies in bed and turns off an alarm at 6 AM.
+  >
+  > 4–12 sec
+  > On screen: Before: dreading every run
+  > Scene: Old clip of the creator walking up a small hill, out of breath, looking miserable.
+  >
+  > 12–22 sec
+  > On screen: Now: 5 miles with the dog
+  > Scene: The creator jogs through a park with a dog, smiling, then stops to eat a pastry outside a bakery.
+  > Say: "The trick was running so slowly that I could hold a conversation."
+  >
+  > 22–26 sec
+  > On screen: Slow runs count
+  > Caption: If you're just starting, go slower than you think you need to.
 - **Why it works:** Names a familiar problem and signals that it improved.
 - **When to use:** Transformation stories.
 - **Evidence:** Campaign case study. Test it on your own account.
@@ -128,6 +318,24 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** A question viewers send to someone
 - **Structure:** “Who's more likely to…?”
 - **Example:** who's more likely to forget to post on launch day?
+- **Full example post:** Sample written by RadarPost.
+  > 0–4 sec
+  > On screen: send this to your roommate
+  > Scene: Two roommates sit on a couch holding mugs.
+  >
+  > 4–18 sec
+  > On screen: who's more likely to...
+  > 1. leave dishes in the sink for a week
+  > 2. adopt a stray cat without asking
+  > 3. say "I'll be ready in 5 minutes" and take 30
+  > 4. eat the other's leftovers
+  > Scene: With each line, both roommates point at each other at the same time.
+  >
+  > 18–22 sec
+  > On screen: tag them
+  > Scene: They clink their mugs.
+  >
+  > Caption: We live together by choice. Most days.
 - **Why it works:** Gives viewers a reason to tag or message another person.
 - **When to use:** Shareable prompts.
 - **Evidence:** Campaign case study. Test it on your own account.
@@ -138,6 +346,26 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Open with someone reacting in frustration to a task
 - **Structure:** A frustrated question over the struggling user, then the attempt.
 - **Example:** Why is Spanish so hard?
+- **Full example post:** Sample written by RadarPost.
+  > 0–3 sec
+  > On screen: why is parallel parking so hard
+  > Scene: The creator sits in a parked car, forehead resting on the steering wheel.
+  > Creator: "I've been trying to park for twenty minutes."
+  >
+  > 3–12 sec
+  > On screen: Attempt number... I lost count
+  > Scene: The car pulls forward and back at odd angles beside an empty curb space.
+  >
+  > 12–20 sec
+  > On screen: Then my driving instructor said this
+  > Instructor (off camera): "Stop looking at the car behind you. Look at your mirror."
+  > Scene: The car slides neatly into the space.
+  >
+  > 20–24 sec
+  > On screen: oh.
+  > Scene: The creator sits up and fixes her hair, pretending nothing happened.
+  >
+  > Caption: Tell me I'm not the only one who struggled with this.
 - **Why it works:** The reaction sets up the attempt and the product's reply, and works for viewers who don't speak the language.
 - **When to use:** Videos that set up a product's reply or solution.
 - **Citation:** [darkugc.com](https://darkugc.com/newsletter/how-pingo-ai-reached-6m-arr-with-108-creator-accounts-and-a-mean-tutor)

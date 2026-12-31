@@ -2,7 +2,7 @@
 name: facebook-post-templates
 description: "Draft Facebook posts using 4 templates, 4 hooks from RadarPost.ai. Use when writing or rewriting a Facebook post."
 metadata:
-  library_version: "2026.12.31-3"
+  library_version: "2026.12.31-4"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-3. Last updated Dec 31, 2026.
+Library version 2026.12.31-4. Last updated Dec 31, 2026.
 
 4 templates, 4 hooks. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 
@@ -29,6 +29,15 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Original state next to the result
 - **Structure:** Before and after images, short caption.
 - **Example:** Before: yellow, chipped cabinets. After: deep green with brass handles.
+- **Full example post:** Sample written by RadarPost.
+  > Photo 1: The backyard before, with bare dirt and a broken fence.
+  > Photo 2: The same backyard now, with a stone patio, raised garden beds and a new cedar fence.
+  >
+  > Caption: Six weeks ago, this backyard was mostly mud. Today the whole family can sit outside for dinner.
+  >
+  > We leveled the ground, laid a flagstone patio, built four raised beds for vegetables and replaced the fence along the back. The homeowners chose the plants themselves, and the tomatoes are already coming in.
+  >
+  > Thanks to the Miller family for letting us share their yard. If you're thinking about a project for next spring, we're booking estimates now.
 - **Why it works:** Makes the change easy to compare.
 - **When to use:** Home services, makeovers, transformations.
 - **Evidence:** Small sample. Test it on your own account.
@@ -39,6 +48,16 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Let people look around
 - **Structure:** Tour images or video, short caption.
 - **Example:** A walk-through of the renovated kitchen and dining room.
+- **Full example post:** Real post by @autocamp. [View original](https://www.facebook.com/autocamp/posts/pfbid0XXyVDiZXZvG3Ueccuwof3u3Xcjtgsjr4PRj2T6iNcgQTgBLmagtkazhvW7ZJmGodl)
+  > Mornings at AutoCamp Asheville start with coffee in your cabin and the relaxing sound of the French Broad River rushing outside.
+  >
+  > Once the caffeine kicks in, head to Sunny Point Café for breakfast before setting out for the day. Wander through the River Arts District Asheville hike to Craggy Pinnacle, or take your pick from Asheville’s endless ways to explore; there’s something for everyone in your crew.
+  >
+  > Come evening, settle back at camp and light a fire outside your Airstream. Cook up one of our signature grill kits for dinner, roast s’mores for dessert, and swap stories from the day under the stars.
+  >
+  > Asheville is calling, and we’ve already mapped out the perfect three-day adventure. Discover the full itinerary through the link in our bio.
+  >
+  > via stephanie buehler
 - **Why it works:** Lets people look around without visiting.
 - **When to use:** Properties, listings, venues.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -48,6 +67,25 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Short video for occasional spikes
 - **Structure:** Short video or Reel, caption.
 - **Example:** A 20-second clip of the repaint.
+- **Full example post:** Sample written by RadarPost.
+  > 0–3 sec
+  > On screen: Listen to this engine
+  > Scene: A mechanic stands beside an open car hood while a squealing noise plays.
+  >
+  > 3–12 sec
+  > On screen: The culprit
+  > Scene: Close-up of a worn, cracked belt.
+  > Say: "This belt has been squeaking for months. It's held together by hope at this point."
+  >
+  > 12–22 sec
+  > On screen: Replacing it
+  > Scene: Time-lapse of removing the old belt and fitting a new one.
+  >
+  > 22–28 sec
+  > On screen: Much better
+  > Scene: The engine starts quietly. The mechanic nods.
+  >
+  > Caption: If your car has started making a noise it didn't make last month, come by and we'll take a look. Walk-ins are welcome on weekday mornings.
 - **Why it works:** Was more likely than photos to produce very high engagement in the newer categories.
 - **When to use:** Mixing video with photos.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -57,6 +95,24 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Reuse a creator video that worked on TikTok
 - **Structure:** Proven video, adapted caption.
 - **Example:** The top TikTok renovation clip, posted to Facebook.
+- **Full example post:** Sample written by RadarPost.
+  > 0–3 sec
+  > On screen: Things my dog does when I say "walk"
+  > Scene: A golden retriever lies asleep on a rug.
+  >
+  > 3–10 sec
+  > On screen: "W-A-L-K"
+  > Scene: The owner spells the word. The dog opens one eye.
+  >
+  > 10–18 sec
+  > On screen: "Want to go for a walk?"
+  > Scene: The dog leaps up, spins in a circle and runs to the door with a leash already in his mouth.
+  >
+  > 18–22 sec
+  > On screen: He was ready an hour ago
+  > Scene: The owner laughs while trying to untangle the leash.
+  >
+  > Caption: Biscuit keeps the leashes, and our store keeps them stocked. What's the word your dog knows better than any other?
 - **Why it works:** Gets additional distribution without another shoot.
 - **When to use:** Repurposing proven videos.
 - **Evidence:** Campaign case study. Test it on your own account.
@@ -69,6 +125,28 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Two choices, viewers answer first
 - **Structure:** [A] or [B]? + tease of the answer.
 - **Example:** Matte or gloss for kitchen cabinets? Most people guess wrong.
+- **Full example post:** Real post by Praktika. [View original](https://www.facebook.com/reel/1161675463416806/)
+  > Made of or made from? 🧀 Gustavo got it wrong twice… and the cow knows the answer 🐄
+  >
+  > ✅ Quick English lesson (A2):
+  > 👉 made of = it’s still the same material
+  > The table is made of wood. The jar is made of glass.
+  > 👉 made from = it changed into something new
+  > Cheese is made from milk. Ketchup is made from tomatoes.
+  >
+  > ❌ Cheese is made of milk.
+  > ✅ Cheese is made from milk.
+  >
+  > 💡 Bonus:
+  > made with = ingredients in a recipe → This cake is made with eggs and sugar.
+  > made by = who made it → This video is made by Praktika.
+  > made in = the country → My phone is made in China.
+  >
+  > 👇 Your turn: what is bread made from? Tell me in the comments!
+  >
+  > Practice real English conversations every day with Praktika.
+  >
+  > #learnenglish #englishgrammar #englishlesson #englishtips #englishforbeginners a2english speakenglish englishvocabulary esl madeofmadefrom englishmistakes praktika
 - **Why it works:** Lets viewers try to answer before the lesson continues.
 - **When to use:** Quizzes and lessons.
 - **Evidence:** Single post. Test it on your own account.
@@ -79,6 +157,16 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Remind people of a skipped step
 - **Structure:** “You do [routine], but are you doing [skipped step]?”
 - **Example:** You booked the painter, but did you clear the walls first?
+- **Full example post:** Real post by @runna. [View original](https://www.facebook.com/reel/1090062357391190/)
+  > We tick off the run, but are you ticking off your pre-run and post-run stretches? 🤷
+  >
+  > Taking just 5 minutes before and after your run for a warm-up and cool-down can make a big difference!
+  >
+  > It helps improve mobility, prepare your muscles for the run, support recovery and ultimately help us become stronger, healthier Runnas! 💪
+  >
+  > Remember, it’s not just about the miles we run, but how we look after our bodies along the way! ❤️
+  >
+  > #running #runstretches #runna
 - **Why it works:** Connects a short tip to a routine the reader already follows.
 - **When to use:** Tips tied to an existing routine.
 - **Evidence:** Single post. Test it on your own account.
@@ -89,6 +177,18 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Subject and change up front
 - **Structure:** [Subject]: what's changing + the change.
 - **Example:** Cabinet paint finishes: what's changing in 2027.
+- **Full example post:** Real post by @ahrefs. [View original](https://www.facebook.com/Ahrefs/posts/pfbid0N4kqfGMpxTzXZxmQ4PEZTCQgjeGQ68QjeGrG2HXKcdW3benJaPM9iPQTgGfaavbPl)
+  > Google rankings in Ahrefs: what's changing
+  >
+  > On December 16, Google began limiting logged-out users to three pages of search results. Open page four and you'll get a "Sign in to continue" prompt.
+  >
+  > This affects every SERP data provider in the industry, including those we use.
+  >
+  > What it means for you: we still track up to 30 results—the ones that drive almost all clicks—for every keyword in Site Explorer, Rank Tracker, and our other ranking reports.
+  >
+  > Rankings beyond position 30 won't show up for now.
+  >
+  > Our engineers are already working on ways to bring that deeper data back. We'll share updates as soon as we have news.
 - **Why it works:** Puts the subject and the change at the beginning.
 - **When to use:** Industry news.
 - **Evidence:** Single post. Test it on your own account.
@@ -99,6 +199,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Short motivation tied to the season
 - **Structure:** One motivational line tied to the moment.
 - **Example:** Finish the year the way you want to start the next one.
+- **Full example post:** Sample written by RadarPost.
+  > Finish the year the way you want to start the next one.
+  >
+  > You don't need a brand-new routine on January 1. Come to one class this week. Bring a friend who's been saying they'll start. Walk, lift, stretch, whatever feels right.
+  >
+  > Thank you for training with us this year. Our doors are open every day through the holidays, except Christmas Day.
+  >
+  > See you on the floor.
 - **Why it works:** Ties a short motivational message to a seasonal moment.
 - **When to use:** Year-end and seasonal moments.
 - **Evidence:** Single post. Test it on your own account.

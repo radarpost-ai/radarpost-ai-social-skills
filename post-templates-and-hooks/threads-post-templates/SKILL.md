@@ -2,7 +2,7 @@
 name: threads-post-templates
 description: "Draft Threads posts using 4 templates, 5 hooks from RadarPost.ai. Use when writing or rewriting a Threads post."
 metadata:
-  library_version: "2026.12.31-3"
+  library_version: "2026.12.31-4"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-3. Last updated Dec 31, 2026.
+Library version 2026.12.31-4. Last updated Dec 31, 2026.
 
 4 templates, 5 hooks. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 
@@ -29,6 +29,13 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** One idea across several images
 - **Structure:** Caption, several images.
 - **Example:** Three slides: the weekly plan, the drafts, the scheduled week.
+- **Full example post:** Sample written by RadarPost.
+  > Slide 1: A customer came in for a trim. She left with a bob.
+  > Slide 2: We started by looking at how her hair grows at the back.
+  > Slide 3: Cutting it dry so we could see where it naturally falls.
+  > Slide 4: The finished bob, air-dried.
+  >
+  > Caption: She hadn't cut her hair past her shoulders in five years. The face she made when I spun the chair around is why I love this job.
 - **Why it works:** Gives readers more than one frame to engage with.
 - **When to use:** Founders sharing steps or visuals.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -38,6 +45,15 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Put the useful steps in the post
 - **Structure:** Guide title, numbered steps in the post, no link.
 - **Example:** How I plan a week of posts in 30 minutes: 1. Pick three topics…
+- **Full example post:** Real post by @gregisenberg. [View original](https://www.threads.com/@gregisenberg/post/DhJPmtZgUcI)
+  > gpt-6.3 astra can watch video now, so here's a fun one for you:
+  >
+  > 1. give it the 20 best performing videos in your niche
+  > 2. have it break down the first 3 seconds of each
+  > 3. ask what the top 5 have in common
+  > 4. get 10 hooks in that format for your product
+  >
+  > finding content format fit used to be weeks of scrolling
 - **Why it works:** Lets readers get the information without leaving Threads.
 - **When to use:** Guides and how-tos.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
@@ -47,6 +63,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Full idea in the post, link in a reply
 - **Structure:** Main post with the full idea, reply with the link.
 - **Example:** The full planning routine in the post; the template link in the first reply.
+- **Full example post:** Real post by @gregisenberg. [View original](https://www.threads.com/@gregisenberg/post/DhJHSN8G-wi)
+  > The simplest memory setup for an AI agent is 3 kinds of markdown files:
+  >
+  > 1. Facts it reads on every run
+  > 2. A logbook of what it did and when
+  > 3. Lessons it learned from your corrections
+  >
+  > Put them in 1 folder. and that's most of what people mean when they say "company brain"
 - **Why it works:** Keeps the reader in the conversation.
 - **When to use:** Sharing links without losing the conversation.
 - **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/); [YouMind, Threads Algorithm Study: Carousels, Threads and Links (about 6,000 posts from 302 creators, December 2026)](https://youmind.com/blog/threads-post-format-and-multi-post-thread-study)
@@ -56,6 +80,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Three or more planned parts, no link
 - **Structure:** Part 1 hook, then 2+ follow-up parts.
 - **Example:** Part 1: why weekly planning fails. Part 2: the 30-minute routine. Part 3: the template.
+- **Full example post:** Sample written by RadarPost.
+  > 1/ I raised my coaching prices by 50% last year. Here's what happened, and what I'd tell anyone thinking about doing the same.
+  >
+  > 2/ For the first month, bookings slowed down. I nearly switched back. The people who did book, though, showed up on time and did the work between sessions.
+  >
+  > 3/ By month three I had fewer clients and was earning more. I also stopped taking calls on Friday afternoons.
+  >
+  > 4/ If you're going to change your prices, tell existing clients early and give them time. Most of mine stayed. The ones who left were polite about it.
 - **Why it works:** Spreads one idea across a connected conversation.
 - **When to use:** Longer explanations.
 - **Citation:** [YouMind, Threads Algorithm Study: Carousels, Threads and Links (about 6,000 posts from 302 creators, December 2026)](https://youmind.com/blog/threads-post-format-and-multi-post-thread-study)
@@ -67,6 +99,8 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Easy reply for a named group
 - **Structure:** [group], [prompt] in one word.
 - **Example:** social media managers, describe your week in one word
+- **Full example post:** Real post by @metricool. [View original](https://www.threads.com/@metricool/post/DecFY0yCABi)
+  > social media managers, describe your q4 in one word
 - **Why it works:** Makes replying easy for a clearly named group.
 - **When to use:** Community check-ins.
 - **Evidence:** Single post. Test it on your own account.
@@ -77,6 +111,10 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Shared frustration in a very short post
 - **Structure:** Setup line, reaction.
 - **Example:** the algorithm: “we love authentic content”. my content calendar: 🙃
+- **Full example post:** Real post by @metricool. [View original](https://www.threads.com/@metricool/post/De-CFzkmWiN)
+  > instagram "we're pushing for long-form video"
+  >
+  > social media managers: 😅🫣😶🙃
 - **Why it works:** Captures a shared frustration in a very short post.
 - **When to use:** Niche humor.
 - **Evidence:** Single post. Test it on your own account.
@@ -87,6 +125,8 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Ask for personal recommendations
 - **Structure:** Observation, then a recommendation question.
 - **Example:** there are good posts about launches, but what are the best posts about lessons learned?
+- **Full example post:** Real post by @jackfriks. [View original](https://www.threads.com/@jackfriks/post/Dgzy9XMFOX3)
+  > there are some really good songs about love but what are the best songs about being a parent?
 - **Why it works:** Invites people to share a personal preference.
 - **When to use:** Starting conversations around taste.
 - **Evidence:** Single post. Test it on your own account.
@@ -97,6 +137,8 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Open with a specific personal experience
 - **Structure:** “I once…” + the experience, then the point.
 - **Example:** I once scheduled a month of posts in one afternoon. Here's what broke.
+- **Full example post:** Real post by @amandanat. [View original](https://www.threads.com/@amandanat/post/Dgtm3-tny53)
+  > I once went to a party at Paris Hilton’s house (I was a +1). There was free valet, food, and drinks. Food trucks were parked out front and waiters walked around offering trays to guests. Multiple open bars with good alcohol. Paris even made sure to do rounds and say hi to everyone. Anyway, it was fun, and it felt generous and appropriate.
 - **Why it works:** Opens with a specific personal experience.
 - **When to use:** Stories with a lesson or a laugh.
 - **Evidence:** Single post. Test it on your own account.
@@ -107,6 +149,14 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** A clear position people can debate
 - **Structure:** One bold statement.
 - **Example:** Marketers can't be specialists anymore.
+- **Full example post:** Real post by @ericosiu. [View original](https://www.threads.com/@ericosiu/post/DheVs46CGCv)
+  > Marketers can’t be specialists anymore.
+  >
+  > Enter The Forward-Deployed Marketer.
+  >
+  > The marketing generalist who builds and managed agents. The marketer with a business mind.
+  >
+  > And if that’s you, we’re hiring. DMs open.
 - **Why it works:** States a clear position that readers can agree or disagree with.
 - **When to use:** Opinions in your field.
 - **Evidence:** Single post. Test it on your own account.
