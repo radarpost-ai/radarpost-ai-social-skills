@@ -2,7 +2,7 @@
 name: facebook-post-templates
 description: "Draft Facebook posts using 4 templates, 4 hooks from RadarPost.ai. Use when writing or rewriting a Facebook post."
 metadata:
-  library_version: "2026.12.31-2"
+  library_version: "2026.12.31-3"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-2. Last updated Dec 31, 2026.
+Library version 2026.12.31-3. Last updated Dec 31, 2026.
 
 4 templates, 4 hooks. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 

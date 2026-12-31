@@ -2,7 +2,7 @@
 name: linkedin-post-templates
 description: "Draft LinkedIn posts using 12 templates, 7 hooks from RadarPost.ai. Use when writing or rewriting a LinkedIn post."
 metadata:
-  library_version: "2026.12.31-2"
+  library_version: "2026.12.31-3"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-2. Last updated Dec 31, 2026.
+Library version 2026.12.31-3. Last updated Dec 31, 2026.
 
 12 templates, 7 hooks. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 
@@ -31,7 +31,7 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Example:** The 2026 onboarding playbook is here. One page, every step we cut.
 - **Why it works:** Pairs the written point with one visual.
 - **When to use:** Product news, a chart, or one strong photo that carries the post.
-- **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/); [RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)](https://radarpost.ai/blog/eric-siu-teardown/)
+- **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/); [RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)](https://radarpost.ai/blog/eric-siu-teardown/); [RadarPost, Greg Isenberg Social Teardown: How-To Carousels and Free Courses (December 2026)](https://radarpost.ai/blog/greg-isenberg-teardown/)
 
 ### Multiple images
 
@@ -155,7 +155,7 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Example:** New: schedule a week of posts from one prompt.
 - **Why it works:** Makes the news clear before the post is expanded.
 - **When to use:** Every launch or product update, one post each.
-- **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
+- **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/); [RadarPost, Lovable Social Teardown: Why Reels of Finished Apps Beat Feature Announcements (December 2026)](https://radarpost.ai/blog/lovable-teardown/)
 
 ### Company milestone with a comparison
 
@@ -165,7 +165,7 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Why it works:** Adds context that shows how the result changed over time.
 - **When to use:** Revenue, user or customer milestones.
 - **Evidence:** Single post. Test it on your own account.
-- **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
+- **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/); [RadarPost, Lovable Social Teardown: Why Reels of Finished Apps Beat Feature Announcements (December 2026)](https://radarpost.ai/blog/lovable-teardown/)
 
 ### Personal plea followed by steps
 

@@ -4,7 +4,7 @@
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-2. Last updated Dec 31, 2026.
+Library version 2026.12.31-3. Last updated Dec 31, 2026.
 
 58 templates and 53 hooks for 8 social networks, plus 1 timing note. Each entry includes an example, why it works and public citations.
 

@@ -2,7 +2,7 @@
 name: instagram-post-templates
 description: "Draft Instagram posts using 11 templates, 11 hooks from RadarPost.ai. Use when writing or rewriting a Instagram post."
 metadata:
-  library_version: "2026.12.31-2"
+  library_version: "2026.12.31-3"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-2. Last updated Dec 31, 2026.
+Library version 2026.12.31-3. Last updated Dec 31, 2026.
 
 11 templates, 11 hooks. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 
@@ -96,7 +96,7 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Example:** The top TikTok meal prep clip, posted as a Reel.
 - **Why it works:** Reuses a tested video without filming a separate version.
 - **When to use:** Repurposing proven creator videos.
-- **Citation:** [RadarPost, Flamme Social Teardown: 53M Views and the Hooks That Did It (December 2026)](https://radarpost.ai/blog/flamme-teardown/)
+- **Citation:** [RadarPost, Flamme Social Teardown: 53M Views and the Hooks That Did It (December 2026)](https://radarpost.ai/blog/flamme-teardown/); [RadarPost, Cluely Social Teardown: How Controversy and Clippers Drove Millions of Views (December 2026)](https://radarpost.ai/blog/cluely-teardown/); [RadarPost, Pingo AI Social Teardown: Creator Accounts and the App That Talks Back (December 2026)](https://radarpost.ai/blog/pingo-ai-teardown/)
 
 ### Creator carousel
 

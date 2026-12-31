@@ -4,7 +4,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const version = "2026.12.31-2";
+const version = "2026.12.31-3";
 const updated = "2026-12-31";
 const versionLine = "Library version " + version + ". Last updated Dec 31, 2026.";
 

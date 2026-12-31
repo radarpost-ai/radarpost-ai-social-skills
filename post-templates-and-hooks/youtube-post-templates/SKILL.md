@@ -2,7 +2,7 @@
 name: youtube-post-templates
 description: "Draft YouTube posts using 2 templates, 6 hooks from RadarPost.ai. Use when writing or rewriting a YouTube post."
 metadata:
-  library_version: "2026.12.31-2"
+  library_version: "2026.12.31-3"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-2. Last updated Dec 31, 2026.
+Library version 2026.12.31-3. Last updated Dec 31, 2026.
 
 2 templates, 6 hooks. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 
@@ -34,7 +34,7 @@ Start a YouTube description with a hook, add 2–3 lines about the video, then l
 - **Why it works:** Focuses on something the viewer can build and use.
 - **When to use:** Tutorials and build-alongs.
 - **Evidence:** Single account. Test it on your own account.
-- **Citation:** [RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)](https://radarpost.ai/blog/eric-siu-teardown/)
+- **Citation:** [RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)](https://radarpost.ai/blog/eric-siu-teardown/); [RadarPost, Greg Isenberg Social Teardown: How-To Carousels and Free Courses (December 2026)](https://radarpost.ai/blog/greg-isenberg-teardown/)
 
 ### Staged large-scale event video
 

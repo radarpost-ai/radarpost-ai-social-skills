@@ -49,7 +49,7 @@ No RadarPost account is needed. The skills work from what you paste: posts, a CS
 | [YouTube](post-templates-and-hooks/youtube-post-templates/SKILL.md) | 2 | 6 | [Open generator](https://radarpost.ai/tools/youtube-description-generator/) |
 | [Bluesky](post-templates-and-hooks/bluesky-post-templates/SKILL.md) | 3 | 0 | [Open generator](https://radarpost.ai/tools/bluesky-post-generator/) |
 
-Library version 2026.12.31-2. Last updated Dec 31, 2026.
+Library version 2026.12.31-3. Last updated Dec 31, 2026.
 <!-- library:end -->
 
 ## Writing and review skills

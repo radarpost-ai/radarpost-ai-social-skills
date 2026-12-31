@@ -2,7 +2,7 @@
 name: x-post-templates
 description: "Draft X posts using 15 templates, 15 hooks from RadarPost.ai. Use when writing or rewriting a X post."
 metadata:
-  library_version: "2026.12.31-2"
+  library_version: "2026.12.31-3"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-2. Last updated Dec 31, 2026.
+Library version 2026.12.31-3. Last updated Dec 31, 2026.
 
 15 templates, 15 hooks. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 
@@ -175,7 +175,7 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Example:** Introducing instant scheduling: type a prompt, get a week of posts.
 - **Why it works:** Tells readers immediately what is new.
 - **When to use:** Launch day posts and feature releases.
-- **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/)
+- **Citation:** [RadarPost, Social Media Engagement Study: 23,565 Posts (December 2026)](https://radarpost.ai/blog/social-media-engagement-study/); [RadarPost, Lovable Social Teardown: Why Reels of Finished Apps Beat Feature Announcements (December 2026)](https://radarpost.ai/blog/lovable-teardown/)
 
 ### Offer a reusable resource
 
@@ -184,7 +184,7 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Example:** Steal this: our hook checklist for product launches.
 - **Why it works:** Gives readers something they can save and use.
 - **When to use:** Templates, skills, checklists, open-source resources.
-- **Citation:** [Sujan Patel, B2B X Viral Hooks: 6,055-Post Study](https://sujanpatel.com/ai-resources/b2b-x-viral-study/); [RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)](https://radarpost.ai/blog/eric-siu-teardown/)
+- **Citation:** [Sujan Patel, B2B X Viral Hooks: 6,055-Post Study](https://sujanpatel.com/ai-resources/b2b-x-viral-study/); [RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)](https://radarpost.ai/blog/eric-siu-teardown/); [RadarPost, Cluely Social Teardown: How Controversy and Clippers Drove Millions of Views (December 2026)](https://radarpost.ai/blog/cluely-teardown/)
 
 ### What I'd do if starting over
 

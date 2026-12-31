@@ -2,7 +2,7 @@
 name: threads-post-templates
 description: "Draft Threads posts using 4 templates, 5 hooks from RadarPost.ai. Use when writing or rewriting a Threads post."
 metadata:
-  library_version: "2026.12.31-2"
+  library_version: "2026.12.31-3"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-2. Last updated Dec 31, 2026.
+Library version 2026.12.31-3. Last updated Dec 31, 2026.
 
 4 templates, 5 hooks. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 
@@ -110,7 +110,7 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Why it works:** States a clear position that readers can agree or disagree with.
 - **When to use:** Opinions in your field.
 - **Evidence:** Single post. Test it on your own account.
-- **Citation:** [RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)](https://radarpost.ai/blog/eric-siu-teardown/)
+- **Citation:** [RadarPost, Eric Siu Teardown: His AI Content Engine Across 6 Channels (December 2026)](https://radarpost.ai/blog/eric-siu-teardown/); [RadarPost, Pieter Levels Social Teardown: 1M Followers on X With Daily Opinions (December 2026)](https://radarpost.ai/blog/pieter-levels-teardown/)
 
 ---
 

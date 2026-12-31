@@ -2,7 +2,7 @@
 name: bluesky-post-templates
 description: "Draft Bluesky posts using 3 templates, 1 timing note from RadarPost.ai. Use when writing or rewriting a Bluesky post."
 metadata:
-  library_version: "2026.12.31-2"
+  library_version: "2026.12.31-3"
   last_updated: "2026-12-31"
 ---
 
@@ -12,7 +12,7 @@ metadata:
 
 by [RadarPost.ai](https://radarpost.ai)
 
-Library version 2026.12.31-2. Last updated Dec 31, 2026.
+Library version 2026.12.31-3. Last updated Dec 31, 2026.
 
 3 templates, 1 timing note. Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.
 

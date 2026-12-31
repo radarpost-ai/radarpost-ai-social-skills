@@ -2,6 +2,12 @@
 
 Changes to RadarPost AI Social Skills, by [RadarPost.ai](https://radarpost.ai). The log is reviewed each week, and a new entry is added when the contents change.
 
+## 2026-12-31 — 2026.12.31-3
+
+### Added
+
+- Citations linking eight existing templates and hooks to the RadarPost teardowns of Cluely, Pieter Levels, Lovable, Greg Isenberg and Pingo AI.
+
 ## 2026-12-31 — 2026.12.31-2
 
 ### Added
