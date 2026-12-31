@@ -36,18 +36,20 @@ No RadarPost account is needed. The skills work from what you paste: posts, a CS
 ## Post Templates & Hooks
 
 <!-- library:start -->
-35 templates and 39 hooks for 8 social networks, plus 1 timing note. Browse [post-templates-and-hooks/](post-templates-and-hooks/README.md).
+58 templates and 53 hooks for 8 social networks, plus 1 timing note. Browse [post-templates-and-hooks/](post-templates-and-hooks/README.md).
 
 | Network | Templates | Hooks | Browser tool |
 |---|---:|---:|---|
-| [LinkedIn](post-templates-and-hooks/linkedin-post-templates/SKILL.md) | 5 | 5 | [Open generator](https://radarpost.ai/tools/linkedin-post-generator/) |
-| [X](post-templates-and-hooks/x-post-templates/SKILL.md) | 4 | 6 | [Open generator](https://radarpost.ai/tools/tweet-generator/) |
-| [Instagram](post-templates-and-hooks/instagram-post-templates/SKILL.md) | 10 | 11 | [Open generator](https://radarpost.ai/tools/instagram-caption-generator/) |
+| [LinkedIn](post-templates-and-hooks/linkedin-post-templates/SKILL.md) | 12 | 7 | [Open generator](https://radarpost.ai/tools/linkedin-post-generator/) |
+| [X](post-templates-and-hooks/x-post-templates/SKILL.md) | 15 | 15 | [Open generator](https://radarpost.ai/tools/tweet-generator/) |
+| [Instagram](post-templates-and-hooks/instagram-post-templates/SKILL.md) | 11 | 11 | [Open generator](https://radarpost.ai/tools/instagram-caption-generator/) |
 | [Threads](post-templates-and-hooks/threads-post-templates/SKILL.md) | 4 | 5 | [Open generator](https://radarpost.ai/tools/threads-post-generator/) |
-| [TikTok](post-templates-and-hooks/tiktok-post-templates/SKILL.md) | 4 | 4 | [Open generator](https://radarpost.ai/tools/tiktok-caption-generator/) |
+| [TikTok](post-templates-and-hooks/tiktok-post-templates/SKILL.md) | 7 | 5 | [Open generator](https://radarpost.ai/tools/tiktok-caption-generator/) |
 | [Facebook](post-templates-and-hooks/facebook-post-templates/SKILL.md) | 4 | 4 | [Open generator](https://radarpost.ai/tools/facebook-post-generator/) |
-| [YouTube](post-templates-and-hooks/youtube-post-templates/SKILL.md) | 1 | 4 | [Open generator](https://radarpost.ai/tools/youtube-description-generator/) |
+| [YouTube](post-templates-and-hooks/youtube-post-templates/SKILL.md) | 2 | 6 | [Open generator](https://radarpost.ai/tools/youtube-description-generator/) |
 | [Bluesky](post-templates-and-hooks/bluesky-post-templates/SKILL.md) | 3 | 0 | [Open generator](https://radarpost.ai/tools/bluesky-post-generator/) |
+
+Library version 2026.12.31-2. Last updated Dec 31, 2026.
 <!-- library:end -->
 
 ## Writing and review skills

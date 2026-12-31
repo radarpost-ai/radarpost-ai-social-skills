@@ -4,6 +4,10 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
+const version = "2026.12.31-2";
+const updated = "2026-12-31";
+const versionLine = "Library version " + version + ". Last updated Dec 31, 2026.";
+
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const abs = (p) => path.join(root, p);
 const snapshotPath = "scripts/library-data.json";
@@ -224,6 +228,9 @@ for (const n of networks) {
     "---",
     "name: " + folder(n),
     "description: " + JSON.stringify("Draft " + n.name + " posts using " + summary + " from RadarPost.ai. Use when writing or rewriting a " + n.name + " post."),
+    "metadata:",
+    "  library_version: " + JSON.stringify(version),
+    "  last_updated: " + JSON.stringify(updated),
     "---",
     "",
     marker,
@@ -231,6 +238,8 @@ for (const n of networks) {
     "# " + n.name + " Post Templates & Hooks",
     "",
     brand,
+    "",
+    versionLine,
     "",
     summary[0].toUpperCase() + summary.slice(1) + ". Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.",
     "",
@@ -287,6 +296,7 @@ files.set("post-templates-and-hooks/README.md", [
   marker, "",
   "# Post Templates & Hooks", "",
   brand, "",
+  versionLine, "",
   totals[0].toUpperCase() + totals.slice(1) + ". Each entry includes an example, why it works and public citations.", "",
   table(""), "",
   "Browse the [online library](https://radarpost.ai/templates/) or use the [free tools](https://radarpost.ai/tools/).", "",
@@ -301,7 +311,7 @@ if (fs.existsSync(abs("README.md"))) {
   const a = readme.indexOf(start), b = readme.indexOf(end);
   if (a >= 0 && b > a) {
     const block = start + "\n" + totals[0].toUpperCase() + totals.slice(1) + ". Browse [post-templates-and-hooks/](post-templates-and-hooks/README.md).\n\n" +
-      table("post-templates-and-hooks/") + "\n" + end;
+      table("post-templates-and-hooks/") + "\n\n" + versionLine + "\n" + end;
     files.set("README.md", readme.slice(0, a) + block + readme.slice(b + end.length));
   }
 }

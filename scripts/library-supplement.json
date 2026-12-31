@@ -989,5 +989,634 @@
       }
     ],
     "evidence": "Third-party study"
+  },
+  "x-new-w03-02": {
+    "title": "Breaking-news response to press",
+    "angle": "Present your reply to a news story as news of its own",
+    "structure": "“BREAKING:” + who responds + to what, often with a video reply.",
+    "when": "Responding to press coverage, reviews or public criticism.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/im_roy_lee/status/2031020809376932049"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "x-new-w03-04": {
+    "title": "Answer a critic with a measurable result",
+    "angle": "Name the criticism, then answer with a specific result",
+    "structure": "The criticism in their words, then a measurable result that answers it.",
+    "when": "Answering critics or people who pigeonhole you.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/im_roy_lee/status/2052916895393673339"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "x-new-w03-05": {
+    "title": "Reframe the accusation with past examples",
+    "angle": "Show that people once said the same about tools they now accept",
+    "structure": "“They called [old tool] [accusation].” repeated, then “They'll say the same about [new thing].”",
+    "when": "Defending a new product or category against a common complaint.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/cluely/status/1914437287649140981"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/cluely/status/1936138485494432205"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "x-new-w03-06": {
+    "title": "Mock announcement that brags",
+    "angle": "Open like bad news, then reveal good news as a joke",
+    "structure": "A mock-sad announcement line, then the good news.",
+    "when": "Sharing good results without sounding like a plain brag.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/cluely/status/1931190203378712992"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "tiktok-new-w03-01": {
+    "title": "Numbered office sitcom series",
+    "angle": "Run a numbered comedy series with recurring characters",
+    "structure": "Episode number in the title, same characters and setting, one conflict per episode.",
+    "when": "Entertainment-led accounts that want repeat viewers.",
+    "citations": [
+      {
+        "label": "www.tiktok.com",
+        "url": "https://www.tiktok.com/@cluely/video/7552668453300161810"
+      },
+      {
+        "label": "viral.app",
+        "url": "https://viral.app/blog/insights/cluely-viral-strategy"
+      }
+    ],
+    "evidence": "Third-party sourced analysis"
+  },
+  "youtube-new-w03-01": {
+    "title": "Staged large-scale event video",
+    "angle": "Host a big event and title the video around its size",
+    "structure": "“I hosted / threw the biggest [event]”, the event footage, the payoff.",
+    "when": "Events, parties and competitions built around the company.",
+    "citations": [
+      {
+        "label": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=xoneIe4x6Sw"
+      },
+      {
+        "label": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=FggIs07eIes"
+      },
+      {
+        "label": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=3R_UWQ7flK8"
+      }
+    ],
+    "evidence": "Channel listing, dates unverified"
+  },
+  "x-new-w04-01": {
+    "title": "Quote a post and add your own opinion",
+    "angle": "Join a conversation that's already happening with your own view",
+    "structure": "Quote a post people are discussing, add a clear view in 1–5 lines, and stop. Have a real opinion; don't just agree.",
+    "when": "Reacting to posts people are discussing.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/levelsio/status/2137130869139931146"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/dannypostma/status/2133395685848539179"
+      }
+    ],
+    "evidence": "Single account, four-day sample"
+  },
+  "x-new-w04-03": {
+    "title": "Place or travel note with photos",
+    "angle": "Share a personal observation from a place you visited",
+    "structure": "A personal note about a real place, with photos.",
+    "when": "Travel, events, conferences and everyday moments.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/levelsio/status/2136832586206814611"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/levelsio/status/2137765288414241133"
+      },
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/gisenberg_i-spent-48-hours-in-sf-with-billionaires-activity-7516183496734793728-waLL"
+      }
+    ],
+    "evidence": "Single account, four-day sample"
+  },
+  "instagram-new-w05-01": {
+    "title": "Show what someone made with your product",
+    "angle": "Show a finished thing a user made with your product",
+    "structure": "The finished creation in use, one line describing it, an optional comment prompt.",
+    "when": "Products whose users create visible work.",
+    "citations": [
+      {
+        "label": "www.instagram.com",
+        "url": "https://www.instagram.com/p/Df2PxYsBkcc/"
+      },
+      {
+        "label": "www.instagram.com",
+        "url": "https://www.instagram.com/p/DgJElE9M7AD/"
+      },
+      {
+        "label": "www.instagram.com",
+        "url": "https://www.instagram.com/p/Df-5XFTOLwl/"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/levelsio/status/2138263111329013907"
+      },
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/lovable-dev_when-olivia-moved-to-stockholm-to-design-activity-7541198554464342016-PqBY"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/clay/status/2135106862601195769"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "linkedin-new-w05-01": {
+    "title": "Mission and community commitment",
+    "angle": "Respond to an event your community cares about and say what you'll do",
+    "structure": "The event, what it means for the community, what your company will do.",
+    "when": "Community news, cancellations and industry changes.",
+    "citations": [
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/lovable-dev_in-the-wake-of-grace-hoppers-cancellation-activity-7523745724635791360-DPCK"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "x-new-w06-01": {
+    "title": "Multi-image how-to carousel",
+    "angle": "Promise an outcome, then walk through the steps across several images",
+    "structure": "Outcome in the first line, one step per image, closing slide.",
+    "when": "How-to guides readers will want to save.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/gregisenberg/status/2135741839420596348"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/gregisenberg/status/2136465370194031005"
+      },
+      {
+        "label": "www.threads.com",
+        "url": "https://www.threads.com/@gregisenberg/post/DhS5PSzm6Ab"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "x-new-w06-02": {
+    "title": "How to reach an outcome by a set time",
+    "angle": "Name a specific outcome and when the reader can reach it",
+    "structure": "“how to [outcome] [in 2027 / in about 30 minutes]”, then the steps.",
+    "when": "How-to posts, carousels and guides.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/gregisenberg/status/2135741839420596348"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/gregisenberg/status/2136834481025925190"
+      },
+      {
+        "label": "www.threads.com",
+        "url": "https://www.threads.com/@gregisenberg/post/DhS5PSzm6Ab"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/clay/status/2133413544385217022"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "x-new-w06-03": {
+    "title": "Free crash course video",
+    "angle": "Offer a long video as a complete free course",
+    "structure": "What the course teaches, how long it is, “here it is for free”, the video.",
+    "when": "Long tutorials and crash courses.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/gregisenberg/status/2137705438259085554"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/gregisenberg/status/2135132724583112868"
+      },
+      {
+        "label": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=67BmkptgTms"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "x-new-w06-05": {
+    "title": "Name a new job title",
+    "angle": "Give a changing kind of work a new job title",
+    "structure": "The new title, a short definition, why it matters now.",
+    "when": "New roles created by new tools or ways of working.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/gregisenberg/status/2135741839420596348"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/gregisenberg/status/2135176455193813427"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "x-new-w06-06": {
+    "title": "Send this to someone who would benefit",
+    "angle": "Describe who would benefit and ask readers to share it with them",
+    "structure": "“Send this to someone who [would benefit]”, then the resource.",
+    "when": "Free resources, courses and guides.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/gregisenberg/status/2135846771968655563"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "youtube-new-w06-01": {
+    "title": "Predict how many people a tool will make rich",
+    "angle": "Predict that a new tool will create many wealthy users",
+    "structure": "“[Tool] Will Create [large number] [winners]”.",
+    "when": "Videos about new tools and opportunities.",
+    "citations": [
+      {
+        "label": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=tpZOU1ugODQ"
+      },
+      {
+        "label": "www.youtube.com",
+        "url": "https://www.youtube.com/watch?v=Y3W1Es5xiMo"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/gregisenberg/status/2137236965057830913"
+      }
+    ],
+    "evidence": "Channel listing, dates unverified"
+  },
+  "linkedin-new-w06-03": {
+    "title": "Excited roundup of what is happening now",
+    "angle": "Open with a strong reaction to recent news, then list the developments",
+    "structure": "An excited reaction line, then a numbered list of recent developments.",
+    "when": "Weekly or monthly roundups.",
+    "citations": [
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/gisenberg_things-are-insane-right-now-1-jensen-is-activity-7530641777590992897-cm12"
+      },
+      {
+        "label": "www.instagram.com",
+        "url": "https://www.instagram.com/p/DgFpncTRs8b/"
+      }
+    ],
+    "evidence": "Single post, also posted on Instagram"
+  },
+  "tiktok-new-w07-01": {
+    "title": "Product talks back to the user",
+    "angle": "Show a user struggling, then the product replying in character",
+    "structure": "User tries, product replies in character, user reacts.",
+    "when": "Products with a personality or conversational interface.",
+    "citations": [
+      {
+        "label": "darkugc.com",
+        "url": "https://darkugc.com/newsletter/how-pingo-ai-reached-6m-arr-with-108-creator-accounts-and-a-mean-tutor"
+      },
+      {
+        "label": "darkugc.com",
+        "url": "https://darkugc.com/brands/Pingo%20AI"
+      }
+    ],
+    "evidence": "Third-party tracker study"
+  },
+  "tiktok-new-w07-02": {
+    "title": "Frustrated reaction question",
+    "angle": "Open with someone reacting in frustration to a task",
+    "structure": "A frustrated question over the struggling user, then the attempt.",
+    "when": "Videos that set up a product's reply or solution.",
+    "citations": [
+      {
+        "label": "darkugc.com",
+        "url": "https://darkugc.com/newsletter/how-pingo-ai-reached-6m-arr-with-108-creator-accounts-and-a-mean-tutor"
+      }
+    ],
+    "evidence": "Third-party tracker study"
+  },
+  "tiktok-new-w07-04": {
+    "title": "Re-upload an unchanged proven video",
+    "angle": "Post a proven video again, unchanged",
+    "structure": "Pick a proven video and re-upload it unchanged. Results vary.",
+    "when": "Videos that already performed well.",
+    "citations": [
+      {
+        "label": "darkugc.com",
+        "url": "https://darkugc.com/newsletter/how-pingo-ai-reached-6m-arr-with-108-creator-accounts-and-a-mean-tutor"
+      }
+    ],
+    "evidence": "Third-party tracker study, single-account example"
+  },
+  "x-new-w08-01": {
+    "title": "Honest scorecard of wins and misses",
+    "angle": "Put the number of successes next to the number of failures",
+    "structure": "Total attempted, how many worked, how many didn't, then the lesson.",
+    "when": "Reviews of your own projects, launches or experiments.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/marclou/status/2133529396518789317"
+      },
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/marclouvion_of-my-50-startups-6-made-100000-and-activity-7539295097214058496-vOCD"
+      },
+      {
+        "label": "www.threads.com",
+        "url": "https://www.threads.com/@marclouvion/post/DhDGtQ6G1K0"
+      }
+    ],
+    "evidence": "Single post, repeated across three networks"
+  },
+  "x-new-w08-02": {
+    "title": "Step-by-step plan in short lines",
+    "angle": "Lay out a practical plan as short lines in order",
+    "structure": "A title line, then one short step per line, in order.",
+    "when": "Playbooks and tactics readers will save.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/marclou/status/2135282365547348214"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/gregisenberg/status/2134831458250326025"
+      }
+    ],
+    "evidence": "Single post plus template aggregate"
+  },
+  "x-new-w08-03": {
+    "title": "Year-in-review list with results",
+    "angle": "List a year of results in one post",
+    "structure": "“[Year] as a [role]”, then a list of results, optionally compared with a year ago.",
+    "when": "Year-end reviews.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/marclou/status/2138239366292201547"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/tryramp/status/2115837683368964551"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "linkedin-new-w08-01": {
+    "title": "Monthly revenue report listing every product",
+    "angle": "Share monthly revenue and break it down by every product",
+    "structure": "Total for the month, then one line per product or income source.",
+    "when": "Monthly build-in-public updates.",
+    "citations": [
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/marclouvion_i-made-105143-in-november-2026-trustmrr-activity-7533133781197803520-15fv"
+      },
+      {
+        "label": "www.threads.com",
+        "url": "https://www.threads.com/@marclouvion/post/DgXU8zGktXh"
+      },
+      {
+        "label": "www.instagram.com",
+        "url": "https://www.instagram.com/p/DaMg1lYicaj/"
+      }
+    ],
+    "evidence": "Single post, repeated monthly"
+  },
+  "linkedin-new-w08-03": {
+    "title": "Side-by-side comparison of two paths",
+    "angle": "Compare two paths using the same measures",
+    "structure": "Two short lists with the same measures, side by side.",
+    "when": "Comparing approaches, tools or strategies.",
+    "citations": [
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/marclouvion_beehiiv-0-5k-mrr-in-15-months-26m-activity-7537120768095318016-n3PU"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "youtube-new-w08-01": {
+    "title": "Money milestone in the title",
+    "angle": "Lead the title with a specific amount of money and how it was earned",
+    "structure": "The money figure, the time frame, how it was earned.",
+    "when": "Build-in-public and income videos.",
+    "citations": [
+      {
+        "label": "marclou.com",
+        "url": "https://marclou.com"
+      }
+    ],
+    "evidence": "Channel listing, dates unverified"
+  },
+  "linkedin-new-w09-01": {
+    "title": "Insider meme with a one-line caption",
+    "angle": "Pair an image with a joke your audience's job will recognize",
+    "structure": "A one-line caption, then an image with the joke.",
+    "when": "Community and culture posts for a specific profession.",
+    "citations": [
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/grow-with-clay_okay-but-do-you-pass-this-test-activity-7539419969554464768-OvX4"
+      },
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/grow-with-clay_happy-lets-reconnect-in-january-season-activity-7533605935538319361-GvcD"
+      },
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/ramp_haters-will-say-its-a-coincidence-activity-7523481795355521024-U95i"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "linkedin-new-w09-02": {
+    "title": "Scripted dialogue sketch about your job",
+    "angle": "Show how outsiders misunderstand your audience's work",
+    "structure": "A setup line, then a short scripted exchange.",
+    "when": "Relatable posts for a specific profession.",
+    "citations": [
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/grow-with-clay_how-to-explain-your-job-as-a-gtm-engineer-activity-7531432536812584960-u80u"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "linkedin-new-w09-04": {
+    "title": "What's in and what's out list",
+    "angle": "Sort familiar tactics into what's in and what's out",
+    "structure": "“What's in and out for [topic]”, then two lists.",
+    "when": "Opinion posts on trends in your field.",
+    "citations": [
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/grow-with-clay_whats-in-and-out-for-winning-new-customers-activity-7540809404418510848-6FT9"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "x-new-w10-01": {
+    "title": "Doubt a viral claim, then test it live",
+    "angle": "Question a popular claim, then test it and report back",
+    "structure": "The claim, your doubt, “let me try this myself”, then results as replies to your own post.",
+    "when": "Viral claims, demos and trends worth checking.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/tdinh_me/status/2133394138439819530"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/localghost/status/2133295916090261980"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/tdinh_me/status/2133458888548925917"
+      }
+    ],
+    "evidence": "Single post"
+  },
+  "x-new-w10-03": {
+    "title": "Demo of a tool you built for yourself",
+    "angle": "Show a tool you built to solve your own problem",
+    "structure": "What you built and why, one or two lines on how it works, a video demo.",
+    "when": "Side projects, internal tools and demos.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/tdinh_me/status/2133439029626732722"
+      }
+    ],
+    "evidence": "Single account"
+  },
+  "x-new-w11-01": {
+    "title": "Ranked list of other companies in your market",
+    "angle": "Rank other companies in your market so they share the post",
+    "structure": "Announce the list, say what it ranks, share the list or link.",
+    "when": "Industry lists, rankings and reports.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/tryramp/status/2128572028538306893"
+      },
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/ramp_introducing-ramp-rate-100-the-100-fastest-growing-activity-7534337736707723265-ClHD"
+      }
+    ],
+    "evidence": "Single post, also posted on LinkedIn"
+  },
+  "x-new-w11-02": {
+    "title": "Tease an event before it happens",
+    "angle": "Give people a date to look forward to",
+    "structure": "A teaser question, the event name, the date, a clip or image.",
+    "when": "Events, launches and live shows before they happen.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/tryramp/status/2130320556457079019"
+      }
+    ],
+    "evidence": "Two posts compared (teaser vs recap)"
+  },
+  "linkedin-new-w11-01": {
+    "title": "Stunt recap opened with a contrast line",
+    "angle": "Recap an unusual event, starting with how it differed from the usual one",
+    "structure": "“Most people [usual thing]. We [unusual thing].”, then the recap.",
+    "when": "Event recaps and stunts.",
+    "citations": [
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/ramp_tony-stock-activity-7518335070370201602-wGMq"
+      },
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/ramp_what-a-night-it-was-with-tony-hawk-and-bam-activity-7517591842306027520-smpJ"
+      }
+    ],
+    "evidence": "Single post; the related event video got 939 (3.4x)"
+  },
+  "linkedin-new-w11-03": {
+    "title": "Entertainment video that parodies a pop-culture release",
+    "angle": "Borrow the style or joke of a well-known release",
+    "structure": "A one-line joke that references the release, plus the parody video.",
+    "when": "Brand entertainment and culture moments.",
+    "citations": [
+      {
+        "label": "www.linkedin.com",
+        "url": "https://www.linkedin.com/posts/ramp_cant-believe-we-got-ramp-gta-before-we-got-activity-7528908789551636480-R8Hu"
+      },
+      {
+        "label": "x.com",
+        "url": "https://x.com/tryramp/status/2123142908580884700"
+      }
+    ],
+    "evidence": "Single post, repeated on X"
+  },
+  "x-new-w12-01": {
+    "title": "Very short mission statement",
+    "angle": "Declare a bold mission or challenge in a few words",
+    "structure": "“New mission.” + the bold goal in a few words.",
+    "when": "Announcing a new direction or goal.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/dannypostma/status/2136096352488894878"
+      }
+    ],
+    "evidence": "Single post; the linked page was not inspected"
+  },
+  "x-new-w12-02": {
+    "title": "Before-and-after cost story from your own business",
+    "angle": "Tell how a cost in your own business changed, with your own numbers",
+    "structure": "The cost before, what changed, the cost after, a punchline.",
+    "when": "Lessons from pricing, ads or operations.",
+    "citations": [
+      {
+        "label": "x.com",
+        "url": "https://x.com/dannypostma/status/2135701068701217104"
+      }
+    ],
+    "evidence": "Single post"
   }
 }

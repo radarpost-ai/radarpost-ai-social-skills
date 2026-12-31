@@ -4,17 +4,19 @@
 
 by [RadarPost.ai](https://radarpost.ai)
 
-35 templates and 39 hooks for 8 social networks, plus 1 timing note. Each entry includes an example, why it works and public citations.
+Library version 2026.12.31-2. Last updated Dec 31, 2026.
+
+58 templates and 53 hooks for 8 social networks, plus 1 timing note. Each entry includes an example, why it works and public citations.
 
 | Network | Templates | Hooks | Browser tool |
 |---|---:|---:|---|
-| [LinkedIn](linkedin-post-templates/SKILL.md) | 5 | 5 | [Open generator](https://radarpost.ai/tools/linkedin-post-generator/) |
-| [X](x-post-templates/SKILL.md) | 4 | 6 | [Open generator](https://radarpost.ai/tools/tweet-generator/) |
-| [Instagram](instagram-post-templates/SKILL.md) | 10 | 11 | [Open generator](https://radarpost.ai/tools/instagram-caption-generator/) |
+| [LinkedIn](linkedin-post-templates/SKILL.md) | 12 | 7 | [Open generator](https://radarpost.ai/tools/linkedin-post-generator/) |
+| [X](x-post-templates/SKILL.md) | 15 | 15 | [Open generator](https://radarpost.ai/tools/tweet-generator/) |
+| [Instagram](instagram-post-templates/SKILL.md) | 11 | 11 | [Open generator](https://radarpost.ai/tools/instagram-caption-generator/) |
 | [Threads](threads-post-templates/SKILL.md) | 4 | 5 | [Open generator](https://radarpost.ai/tools/threads-post-generator/) |
-| [TikTok](tiktok-post-templates/SKILL.md) | 4 | 4 | [Open generator](https://radarpost.ai/tools/tiktok-caption-generator/) |
+| [TikTok](tiktok-post-templates/SKILL.md) | 7 | 5 | [Open generator](https://radarpost.ai/tools/tiktok-caption-generator/) |
 | [Facebook](facebook-post-templates/SKILL.md) | 4 | 4 | [Open generator](https://radarpost.ai/tools/facebook-post-generator/) |
-| [YouTube](youtube-post-templates/SKILL.md) | 1 | 4 | [Open generator](https://radarpost.ai/tools/youtube-description-generator/) |
+| [YouTube](youtube-post-templates/SKILL.md) | 2 | 6 | [Open generator](https://radarpost.ai/tools/youtube-description-generator/) |
 | [Bluesky](bluesky-post-templates/SKILL.md) | 3 | 0 | [Open generator](https://radarpost.ai/tools/bluesky-post-generator/) |
 
 Browse the [online library](https://radarpost.ai/templates/) or use the [free tools](https://radarpost.ai/tools/).

@@ -2,6 +2,13 @@
 
 Changes to RadarPost AI Social Skills, by [RadarPost.ai](https://radarpost.ai). The log is reviewed each week, and a new entry is added when the contents change.
 
+## 2026-12-31 — 2026.12.31-2
+
+### Added
+
+- 23 templates and 14 hooks, bringing the library to 112 items: 58 templates, 53 hooks and one timing note.
+- Library version and last updated date in the library files.
+
 ## 2026-12-31
 
 ### Added

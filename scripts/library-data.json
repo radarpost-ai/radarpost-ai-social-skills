@@ -649,6 +649,302 @@
       "title": "Prioritize format over posting hour",
       "why": "In this study, the choice of format was associated with a larger difference than timing.",
       "exampleClean": "Choose image, thread or link-plus-image first; timing mattered much less."
+    },
+    {
+      "id": "x-new-w03-02",
+      "slug": "x",
+      "type": "hook",
+      "title": "Breaking-news response to press",
+      "why": "Frames the founder's reply to a news story as news of its own.",
+      "exampleClean": "BREAKING: our CEO responds to this week's review."
+    },
+    {
+      "id": "x-new-w03-04",
+      "slug": "x",
+      "type": "hook",
+      "title": "Answer a critic with a measurable result",
+      "why": "States the criticism, then answers it with a specific result rather than an argument.",
+      "exampleClean": "People keep calling me a one-trick marketer. I designed, built and marketed a bootstrapped product to $1M profit in a few months."
+    },
+    {
+      "id": "x-new-w03-05",
+      "slug": "x",
+      "type": "hook",
+      "title": "Reframe the accusation with past examples",
+      "why": "Turns the criticism launched at the product into an argument by comparing it to tools people now accept.",
+      "exampleClean": "They called calculators cheating. They called search engines cheating. People will say the same about AI."
+    },
+    {
+      "id": "x-new-w03-06",
+      "slug": "x",
+      "type": "hook",
+      "title": "Mock announcement that brags",
+      "why": "Opens like bad news and then reveals good news, so the brag reads as a joke.",
+      "exampleClean": "It's with a heavy heart that I announce we are still profitable."
+    },
+    {
+      "id": "tiktok-new-w03-01",
+      "slug": "tiktok",
+      "type": "format",
+      "title": "Numbered office sitcom series",
+      "why": "A recurring series gives people a reason to come back. Entertainment that never shows the product can win views without winning users.",
+      "exampleClean": "Ep 3: the new hire finds out about the office group chat."
+    },
+    {
+      "id": "youtube-new-w03-01",
+      "slug": "youtube",
+      "type": "format",
+      "title": "Staged large-scale event video",
+      "why": "A big event built around the company gives viewers an occasion to watch. Whether these videos were paid promotion or organic is not visible from the listing.",
+      "exampleClean": "I Threw the Biggest Team Offsite in Austin"
+    },
+    {
+      "id": "x-new-w04-01",
+      "slug": "x",
+      "type": "format",
+      "title": "Quote a post and add your own opinion",
+      "why": "Joins a conversation already happening. The guide's rule is to have a real opinion, not just agree.",
+      "exampleClean": "Quote post: a thread on solo founders. Your take: teams of one will outbuild teams of ten, and here's why."
+    },
+    {
+      "id": "x-new-w04-03",
+      "slug": "x",
+      "type": "format",
+      "title": "Place or travel note with photos",
+      "why": "A personal observation about a real place, with photos, reads as everyday life rather than promotion.",
+      "exampleClean": "Back in Lisbon after four years. The coffee is still the best part. Three photos from the trip."
+    },
+    {
+      "id": "instagram-new-w05-01",
+      "slug": "instagram",
+      "type": "format",
+      "title": "Show what someone made with your product",
+      "why": "Shows a fun finished app in use and describes it in one line, instead of opening with a feature list. Public data does not show whether the Reels were boosted.",
+      "exampleClean": "Meet a retro camera app built by one of our users. Comment “camera” for the build guide."
+    },
+    {
+      "id": "linkedin-new-w05-01",
+      "slug": "linkedin",
+      "type": "format",
+      "title": "Mission and community commitment",
+      "why": "Responds to an event the community cares about and says what the company will do about it.",
+      "exampleClean": "After this year's scholarship program was cancelled, we're funding 50 places ourselves. Here's how to apply."
+    },
+    {
+      "id": "x-new-w06-01",
+      "slug": "x",
+      "type": "format",
+      "title": "Multi-image how-to carousel",
+      "why": "Slides walk through the steps of a promised outcome, so readers save the post to use later.",
+      "exampleClean": "how to plan a month of posts in one afternoon. 8 slides, one step each."
+    },
+    {
+      "id": "x-new-w06-02",
+      "slug": "x",
+      "type": "hook",
+      "title": "How to reach an outcome by a set time",
+      "why": "A lowercase line that names the outcome and a time or year.",
+      "exampleClean": "how to become a one-person marketing team in 2027:"
+    },
+    {
+      "id": "x-new-w06-03",
+      "slug": "x",
+      "type": "format",
+      "title": "Free crash course video",
+      "why": "Presents a long video as a complete course and says it is free, which gives readers a reason to bookmark it.",
+      "exampleClean": "A 2-hour crash course on planning content with AI. Here it is, free."
+    },
+    {
+      "id": "x-new-w06-05",
+      "slug": "x",
+      "type": "hook",
+      "title": "Name a new job title",
+      "why": "Giving a role a new name makes familiar work sound like a new opportunity.",
+      "exampleClean": "The marketing engineer: a marketer who builds with AI agents. The most important hire of 2027."
+    },
+    {
+      "id": "x-new-w06-06",
+      "slug": "x",
+      "type": "hook",
+      "title": "Send this to someone who would benefit",
+      "why": "Describes the person who would benefit and asks the reader to share the resource with them.",
+      "exampleClean": "Send this to someone who wants to get great at AI agents in 2027."
+    },
+    {
+      "id": "youtube-new-w06-01",
+      "slug": "youtube",
+      "type": "hook",
+      "title": "Predict how many people a tool will make rich",
+      "why": "Pairs a named tool with a large predicted payoff.",
+      "exampleClean": "This AI Tool Will Create 1,000 Millionaires"
+    },
+    {
+      "id": "linkedin-new-w06-03",
+      "slug": "linkedin",
+      "type": "hook",
+      "title": "Excited roundup of what is happening now",
+      "why": "Signals that there is a lot of new activity and leads into a roundup.",
+      "exampleClean": "Things are moving fast right now:"
+    },
+    {
+      "id": "tiktok-new-w07-01",
+      "slug": "tiktok",
+      "type": "format",
+      "title": "Product talks back to the user",
+      "why": "The product reacting on camera is the entertainment, so the video shows the product without listing features. 98.6% of these hits had no call to action.",
+      "exampleClean": "A learner tries a phrase, the app roasts the attempt, and the learner reacts."
+    },
+    {
+      "id": "tiktok-new-w07-02",
+      "slug": "tiktok",
+      "type": "hook",
+      "title": "Frustrated reaction question",
+      "why": "The reaction sets up the attempt and the product's reply, and works for viewers who don't speak the language.",
+      "exampleClean": "Why is Spanish so hard?"
+    },
+    {
+      "id": "tiktok-new-w07-04",
+      "slug": "tiktok",
+      "type": "format",
+      "title": "Re-upload an unchanged proven video",
+      "why": "Some re-uploads of the same video went from hundreds of views to millions, though most posts still miss.",
+      "exampleClean": "The same top video, posted again a few weeks later."
+    },
+    {
+      "id": "x-new-w08-01",
+      "slug": "x",
+      "type": "hook",
+      "title": "Honest scorecard of wins and misses",
+      "why": "Counting the failures next to the wins makes the claim believable, and the same post led on LinkedIn and Threads.",
+      "exampleClean": "Of my 50 projects: 6 worked, 44 didn't. Here's what the 6 had in common."
+    },
+    {
+      "id": "x-new-w08-02",
+      "slug": "x",
+      "type": "format",
+      "title": "Step-by-step plan in short lines",
+      "why": "Short quoted lines lay out a play in order, and readers saved it: bookmarks beat likes.",
+      "exampleClean": "The weekend launch plan: > pick one product > price it at $49 > post it everywhere > reply to every comment"
+    },
+    {
+      "id": "x-new-w08-03",
+      "slug": "x",
+      "type": "format",
+      "title": "Year-in-review list with results",
+      "why": "A year-end list gives readers many checkable results in one post.",
+      "exampleClean": "2026 as a solo founder: - Launched 4 products - Reached 10,000 users - Hired my first teammate"
+    },
+    {
+      "id": "linkedin-new-w08-01",
+      "slug": "linkedin",
+      "type": "format",
+      "title": "Monthly revenue report listing every product",
+      "why": "Listing every source, including small ones, makes the total checkable. CaptureFlow calls it his signature template.",
+      "exampleClean": "We made $42,300 in November. Here's every product, down to the smallest:"
+    },
+    {
+      "id": "linkedin-new-w08-03",
+      "slug": "linkedin",
+      "type": "format",
+      "title": "Side-by-side comparison of two paths",
+      "why": "Two short lists make the contrast without explanation.",
+      "exampleClean": "Path A: 15 months to $5K MRR, $2M raised, team of 3. Path B: 2 months to $5K MRR, bootstrapped, just me."
+    },
+    {
+      "id": "youtube-new-w08-01",
+      "slug": "youtube",
+      "type": "hook",
+      "title": "Money milestone in the title",
+      "why": "Most of his recent titles lead with a revenue figure.",
+      "exampleClean": "I Made $20,000 in a Day With an App I Built in 24 Hours"
+    },
+    {
+      "id": "linkedin-new-w09-01",
+      "slug": "linkedin",
+      "type": "format",
+      "title": "Insider meme with a one-line caption",
+      "why": "A joke only people in the audience's job get, with a caption short enough that the image carries it.",
+      "exampleClean": "okay but do you pass this test?? (image of an inside joke for your field)"
+    },
+    {
+      "id": "linkedin-new-w09-02",
+      "slug": "linkedin",
+      "type": "format",
+      "title": "Scripted dialogue sketch about your job",
+      "why": "A back-and-forth script shows how outsiders misunderstand the audience's job, which people in that job recognize.",
+      "exampleClean": "Explaining my job at dinner: Uncle: so what do you do? Me: I build automated reports for sales teams. Uncle: so... spreadsheets?"
+    },
+    {
+      "id": "linkedin-new-w09-04",
+      "slug": "linkedin",
+      "type": "format",
+      "title": "What's in and what's out list",
+      "why": "Sorts familiar tactics into in and out, which invites readers to agree or argue.",
+      "exampleClean": "What's in and what's out for winning new customers:"
+    },
+    {
+      "id": "x-new-w10-01",
+      "slug": "x",
+      "type": "format",
+      "title": "Doubt a viral claim, then test it live",
+      "why": "Starts from a claim people are already discussing, states doubt openly, and promises a result, which gives people a reason to come back.",
+      "exampleClean": "I'd call this BS. Let me try it myself. I'll report back in an hour."
+    },
+    {
+      "id": "x-new-w10-03",
+      "slug": "x",
+      "type": "format",
+      "title": "Demo of a tool you built for yourself",
+      "why": "A small tool made for your own use, shown working on video, is concrete and easy to judge.",
+      "exampleClean": "I built a tiny app to control my home server from my phone. Fast, and it just works. Demo below."
+    },
+    {
+      "id": "x-new-w11-01",
+      "slug": "x",
+      "type": "format",
+      "title": "Ranked list of other companies in your market",
+      "why": "A list of other companies gives everyone on it a reason to share the post, so the brand gets reach without promoting itself.",
+      "exampleClean": "Introducing the 100 fastest-growing small software companies of 2026."
+    },
+    {
+      "id": "x-new-w11-02",
+      "slug": "x",
+      "type": "format",
+      "title": "Tease an event before it happens",
+      "why": "The teaser gave people a date to look forward to; the recap after the show did much less.",
+      "exampleClean": "Fancy an encore? Our customer stories night is back. March 14."
+    },
+    {
+      "id": "linkedin-new-w11-01",
+      "slug": "linkedin",
+      "type": "hook",
+      "title": "Stunt recap opened with a contrast line",
+      "why": "A one-line contrast sets up an unusual real-world event and makes people want the rest.",
+      "exampleClean": "Most companies ring the bell. We brought a skate ramp."
+    },
+    {
+      "id": "linkedin-new-w11-03",
+      "slug": "linkedin",
+      "type": "format",
+      "title": "Entertainment video that parodies a pop-culture release",
+      "why": "Borrowing a well-known release people are waiting for gives a finance brand a joke everyone recognizes.",
+      "exampleClean": "Can't believe we got our product trailer before the next big game release."
+    },
+    {
+      "id": "x-new-w12-01",
+      "slug": "x",
+      "type": "hook",
+      "title": "Very short mission statement",
+      "why": "A very short, bold statement with no setup drew far more engagement than his usual posts.",
+      "exampleClean": "New personal mission. Build the best headshot tool on the internet."
+    },
+    {
+      "id": "x-new-w12-02",
+      "slug": "x",
+      "type": "format",
+      "title": "Before-and-after cost story from your own business",
+      "why": "Real before-and-after numbers from the founder's own business make a lesson concrete, and the punchline invites replies.",
+      "exampleClean": "When I launched, our ad clicks cost $0.30. Then competitors arrived and they went to $4."
     }
   ]
 }
