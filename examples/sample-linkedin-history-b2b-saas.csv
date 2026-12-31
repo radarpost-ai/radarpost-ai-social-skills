@@ -1,0 +1,25 @@
+date,format,first_line,reactions,comments,reposts
+2026-07-02,text-only,Most onboarding flows fail in the first 60 seconds.,41,6,1
+2026-07-08,single-image,We rebuilt our onboarding in 3 days. Here is the before and after.,118,22,4
+2026-07-15,video,Quick demo: setting up a workspace in under a minute.,52,4,0
+2026-07-21,text-only,I used to think more features meant better activation. I was wrong.,37,9,0
+2026-07-29,single-image,Our activation rate went from 18% to 31% after one change.,132,27,6
+2026-08-05,document (PDF),The 9-step activation checklist we use internally,44,11,2
+2026-08-12,multi-image,Screens from 5 onboarding flows we studied this month,49,5,1
+2026-08-19,single-image,This one empty state cost us 400 signups.,97,18,3
+2026-08-26,video,Customer story: how a 4-person team cut setup time in half.,61,7,2
+2026-09-03,text-only,Question for founders: what is your activation metric?,29,14,0
+2026-09-10,single-image,Before and after of our pricing page. Guess which one won?,88,15,2
+2026-09-17,document (PDF),How we run weekly customer interviews (template inside),39,8,1
+2026-09-24,single-image,We shipped dark mode. Here is what users actually asked for.,73,9,1
+2026-10-01,text-only,Three things I stopped doing as a founder this quarter.,45,7,0
+2026-10-08,video,Behind the scenes of our launch week.,58,3,1
+2026-10-15,single-image,Our churn dropped 12% after we changed one email.,121,19,5
+2026-10-22,multi-image,Event photos from our first user meetup,33,2,0
+2026-10-29,text-only,Hiring: we are looking for a product designer who loves onboarding.,36,5,1
+2026-11-05,single-image,The support ticket that changed our roadmap.,84,12,2
+2026-11-12,video,Demo: new reporting dashboard walkthrough.,47,4,0
+2026-11-19,single-image,We asked 50 trial users why they did not upgrade. Top answer surprised us.,109,31,4
+2026-11-26,text-only,Gratitude post: thank you to everyone who gave feedback this year.,28,6,0
+2026-12-03,single-image,Our onboarding teardown template is now public.,76,10,2
+2026-12-10,document (PDF),2027 product planning template for small SaaS teams,42,6,1

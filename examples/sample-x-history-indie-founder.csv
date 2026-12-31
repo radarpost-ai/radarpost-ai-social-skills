@@ -1,0 +1,25 @@
+date,format,first_line,likes,replies,reposts,impressions
+2026-09-01,short-text,Shipped dark mode today. Took 2 days instead of 2 weeks because we reused our tokens.,34,5,2,4100
+2026-09-03,quote-post,This. Every indie hacker learns this the hard way.,9,1,0,1500
+2026-09-05,video,Demo: our new CSV importer handles messy exports,41,6,3,5200
+2026-09-08,short-text,I spent 3 months building a feature nobody asked for. Here's what I'd do instead.,62,14,5,7800
+2026-09-10,link-post,New blog post: how we think about pricing https://example.com/blog/pricing,7,0,1,1200
+2026-09-12,photo,Whiteboard from today's planning session,18,2,1,2300
+2026-09-15,short-text,Introducing Team Spaces: shared dashboards for your whole team.,95,21,12,11200
+2026-09-17,quote-post,Great thread on onboarding. My take: most of it is about timing.,11,2,0,1700
+2026-09-19,short-text,Your changelog is a marketing channel. Most founders waste it.,38,7,3,4600
+2026-09-22,video,Screen recording: building a report in 40 seconds,29,3,2,3600
+2026-09-24,multi-photo,Before and after of our settings page,22,4,1,2900
+2026-09-26,short-text,"We hit 1,000 paying teams. Here's the one thing that moved the needle.",71,16,8,8900
+2026-09-29,link-post,Read our launch recap https://example.com/blog/launch,6,1,0,1100
+2026-10-01,quote-post,Agree with this on pricing pages.,8,0,1,1300
+2026-10-03,short-text,I used to answer every support email myself. Then I wrote 12 saved replies.,55,11,6,6900
+2026-10-06,photo,Our tiny office on launch day,26,3,2,3100
+2026-10-08,video,Demo: Team Spaces permissions in under a minute,37,5,2,4500
+2026-10-10,short-text,Stop adding onboarding steps. Remove them.,44,9,4,5300
+2026-10-13,long-post,What 6 months of weekly customer calls taught me about churn: people rarely leave over missing features. They leave when the product stops fitting how their team works. Here's how we changed our roadmap because of it...,58,12,7,7200
+2026-10-15,quote-post,Interesting point. Not sure I agree.,10,3,0,1600
+2026-10-17,short-text,3 questions I ask before building anything new,31,6,2,3900
+2026-10-20,link-post,Our docs are now open source https://example.com/docs,9,1,1,1400
+2026-10-22,video,Behind the scenes: how we test a release,24,2,1,3000
+2026-10-24,short-text,We removed our free trial. Signups dropped 20% and paid conversions went up.,83,19,9,9800
