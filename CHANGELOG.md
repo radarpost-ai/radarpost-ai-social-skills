@@ -2,6 +2,12 @@
 
 Changes to RadarPost AI Social Skills, by [RadarPost.ai](https://radarpost.ai). The log is reviewed each week, and a new entry is added when the contents change.
 
+## 2027-01-01 — Example corrections
+
+### Changed
+
+- Replaced the examples for `x-new-w12-01` and `tiktok-new-w07-02` with other real posts.
+
 ## 2027-01-01 — 2027.01.01-1
 
 ### Changed

@@ -244,7 +244,7 @@ These findings are observed patterns, not guarantees. The user's own results com
 - **Angle:** Open with someone reacting in frustration to a task
 - **Structure:** A frustrated question over the struggling user, then the attempt.
 - **Example:** Real post by Pingo creator. [View source](https://darkugc.com/newsletter/how-pingo-ai-reached-6m-arr-with-108-creator-accounts-and-a-mean-tutor)
-  > why tf is Spanish so hard
+  > why is he so mean
 - **Why it works:** The reaction sets up the attempt and the product's reply, and works for viewers who don't speak the language.
 - **When to use:** Videos that set up a product's reply or solution.
 - **Citation:** [darkugc.com](https://darkugc.com/newsletter/how-pingo-ai-reached-6m-arr-with-108-creator-accounts-and-a-mean-tutor)
