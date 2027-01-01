@@ -1179,8 +1179,8 @@
       "type": "format",
       "title": "Frustrated reaction question",
       "why": "The reaction sets up the attempt and the product's reply, and works for viewers who don't speak the language.",
-      "exampleClean": "why tf is Spanish so hard",
-      "example_post": "why tf is Spanish so hard",
+      "exampleClean": "why is he so mean",
+      "example_post": "why is he so mean",
       "example_kind": "real",
       "example_url": "https://darkugc.com/newsletter/how-pingo-ai-reached-6m-arr-with-108-creator-accounts-and-a-mean-tutor",
       "example_author": "Pingo creator",
@@ -1385,11 +1385,11 @@
       "type": "format",
       "title": "Very short mission statement",
       "why": "A very short, bold statement with no setup drew far more engagement than his usual posts.",
-      "exampleClean": "New personal mission. Destroy Anthropic.",
-      "example_post": "New personal mission. Destroy Anthropic.",
+      "exampleClean": "Be a media company that happens to sell software. 2027 goal.",
+      "example_post": "Be a media company that happens to sell software.\n\n2027 goal.",
       "example_kind": "real",
-      "example_url": "https://x.com/dannypostma/status/2136096352488894878",
-      "example_author": "@dannypostma"
+      "example_url": "https://x.com/yongfook/status/2135680054567022643",
+      "example_author": "@yongfook"
     },
     {
       "id": "x-new-w12-02",

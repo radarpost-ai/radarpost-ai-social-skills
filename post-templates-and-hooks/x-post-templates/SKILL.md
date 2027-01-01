@@ -474,11 +474,13 @@ These findings are observed patterns, not guarantees. The user's own results com
 
 - **Angle:** Declare a bold mission or challenge in a few words
 - **Structure:** “New mission.” + the bold goal in a few words.
-- **Example:** Real post by @dannypostma. [View original](https://x.com/dannypostma/status/2136096352488894878)
-  > New personal mission. Destroy Anthropic.
+- **Example:** Real post by @yongfook. [View original](https://x.com/yongfook/status/2135680054567022643)
+  > Be a media company that happens to sell software.
+  >
+  > 2027 goal.
 - **Why it works:** A very short, bold statement with no setup drew far more engagement than his usual posts.
 - **When to use:** Announcing a new direction or goal.
-- **Citation:** [x.com](https://x.com/dannypostma/status/2136096352488894878)
+- **Citation:** [x.com](https://x.com/yongfook/status/2135680054567022643)
 
 ### Before-and-after cost story from your own business
 
