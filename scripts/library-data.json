@@ -284,8 +284,8 @@
       "type": "format",
       "title": "Short statement on the first carousel slide",
       "why": "Tells readers quickly what the carousel contains.",
-      "exampleClean": "Example needed.",
-      "example_post": "Example needed.",
+      "exampleClean": "",
+      "example_post": "",
       "example_kind": "needed",
       "example_url": null,
       "example_author": null
@@ -719,8 +719,8 @@
       "type": "format",
       "title": "Question list to send to someone",
       "why": "Gives viewers a reason to tag or message another person.",
-      "exampleClean": "Example needed.",
-      "example_post": "Example needed.",
+      "exampleClean": "",
+      "example_post": "",
       "example_kind": "needed",
       "example_url": null,
       "example_author": null

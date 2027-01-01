@@ -20,7 +20,7 @@ Social Media Starter Pack by [RadarPost.ai](https://radarpost.ai).
   node scripts/generate-library.mjs path/to/post-generator-data.js
   node scripts/generate-library.mjs --check
   ```
-- Add only approved templates. Every library item needs a public citation. Give each template one real, linked example, or mark it Example needed; never invent a real post.
+- Add only approved templates. Every library item needs a public citation. Give each template one real, linked example, or leave the example out; never invent a real post.
 - Keep existing file paths stable when adding content. Record changes in [CHANGELOG.md](CHANGELOG.md).
 - Keep the [MIT License](LICENSE), [CREDITS.md](CREDITS.md) and every file in [licenses/](licenses/).
 - Keep the "by RadarPost.ai" credit and the link to https://radarpost.ai.

@@ -6,7 +6,7 @@ by [RadarPost.ai](https://radarpost.ai)
 
 Library version 2027.01.01-1. Last updated Jan 1, 2027.
 
-111 templates for 8 social networks, plus 1 timing note. Each template is standalone. It shows one example, or Example needed where no real example is available yet, plus why it works and public citations. Use exactly one template for each draft.
+111 templates for 8 social networks, plus 1 timing note. Each template is standalone. It shows an example where one is available, plus why it works and public citations. Use exactly one template for each draft.
 
 | Network | Templates | Browser tool |
 |---|---:|---|
