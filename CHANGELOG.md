@@ -2,6 +2,12 @@
 
 Changes to RadarPost AI Social Skills, by [RadarPost.ai](https://radarpost.ai). The log is reviewed each week, and a new entry is added when the contents change.
 
+## 2027-01-01 — Example placeholders
+
+### Changed
+
+- Removed the placeholder labels from `instagram-20` and `tiktok-06`; these templates now show no example.
+
 ## 2027-01-01 — Example corrections
 
 ### Changed
@@ -14,7 +20,7 @@ Changes to RadarPost AI Social Skills, by [RadarPost.ai](https://radarpost.ai). 
 
 - Merged the former hook entries into the main template library: 111 standalone templates, each with one example, plus a separate Bluesky timing note.
 - All 14 writing and review skills now draft from exactly one template for the whole post. Former hook entries are no longer separate add-ons.
-- Added 18 real examples, linked to their sources. Two templates without a real example are marked Example needed.
+- Added 18 real examples, linked to their sources. Two templates were left without a real example.
 - Updated linkedin-hooks and x-hooks to write alternative full drafts. Existing folder and skill names are unchanged.
 
 ## 2026-12-31 — 2026.12.31-4

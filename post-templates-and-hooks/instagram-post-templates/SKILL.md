@@ -333,7 +333,6 @@ These findings are observed patterns, not guarantees. The user's own results com
 
 - **Angle:** 6–10 words on the first slide
 - **Structure:** Short statement of 6–10 words on slide 1.
-- **Example:** Example needed.
 - **Why it works:** Tells readers quickly what the carousel contains.
 - **When to use:** Reference and list carousels.
 - **Citation:** [Top Carousels, Instagram Carousel Best Practices (31,969 carousels at the time of review, December 2026)](https://topcarousels.com/blog/instagram-carousel-best-practices)

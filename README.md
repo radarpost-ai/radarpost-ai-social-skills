@@ -19,7 +19,7 @@ This is the open-source [Social Media Starter Pack](https://radarpost.ai/starter
 ## What's inside
 
 - **[skills/](skills/)**: 14 skills for writing, planning and reviewing posts on LinkedIn, Instagram and X.
-- **[post-templates-and-hooks/](post-templates-and-hooks/README.md)**: 111 standalone templates for 8 social networks, each with one example (or marked Example needed), why it works and public citations.
+- **[post-templates-and-hooks/](post-templates-and-hooks/README.md)**: 111 standalone templates for 8 social networks, each with an example where one is available, why it works and public citations.
 - **[references/](references/)**: research findings and notes for nine business categories.
 - **[examples/](examples/)**: sample post histories you can use to try the review skills.
 

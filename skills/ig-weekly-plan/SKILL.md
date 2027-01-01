@@ -18,7 +18,7 @@ Adapted from `ig-plan` in Jakeschincariol/instagram-agent-skill (MIT, Copyright 
 
 Assign exactly one template from [Instagram Post Templates](../../post-templates-and-hooks/instagram-post-templates/SKILL.md) to each planned post or Story, and name it. Different planned posts may use different templates.
 
-Use the chosen template and its example for both the opening and the rest of the post. Name the template in the response. If this general skill guidance differs from the chosen template's structure, follow the chosen template. If a template is marked Example needed, work from its structure and do not invent an example that claims to be a real post.
+Use the chosen template and its example for both the opening and the rest of the post. Name the template in the response. If this general skill guidance differs from the chosen template's structure, follow the chosen template. If a template has no example, work from its structure and do not invent an example that claims to be a real post.
 
 If the template file is missing (for example, when only this skill is installed), look for the instagram-post-templates folder next to this skill's folder, or ask the user to provide that file.
 

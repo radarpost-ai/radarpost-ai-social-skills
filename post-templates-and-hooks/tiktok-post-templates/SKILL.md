@@ -116,7 +116,6 @@ These findings are observed patterns, not guarantees. The user's own results com
 
 - **Angle:** A question viewers send to someone
 - **Structure:** “Who's more likely to…?”
-- **Example:** Example needed.
 - **Why it works:** Gives viewers a reason to tag or message another person.
 - **When to use:** Shareable prompts.
 - **Evidence:** Campaign case study. Test it on your own account.

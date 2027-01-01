@@ -145,11 +145,11 @@ const ids = new Set();
 // Preserve full example posts when the library is regenerated from generator data.
 const savedExamples = new Map(
   (fs.existsSync(abs(snapshotPath)) ? readJSON(abs(snapshotPath)).items || [] : [])
-    .filter((i) => i.example_post).map((i) => [i.id, i])
+    .filter((i) => i.example_post || i.example_kind === "needed").map((i) => [i.id, i])
 );
 function exampleFields(i, id) {
+  if (i.example_kind === "needed") return { example_post: "", example_kind: "needed", example_url: null, example_author: null };
   if (typeof i.example_post !== "string" || !i.example_post.trim()) fail("Missing example post for " + id);
-  if (i.example_kind === "needed") return { example_post: "Example needed.", example_kind: "needed", example_url: null, example_author: null };
   if (!["real", "sample"].includes(i.example_kind)) fail("Invalid example kind for " + id);
   const out = { example_post: i.example_post, example_kind: i.example_kind, example_url: null, example_author: null };
   if (i.example_kind === "real") {
@@ -173,7 +173,7 @@ const items = data.items.map((entry) => entry.type === "hook" ? { ...entry, type
     type: i.type,
     title: line(i.title, i.id + " title"),
     why: line(i.why, i.id + " why"),
-    exampleClean: line(i.exampleClean, i.id + " example"),
+    exampleClean: i.example_kind === "needed" ? "" : line(i.exampleClean, i.id + " example"),
   };
   let exampleSource = i.example_post !== undefined ? i : savedExamples.get(i.id);
   const saved = savedExamples.get(i.id);
@@ -250,7 +250,7 @@ for (const item of items) {
 function renderExample(i, indent) {
   const lines = [];
   const safe = (s) => String(s).split(String.fromCharCode(91)).join('').split(String.fromCharCode(93)).join('').split('<').join('').split('>').join('');
-  if (i.example_kind === "needed") return [indent + "- **Example:** Example needed."];
+  if (i.example_kind === "needed") return [];
   if (i.example_kind === "real") {
   lines.push(indent + "- **Example:** " + (i.example_author ? "Real post by " + safe(i.example_author) : "Real post") + ". [" + (i.example_link || "View original") + "](" + i.example_url + ")");
   } else {
@@ -317,7 +317,9 @@ for (const n of networks) {
         const v = i[k] || s[k];
         if (v) out.push("- **" + label + ":** " + v);
       }
-      if (i.example_post && i.type !== "timing") out.push(...renderExample(i, ""));
+      if (i.example_kind === "needed") {
+        // No example is shown for this template.
+      } else if (i.example_post && i.type !== "timing") out.push(...renderExample(i, ""));
       else out.push("- **Example:** " + i.exampleClean);
       out.push("- **Why it works:** " + i.why);
       const when = i.when || s.when;
@@ -352,7 +354,7 @@ files.set("post-templates-and-hooks/README.md", [
   "# Post Templates", "",
   brand, "",
   versionLine, "",
-  totals[0].toUpperCase() + totals.slice(1) + ". Each template is standalone. It shows one example, or Example needed where no real example is available yet, plus why it works and public citations. Use exactly one template for each draft.", "",
+  totals[0].toUpperCase() + totals.slice(1) + ". Each template is standalone. It shows an example where one is available, plus why it works and public citations. Use exactly one template for each draft.", "",
   table(""), "",
   "Browse the [online library](https://radarpost.ai/templates/) or use the [free tools](https://radarpost.ai/tools/).", "",
 ].join("\n"));
