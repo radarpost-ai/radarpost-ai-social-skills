@@ -12,6 +12,16 @@ description: >-
 Written for the RadarPost Starter Pack, using the same within-account method as the
 LinkedIn and Instagram skills in this pack (see [Credits](../../CREDITS.md)).
 
+## Choose one template
+
+**Draft from one template. Never combine a hook with a template**, and never combine two templates.
+
+Choose from [X Post Templates](../../post-templates-and-hooks/x-post-templates/SKILL.md). If the user names a template, use that one. Write each alternative as a separate full draft from exactly one template, and name the template used for each draft.
+
+Use the chosen template and its example for both the opening and the rest of the post. Name the template in the response. If this general skill guidance differs from the chosen template's structure, follow the chosen template. If a template is marked Example needed, work from its structure and do not invent an example that claims to be a real post.
+
+If the template file is missing (for example, when only this skill is installed), look for the x-post-templates folder next to this skill's folder, or ask the user to provide that file.
+
 ## Before you start
 
 - Deliver the finished result in the same reply whenever the user has given you the main
@@ -30,7 +40,7 @@ LinkedIn and Instagram skills in this pack (see [Credits](../../CREDITS.md)).
   strength rather than a repeatable winner.
 - Cadence = number of posts / number of weeks from the first to the last date, counting
   both days. Compare busy and quiet periods only if there is enough variation.
-- If the history contains only first lines, use them for hooks and topics; do not judge
+- If the history contains only first lines, use them for openings and topics; do not judge
   full-post length, endings, or voice from them alone.
 - In this pack, the first four categories are B2B SaaS, AI/indie founders, consumer apps
   and e-commerce/DTC. The five new categories are agencies and B2B consultants, local and
@@ -60,7 +70,7 @@ If history is supplied:
 - ratio = post engagement / the author's median engagement;
 - formats kept separate: short text (280 characters or fewer), long post (over 280
   characters), video, photo, multi-photo, quote post, link post, thread starter, Article;
-- repeatable winner = a format, hook type or topic in 3 or more posts at 2x+ the median.
+- repeatable winner = a format, opening style or topic in 3 or more posts at 2x+ the median.
 
 Pick the format and angle from repeatable winners. With fewer than 8 posts, treat
 patterns as hints.
@@ -90,7 +100,7 @@ them.
 
 ## Step 3. Write
 
-Write 3 versions:
+Write up to 3 versions. Write each version from exactly one template:
 
 1. A short post (280 characters or fewer).
 2. A long post (only if the author says they can post over 280 characters) or a short
@@ -107,7 +117,7 @@ Rules:
   the source supports it.
 - Match the author's voice, casing and rhythm.
 - Never invent numbers, customers or results. Use `{{your number}}` placeholders.
-- No filler openers ("Excited to share", "Thread 🧵" as the whole hook).
+- No filler openers ("Excited to share", "Thread 🧵" as the whole opening).
 - End with a genuine question or the author's usual call to action, or with nothing if
   the post is complete.
 

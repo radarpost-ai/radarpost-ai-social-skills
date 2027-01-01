@@ -10,16 +10,16 @@
 
 <p align="center">
   <a href="https://radarpost.ai/starter-pack/">Social Media Starter Pack</a> ·
-  <a href="https://radarpost.ai/templates/">Post Templates &amp; Hooks</a> ·
+  <a href="https://radarpost.ai/templates/">Post Templates</a> ·
   <a href="https://radarpost.ai/tools/">Free Tools</a>
 </p>
 
-This is the open-source [Social Media Starter Pack](https://radarpost.ai/starter-pack/). You get 14 writing and review skills, plus templates and hooks drawn from research across 23,565 real social posts. Works with Claude, ChatGPT, Grok, Gemini, Cursor and other AI agents.
+This is the open-source [Social Media Starter Pack](https://radarpost.ai/starter-pack/). You get 14 writing and review skills, plus 111 standalone templates drawn from research across 23,565 real social posts. Works with Claude, ChatGPT, Grok, Gemini, Cursor and other AI agents.
 
 ## What's inside
 
 - **[skills/](skills/)**: 14 skills for writing, planning and reviewing posts on LinkedIn, Instagram and X.
-- **[post-templates-and-hooks/](post-templates-and-hooks/README.md)**: templates and hooks for 8 social networks, with examples, why each one works and public citations.
+- **[post-templates-and-hooks/](post-templates-and-hooks/README.md)**: 111 standalone templates for 8 social networks, each with one example (or marked Example needed), why it works and public citations.
 - **[references/](references/)**: research findings and notes for nine business categories.
 - **[examples/](examples/)**: sample post histories you can use to try the review skills.
 
@@ -27,29 +27,31 @@ MCP config templates coming when the RadarPost MCP launches
 
 ## Quick start
 
-1. Open [linkedin-post-writer](skills/linkedin-post-writer/SKILL.md) and [LinkedIn Post Templates & Hooks](post-templates-and-hooks/linkedin-post-templates/SKILL.md). Copy both, or download them and attach them to your AI chat.
+1. Open [linkedin-post-writer](skills/linkedin-post-writer/SKILL.md) and [LinkedIn Post Templates](post-templates-and-hooks/linkedin-post-templates/SKILL.md). Copy both, or download them and attach them to your AI chat.
 2. Tell your AI: *"Follow these instructions. Write a LinkedIn post about what we learned from 20 customer interviews."*
 3. Add a few of your past posts and their engagement counts if you have them. The skills use your own results when you share them.
 
+Each draft uses exactly one template from start to finish. Draft from one template; never combine a hook with a template. If you want alternative drafts, write each one as a separate draft from its own template.
+
 No RadarPost account is needed. The skills work from what you paste: posts, a CSV, an analytics export or screenshots.
 
-## Post Templates & Hooks
+## Post Templates
 
 <!-- library:start -->
-58 templates and 53 hooks for 8 social networks, plus 1 timing note. Browse [post-templates-and-hooks/](post-templates-and-hooks/README.md).
+111 templates for 8 social networks, plus 1 timing note. Browse [post-templates-and-hooks/](post-templates-and-hooks/README.md).
 
-| Network | Templates | Hooks | Browser tool |
-|---|---:|---:|---|
-| [LinkedIn](post-templates-and-hooks/linkedin-post-templates/SKILL.md) | 12 | 7 | [Open generator](https://radarpost.ai/tools/linkedin-post-generator/) |
-| [X](post-templates-and-hooks/x-post-templates/SKILL.md) | 15 | 15 | [Open generator](https://radarpost.ai/tools/tweet-generator/) |
-| [Instagram](post-templates-and-hooks/instagram-post-templates/SKILL.md) | 11 | 11 | [Open generator](https://radarpost.ai/tools/instagram-caption-generator/) |
-| [Threads](post-templates-and-hooks/threads-post-templates/SKILL.md) | 4 | 5 | [Open generator](https://radarpost.ai/tools/threads-post-generator/) |
-| [TikTok](post-templates-and-hooks/tiktok-post-templates/SKILL.md) | 7 | 5 | [Open generator](https://radarpost.ai/tools/tiktok-caption-generator/) |
-| [Facebook](post-templates-and-hooks/facebook-post-templates/SKILL.md) | 4 | 4 | [Open generator](https://radarpost.ai/tools/facebook-post-generator/) |
-| [YouTube](post-templates-and-hooks/youtube-post-templates/SKILL.md) | 2 | 6 | [Open generator](https://radarpost.ai/tools/youtube-description-generator/) |
-| [Bluesky](post-templates-and-hooks/bluesky-post-templates/SKILL.md) | 3 | 0 | [Open generator](https://radarpost.ai/tools/bluesky-post-generator/) |
+| Network | Templates | Browser tool |
+|---|---:|---|
+| [LinkedIn](post-templates-and-hooks/linkedin-post-templates/SKILL.md) | 19 | [Open generator](https://radarpost.ai/tools/linkedin-post-generator/) |
+| [X](post-templates-and-hooks/x-post-templates/SKILL.md) | 30 | [Open generator](https://radarpost.ai/tools/tweet-generator/) |
+| [Instagram](post-templates-and-hooks/instagram-post-templates/SKILL.md) | 22 | [Open generator](https://radarpost.ai/tools/instagram-caption-generator/) |
+| [Threads](post-templates-and-hooks/threads-post-templates/SKILL.md) | 9 | [Open generator](https://radarpost.ai/tools/threads-post-generator/) |
+| [TikTok](post-templates-and-hooks/tiktok-post-templates/SKILL.md) | 12 | [Open generator](https://radarpost.ai/tools/tiktok-caption-generator/) |
+| [Facebook](post-templates-and-hooks/facebook-post-templates/SKILL.md) | 8 | [Open generator](https://radarpost.ai/tools/facebook-post-generator/) |
+| [YouTube](post-templates-and-hooks/youtube-post-templates/SKILL.md) | 8 | [Open generator](https://radarpost.ai/tools/youtube-description-generator/) |
+| [Bluesky](post-templates-and-hooks/bluesky-post-templates/SKILL.md) | 3 | [Open generator](https://radarpost.ai/tools/bluesky-post-generator/) |
 
-Library version 2026.12.31-4. Last updated Dec 31, 2026.
+Library version 2027.01.01-1. Last updated Jan 1, 2027.
 <!-- library:end -->
 
 ## Writing and review skills
@@ -59,7 +61,7 @@ Library version 2026.12.31-4. Last updated Dec 31, 2026.
 | Skill | What it does |
 |---|---|
 | [linkedin-post-writer](skills/linkedin-post-writer/SKILL.md) | Drafts a LinkedIn post in your voice, using the formats that repeat in your top posts |
-| [linkedin-hooks](skills/linkedin-hooks/SKILL.md) | Writes 6 opening lines of different types and ranks them |
+| [linkedin-hooks](skills/linkedin-hooks/SKILL.md) | Writes and ranks up to 6 alternative LinkedIn posts, each drafted from one template |
 | [linkedin-post-scorer](skills/linkedin-post-scorer/SKILL.md) | Scores a LinkedIn draft against your own past posts, or gives an editorial review if you have no history |
 | [linkedin-history-review](skills/linkedin-history-review/SKILL.md) | Finds your repeatable winners, weak formats and cadence from your post history |
 
@@ -67,7 +69,7 @@ Library version 2026.12.31-4. Last updated Dec 31, 2026.
 
 | Skill | What it does |
 |---|---|
-| [ig-reel](skills/ig-reel/SKILL.md) | Writes a Reel script: hooks, spoken script, on-screen text, caption, optional comment-to-DM version |
+| [ig-reel](skills/ig-reel/SKILL.md) | Writes a Reel script from one template: spoken script, on-screen text, caption, optional comment-to-DM version |
 | [ig-carousel](skills/ig-carousel/SKILL.md) | Writes carousel slides, recap, caption and alt text |
 | [ig-stories](skills/ig-stories/SKILL.md) | Plans a day's Stories frame by frame, with stickers |
 | [ig-weekly-plan](skills/ig-weekly-plan/SKILL.md) | Plans a week of feed posts and Stories at a cadence you can keep |
@@ -80,7 +82,7 @@ Library version 2026.12.31-4. Last updated Dec 31, 2026.
 |---|---|
 | [x-post-writer](skills/x-post-writer/SKILL.md) | Writes short posts, long posts and threads in your voice |
 | [x-launch-post](skills/x-launch-post/SKILL.md) | Writes a launch or announcement post, follow-ups and launch-day replies |
-| [x-hooks](skills/x-hooks/SKILL.md) | Writes 8 opening lines for X and ranks them |
+| [x-hooks](skills/x-hooks/SKILL.md) | Writes and ranks up to 8 alternative X posts, each drafted from one template |
 | [x-history-review](skills/x-history-review/SKILL.md) | Reviews your past X posts against your own median |
 
 ## Install
@@ -89,7 +91,7 @@ For a one-off chat, paste or attach any `SKILL.md` file. To keep the skills, dow
 
 The commands below are for macOS and Linux and run from the root of the downloaded repository. Copy only one skill folder if you don't want all of them.
 
-Writing and review skills link to shared research in `references/`. They still work from their own contents if those files are missing. To keep the full context when opening the repository in an agent, leave the whole repository together.
+When you install, paste or attach a writing skill, also include the template file for that network. Writing and review skills link to shared research in `references/`. They still work from their own contents if those files are missing. To keep the full context when opening the repository in an agent, leave the whole repository together.
 
 ### Claude
 
@@ -178,7 +180,7 @@ With no input file, the script uses the saved public copy in `scripts/library-da
 
 - Every comparison divides a post's engagement by **your own median**, so results don't
   depend on account size.
-- A **repeatable winner** is a format, hook or topic that reached 2x your median in at
+- A **repeatable winner** is a format, opening style or topic that reached 2x your median in at
   least 3 posts. One big post is a spike, not a pattern.
 - Findings are labelled **history-based** (from your posts), **evidence** (from
   RadarPost's 2026 research, with sample sizes) or **heuristic** (practical judgement).
@@ -200,10 +202,10 @@ review skills:
 
 ## About RadarPost
 
-This pack is by [RadarPost.ai](https://radarpost.ai). RadarPost is the social media scheduler built for AI agents. It tracks formats and hooks across social networks and feeds your results back to your AI. Free for up to 10 accounts.
+This pack is by [RadarPost.ai](https://radarpost.ai). RadarPost is the social media scheduler built for AI agents. It tracks post templates across social networks and feeds your results back to your AI. Free for up to 10 accounts.
 
 - [Social Media Starter Pack](https://radarpost.ai/starter-pack/)
-- [Post Templates & Hooks](https://radarpost.ai/templates/)
+- [Post Templates](https://radarpost.ai/templates/)
 - [Free Tools](https://radarpost.ai/tools/)
 
 **[Start for Free (up to 10 accounts)](https://radarpost.ai/)**

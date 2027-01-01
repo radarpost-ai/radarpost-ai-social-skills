@@ -12,6 +12,16 @@ description: >-
 Adapted from `ig-carousel` in Jakeschincariol/instagram-agent-skill (MIT, Copyright (c)
 2026 Jake Schincariol). License text in [licenses/](../../licenses/).
 
+## Choose one template
+
+**Draft from one template. Never combine a hook with a template**, and never combine two templates.
+
+Choose one template from [Instagram Post Templates](../../post-templates-and-hooks/instagram-post-templates/SKILL.md) that fits the user's request and facts. Use the template the user names, if any; otherwise prefer one that matches their own past results.
+
+Use the chosen template and its example for both the opening and the rest of the post. Name the template in the response. If this general skill guidance differs from the chosen template's structure, follow the chosen template. If a template is marked Example needed, work from its structure and do not invent an example that claims to be a real post.
+
+If the template file is missing (for example, when only this skill is installed), look for the instagram-post-templates folder next to this skill's folder, or ask the user to provide that file.
+
 ## Before you start
 
 - Deliver the finished result in the same reply whenever the user has given you the main
@@ -30,7 +40,7 @@ Adapted from `ig-carousel` in Jakeschincariol/instagram-agent-skill (MIT, Copyri
   strength rather than a repeatable winner.
 - Cadence = number of posts / number of weeks from the first to the last date, counting
   both days. Compare busy and quiet periods only if there is enough variation.
-- If the history contains only first lines, use them for hooks and topics; do not judge
+- If the history contains only first lines, use them for openings and topics; do not judge
   full-post length, endings, or voice from them alone.
 - In this pack, the first four categories are B2B SaaS, AI/indie founders, consumer apps
   and e-commerce/DTC. The five new categories are agencies and B2B consultants, local and
@@ -54,12 +64,15 @@ Adapted from `ig-carousel` in Jakeschincariol/instagram-agent-skill (MIT, Copyri
 If the user supplied history, compare their own carousel and Reel median ratios and say
 which has done better for them, with counts.
 
-## Structure [heuristic]
+## Structure
 
 6 to 10 slides is the usual range; up to 20 is allowed.
 
+Follow the structure of the chosen template and its example. If the chosen template does
+not describe slides, use this default sequence:
+
 ```
-1        COVER    hook, about 6 words, readable as a grid thumbnail
+1        COVER    opening of the chosen template, about 6 words, readable as a grid thumbnail
 2        STAKE    why it matters, written so it works as a second cover
 3..N     ONE IDEA PER SLIDE, headline plus at most about 25 words
 N+1      RECAP    the whole thing as a list; the slide people screenshot and send

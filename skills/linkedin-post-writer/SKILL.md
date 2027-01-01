@@ -12,6 +12,16 @@ description: >-
 Adapted from `post-writer` in charlie947/social-media-skills (MIT, Copyright (c) 2026
 Charlie Hills). License text in [licenses/](../../licenses/).
 
+## Choose one template
+
+**Draft from one template. Never combine a hook with a template**, and never combine two templates.
+
+Choose one template from [LinkedIn Post Templates](../../post-templates-and-hooks/linkedin-post-templates/SKILL.md) that fits the user's request and facts. Use the template the user names, if any; otherwise prefer one that matches their own past results.
+
+Use the chosen template and its example for both the opening and the rest of the post. Name the template in the response. If this general skill guidance differs from the chosen template's structure, follow the chosen template. If a template is marked Example needed, work from its structure and do not invent an example that claims to be a real post.
+
+If the template file is missing (for example, when only this skill is installed), look for the linkedin-post-templates folder next to this skill's folder, or ask the user to provide that file.
+
 ## Before you start
 
 - Deliver the finished result in the same reply whenever the user has given you the main
@@ -30,7 +40,7 @@ Charlie Hills). License text in [licenses/](../../licenses/).
   strength rather than a repeatable winner.
 - Cadence = number of posts / number of weeks from the first to the last date, counting
   both days. Compare busy and quiet periods only if there is enough variation.
-- If the history contains only first lines, use them for hooks and topics; do not judge
+- If the history contains only first lines, use them for openings and topics; do not judge
   full-post length, endings, or voice from them alone.
 - In this pack, the first four categories are B2B SaaS, AI/indie founders, consumer apps
   and e-commerce/DTC. The five new categories are agencies and B2B consultants, local and
@@ -57,7 +67,7 @@ If history is supplied, run the same normalisation as the post scorer:
 - ratio = post engagement / author's median engagement;
 - formats kept separate: text-only, single-image, multi-image, PDF document, video,
   article/link card, poll;
-- repeatable winner = format, hook type or topic in 3 or more posts at 2x+ the median.
+- repeatable winner = format, opening style or topic in 3 or more posts at 2x+ the median.
 
 Pick the angle and format from repeatable winners. If history has fewer than 8 posts,
 treat patterns as hints.

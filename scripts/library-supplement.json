@@ -15,7 +15,7 @@
   "instagram-02": {
     "title": "Reels for breakout reach",
     "angle": "Short vertical video for reach",
-    "structure": "Hook in the first seconds, the demo, caption.",
+    "structure": "Opening in the first seconds, the demo, caption.",
     "when": "Showing a product or idea in motion.",
     "citations": [
       {
@@ -429,7 +429,7 @@
   "linkedin-01": {
     "title": "Single relevant image",
     "angle": "Pair the point with one visual",
-    "structure": "Hook line, 1–2 lines of context, one relevant image.",
+    "structure": "Opening line, 1–2 lines of context, one relevant image.",
     "when": "Product news, a chart, or one strong photo that carries the post.",
     "citations": [
       {
@@ -510,7 +510,7 @@
   "linkedin-06": {
     "title": "Multiple images",
     "angle": "Show a process across several images",
-    "structure": "Hook line, short context, 3–4 images in order.",
+    "structure": "Opening line, short context, 3–4 images in order.",
     "when": "Step-by-step processes, screenshots, event photos.",
     "citations": [
       {
@@ -523,7 +523,7 @@
   "linkedin-07": {
     "title": "Show the app with a screenshot or demo",
     "angle": "Let readers see the product",
-    "structure": "Hook line, one line on what the viewer sees, screenshot or short demo.",
+    "structure": "Opening line, one line on what the viewer sees, screenshot or short demo.",
     "when": "App launches, feature updates, demos.",
     "citations": [
       {
@@ -549,7 +549,7 @@
   "linkedin-09": {
     "title": "Tour or place walkthrough",
     "angle": "Walk readers through a place",
-    "structure": "Hook line, then stops on the tour, one image per stop.",
+    "structure": "Opening line, then stops on the tour, one image per stop.",
     "when": "Office openings, events, properties, behind the scenes.",
     "citations": [
       {
@@ -562,7 +562,7 @@
   "linkedin-10": {
     "title": "Text post sharing a lesson",
     "angle": "Share one lesson as text",
-    "structure": "Hook line, the story in 2–3 short lines, the lesson as a short list, closing line.",
+    "structure": "Opening line, the story in 2–3 short lines, the lesson as a short list, closing line.",
     "when": "Creators, coaches and educators sharing what they learned.",
     "citations": [
       {
@@ -687,7 +687,7 @@
   "threads-09": {
     "title": "Planned multi-part thread",
     "angle": "Three or more planned parts, no link",
-    "structure": "Part 1 hook, then 2+ follow-up parts.",
+    "structure": "Part 1 opening, then 2+ follow-up parts.",
     "when": "Longer explanations.",
     "citations": [
       {
@@ -856,7 +856,7 @@
   "youtube-05": {
     "title": "Practical build-along walkthrough",
     "angle": "Something the viewer can build and use",
-    "structure": "Opening hook, short summary of the video, links or subscribe CTA, hashtags.",
+    "structure": "Opening opening, short summary of the video, links or subscribe CTA, hashtags.",
     "when": "Tutorials and build-alongs.",
     "citations": [
       {

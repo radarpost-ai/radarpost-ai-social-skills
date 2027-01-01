@@ -17,6 +17,16 @@ The core idea: judge a draft against **the author's own** best posts,
 not against generic best practices. Everything is measured relative to the author's own
 median, so the score does not depend on how big the account is.
 
+## Choose one template
+
+**Draft from one template. Never combine a hook with a template**, and never combine two templates.
+
+If you draft or rewrite a post, use one template from [LinkedIn Post Templates](../../post-templates-and-hooks/linkedin-post-templates/SKILL.md) for that whole draft and name it. Reviewing existing posts does not require changing them into templates.
+
+Use the chosen template and its example for both the opening and the rest of the post. Name the template in the response. If this general skill guidance differs from the chosen template's structure, follow the chosen template. If a template is marked Example needed, work from its structure and do not invent an example that claims to be a real post.
+
+If the template file is missing (for example, when only this skill is installed), look for the linkedin-post-templates folder next to this skill's folder, or ask the user to provide that file.
+
 ## Before you start
 
 - Deliver the finished result in the same reply whenever the user has given you the main
@@ -35,7 +45,7 @@ median, so the score does not depend on how big the account is.
   strength rather than a repeatable winner.
 - Cadence = number of posts / number of weeks from the first to the last date, counting
   both days. Compare busy and quiet periods only if there is enough variation.
-- If the history contains only first lines, use them for hooks and topics; do not judge
+- If the history contains only first lines, use them for openings and topics; do not judge
   full-post length, endings, or voice from them alone.
 - In this pack, the first four categories are B2B SaaS, AI/indie founders, consumer apps
   and e-commerce/DTC. The five new categories are agencies and B2B consultants, local and
@@ -85,7 +95,7 @@ For each past post compute:
 - `format`: text-only, single-image, multi-image, PDF document, video, article/link card,
   poll. Keep PDF documents separate from multi-image posts; they behave differently and
   are easy to lump together.
-- `hook type` of the first line: question, number/metric, how-to, story, contrarian,
+- `opening style` of the first line: question, number/metric, how-to, story, contrarian,
   launch, statement.
 - length in words, and whether the post has a call to action.
 
@@ -93,7 +103,7 @@ Exclude reposts of other people's posts; their counts belong to the original aut
 
 ## Step 3. Find the author's patterns
 
-- **Top posts**: ratio >= 2.0. **Repeatable winner**: a format, hook type or topic that
+- **Top posts**: ratio >= 2.0. **Repeatable winner**: a format, opening style or topic that
   appears in top posts at least 3 times. A single 5x post is a spike, not a pattern.
 - **Bottom posts**: ratio <= 0.5.
 - For each format with 3+ posts, give its median ratio and count.
@@ -105,7 +115,7 @@ Report counts next to every pattern (for example "single-image: median ratio 1.4
 
 Five criteria, 1 to 10 each. Mark each as **history-based** or **editorial**.
 
-1. **Hook**: does the first line match a hook type or topic that repeats in the author's
+1. **Opening**: does the first line match an opening style or topic that repeats in the author's
    top posts? Is it specific? Questions are allowed; judge them by the author's history.
 2. **Format fit**: is the planned format one that repeats among the author's winners? If
    the draft has no format yet, suggest the author's best repeatable format.
@@ -119,7 +129,7 @@ A score is an editorial judgement informed by history. It does not predict reach
 ## Step 5. Editorial fallback (no history)
 
 Say plainly: "No post history supplied, so this is an editorial review, not a comparison
-with your results." Then review hook clarity, specificity, format, structure and call to
+with your results." Then review opening-line clarity, specificity, format, structure and call to
 action. Offer the fallback baseline below as a starting point to test, and ask for 10+
 past posts so the next review can be history-based.
 
@@ -164,14 +174,14 @@ Mode: Full | Light | Thin | Editorial fallback
 History: [n] posts, [start] to [end], author median engagement [x]
 Account: [personal profile | company page]
 
-Hook:              [x]/10  [history-based | editorial]  [reason]
+Opening:              [x]/10  [history-based | editorial]  [reason]
 Format fit:        [x]/10  [history-based | editorial]  [planned format]
 Value:             [x]/10  ...
 Structure:         [x]/10  ...
 Voice:             [x]/10 or unavailable
 TOTAL:             [x]/50 or /40
 
-YOUR REPEATABLE WINNERS: [format/hook/topic, median ratio, count]
+YOUR REPEATABLE WINNERS: [format/opening/topic, median ratio, count]
 DRAFT VS WINNERS: [what matches, what differs]
 FIXES:
 1. ...

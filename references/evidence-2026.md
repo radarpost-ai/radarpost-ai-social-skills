@@ -34,7 +34,7 @@ Two separate datasets, kept separate below:
   excluded.
 - Fetch caps mean most accounts' data covers only recent months. Early-period comparisons rest
   on few posts, so do not read them as firm trends.
-- Angle and hook labels come from simple rules. In the first four categories, the "comment"
+- Angle and opening-line labels come from simple rules. In the first four categories, the "comment"
   angle mixes giveaways with comment-to-DM prompts.
 
 
@@ -120,7 +120,7 @@ Hashtags are optional. Only real #word tags count, not numbers such as "#1".
   1.33x for consumer apps (53 posts, 20 accounts), but not in every category.
 - **Questions:** LinkedIn question openings scored 0.83x in B2B SaaS (102 posts, 36 accounts)
   and 0.87x in consumer apps (49 posts, 15 accounts); 0.98x for AI/indie founders (26 posts,
-  6 accounts, **weak**). Allow genuine questions, but do not treat a question as a strong hook
+  6 accounts, **weak**). Allow genuine questions, but do not treat a question as a strong opening
   by itself. **Weak:** in the new categories, X question openings scored 1.21x (54 posts, 21 accounts); that is a different channel.
 - **Instagram:** carousels 1.03x, single images 1.00x and Reels 0.98x are close. Reels reached
   2x somewhat more often (25.7%, vs 21.6% for carousels and 23.4% for single images). Choose

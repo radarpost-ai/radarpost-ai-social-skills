@@ -1,8 +1,8 @@
 ---
 name: x-launch-post
 description: >-
-  Write an X launch post for a new product, feature, release or announcement, with
-  hook options, a main post, an optional follow-up thread, and a launch-day reply plan.
+  Write an X launch post for a new product, feature, release or announcement from one
+  template, with a main post, an optional follow-up thread, and a launch-day reply plan.
   Use when the user says "launch post", "announce", "we're launching", "new feature
   post", or "Product Hunt launch" for X.
 ---
@@ -10,6 +10,16 @@ description: >-
 # X Launch Post
 
 Written for the RadarPost Starter Pack (see [Credits](../../CREDITS.md)).
+
+## Choose one template
+
+**Draft from one template. Never combine a hook with a template**, and never combine two templates.
+
+Choose one template from [X Post Templates](../../post-templates-and-hooks/x-post-templates/SKILL.md) that fits the user's request and facts. Use the template the user names, if any; otherwise prefer one that matches their own past results.
+
+Use the chosen template and its example for both the opening and the rest of the post. Name the template in the response. If this general skill guidance differs from the chosen template's structure, follow the chosen template. If a template is marked Example needed, work from its structure and do not invent an example that claims to be a real post.
+
+If the template file is missing (for example, when only this skill is installed), look for the x-post-templates folder next to this skill's folder, or ask the user to provide that file.
 
 ## Before you start
 
@@ -29,7 +39,7 @@ Written for the RadarPost Starter Pack (see [Credits](../../CREDITS.md)).
   strength rather than a repeatable winner.
 - Cadence = number of posts / number of weeks from the first to the last date, counting
   both days. Compare busy and quiet periods only if there is enough variation.
-- If the history contains only first lines, use them for hooks and topics; do not judge
+- If the history contains only first lines, use them for openings and topics; do not judge
   full-post length, endings, or voice from them alone.
 - In this pack, the first four categories are B2B SaaS, AI/indie founders, consumer apps
   and e-commerce/DTC. The five new categories are agencies and B2B consultants, local and
@@ -67,18 +77,11 @@ If history is supplied, compute ratio = engagement / the author's median engagem
 look at past launch or announcement posts. Say how they did and what they had in common
 (video, screenshot, founder voice). With fewer than 3 past launches, treat it as a hint.
 
-## Step 2. Hooks
+## Step 2. Confirm the launch template
 
-Write 5 opening lines from different angles:
-
-1. Direct announcement: "Introducing [product]: [what it does for whom]".
-2. Problem first: the pain, then the launch.
-3. Result or demo: what the viewer will see ("Watch it turn [x] into [y]").
-4. Founder story: why it was built, only with a real story the user supplied. Replace any
-   angle the supplied facts don't support.
-5. Before and after: how the job was done before, and now.
-
-Rank them by specificity and by how clearly the first line says what launched.
+Use the one X template chosen above. "Direct launch announcement" is a good starting
+point if the user has not named a template. Use the same template for the main post and
+any alternative version of that post.
 
 ## Step 3. Main post
 
@@ -106,10 +109,8 @@ Rank them by specificity and by how clearly the first line says what launched.
 X LAUNCH POST for [product]
 Basis: history ([n] posts) | research default
 
-HOOKS
-1. [angle] ...
-...
-Recommended: #[n], because ...
+TEMPLATE
+[name of the one template], because ...
 
 MAIN POST
 [post]

@@ -12,6 +12,16 @@ description: >-
 Adapted from `ig-plan` in Jakeschincariol/instagram-agent-skill (MIT, Copyright (c)
 2026 Jake Schincariol). License text in [licenses/](../../licenses/).
 
+## Choose one template
+
+**Draft from one template. Never combine a hook with a template**, and never combine two templates.
+
+Assign exactly one template from [Instagram Post Templates](../../post-templates-and-hooks/instagram-post-templates/SKILL.md) to each planned post or Story, and name it. Different planned posts may use different templates.
+
+Use the chosen template and its example for both the opening and the rest of the post. Name the template in the response. If this general skill guidance differs from the chosen template's structure, follow the chosen template. If a template is marked Example needed, work from its structure and do not invent an example that claims to be a real post.
+
+If the template file is missing (for example, when only this skill is installed), look for the instagram-post-templates folder next to this skill's folder, or ask the user to provide that file.
+
 ## Before you start
 
 - Deliver the finished result in the same reply whenever the user has given you the main
@@ -30,7 +40,7 @@ Adapted from `ig-plan` in Jakeschincariol/instagram-agent-skill (MIT, Copyright 
   strength rather than a repeatable winner.
 - Cadence = number of posts / number of weeks from the first to the last date, counting
   both days. Compare busy and quiet periods only if there is enough variation.
-- If the history contains only first lines, use them for hooks and topics; do not judge
+- If the history contains only first lines, use them for openings and topics; do not judge
   full-post length, endings, or voice from them alone.
 - In this pack, the first four categories are B2B SaaS, AI/indie founders, consumer apps
   and e-commerce/DTC. The five new categories are agencies and B2B consultants, local and
@@ -88,7 +98,7 @@ Without history:
 ## Step 3. Fill the slots
 
 For each feed slot give: day, format, theme, a specific angle from something real, and
-the hook idea. Rotate themes; avoid the same format three times in a row. [heuristic]
+the name of one template from the Instagram library. Rotate themes; avoid the same format three times in a row. [heuristic]
 
 Plan Stories for each day in 1 line each: a visual plus a question, poll, behind-the-scenes
 moment or a reshare. Don't invent events, customers or results to fill days; suggest a
