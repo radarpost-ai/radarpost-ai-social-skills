@@ -1,9 +1,9 @@
 ---
 name: ig-reel
 description: >-
-  Write an Instagram Reel script (hook options, spoken script, on-screen text, beat
+  Write an Instagram Reel script from one template (opening, spoken script, on-screen text, beat
   sheet, caption) in the user's voice, including a comment-to-DM version when the user
-  has something to deliver. Hooks are checked against the user's own past Reels when
+  has something to deliver. Openings are checked against the user's own past Reels when
   history is supplied. No paid scraper needed. Use when the user wants a Reel, a
   short-form script, or "make a reel about X".
 ---
@@ -14,9 +14,19 @@ Adapted from `ig-reel` in Jakeschincariol/instagram-agent-skill (MIT, Copyright 
 Jake Schincariol) and the comment-trigger idea in `reels-scripting` from
 charlie947/social-media-skills (MIT, Copyright (c) 2026 Charlie Hills). License text in [licenses/](../../licenses/).
 
-Hooks are offered as options and ranked against your own past Reels when you share
+Each Reel is drafted from one template, chosen with your own past Reels in mind when you share
 your history. If you like a reference Reel, share its link plus a pasted transcript or
 description.
+
+## Choose one template
+
+**Draft from one template. Never combine a hook with a template**, and never combine two templates.
+
+Choose one template from [Instagram Post Templates](../../post-templates-and-hooks/instagram-post-templates/SKILL.md) that fits the user's request and facts. Use the template the user names, if any; otherwise prefer one that matches their own past results.
+
+Use the chosen template and its example for both the opening and the rest of the post. Name the template in the response. If this general skill guidance differs from the chosen template's structure, follow the chosen template. If a template is marked Example needed, work from its structure and do not invent an example that claims to be a real post.
+
+If the template file is missing (for example, when only this skill is installed), look for the instagram-post-templates folder next to this skill's folder, or ask the user to provide that file.
 
 ## Before you start
 
@@ -36,7 +46,7 @@ description.
   strength rather than a repeatable winner.
 - Cadence = number of posts / number of weeks from the first to the last date, counting
   both days. Compare busy and quiet periods only if there is enough variation.
-- If the history contains only first lines, use them for hooks and topics; do not judge
+- If the history contains only first lines, use them for openings and topics; do not judge
   full-post length, endings, or voice from them alone.
 - In this pack, the first four categories are B2B SaaS, AI/indie founders, consumer apps
   and e-commerce/DTC. The five new categories are agencies and B2B consultants, local and
@@ -68,7 +78,7 @@ whom, and what did it cost or return?
 - engagement = likes + comments (add saves and shares only if every post has them).
 - ratio = engagement / the user's median engagement across their Instagram posts.
 - If views are supplied, also compute views / the user's median Reel views.
-- List Reels at 2x+ the median. Note repeated hook styles, topics, lengths, and whether
+- List Reels at 2x+ the median. Note repeated opening styles, topics, lengths, and whether
   any were comment-to-DM.
 - Fewer than 8 posts: treat as hints.
 
@@ -80,28 +90,29 @@ whom, and what did it cost or return?
 
 Evidence for comment-to-DM [evidence: within-account]: Instagram results vary by category. In the first four categories, comment prompts (including giveaways) scored 1.00x for B2B SaaS (84 posts, 18 accounts) and 1.18x for consumer apps (74 posts, 19 accounts). DTC scored 3.02x (54 posts, 20 accounts), largely driven by giveaways; other DTC comment prompts scored 1.33x (31 posts, 14 accounts). In the five new categories, comment-to-DM posts scored 0.83x (280 posts, 33 accounts). Treat it as a tactic to test, not a guarantee.
 
-## Step 3. Hooks
+## Step 3. Opening
 
-Write 3 hooks from different angles, each with a spoken line and an on-screen line.
-Useful angles: result or number, mistake or cost, contrarian, demonstration ("watch
-this"), question, comment-keyword promise.
+Take the opening from the single template chosen above. Write one spoken line and one
+on-screen line for that opening, following the template and its example.
 
-Rank them: by similarity to hooks in the user's 2x+ Reels (history-based);
+Check it against the user's 2x+ Reels (history-based);
 - without history: by specificity, clarity in 2 seconds, and whether the first frame
   shows motion or the result (editorial).
 
 ## Step 4. Script
 
+Follow the chosen template. Use this timing only where it fits that template.
+
 ```
-0:00-0:02  HOOK       spoken line + on-screen line; motion or result in frame 1
+0:00-0:02  OPENING       spoken line + on-screen line; motion or result in frame 1
 0:02-0:07  STAKE      why the viewer should care, one line
 0:07-...   BODY       one idea per beat, frame changes each beat
-last 3s    PAYOFF     deliver what the hook promised, then one ask
+last 3s    PAYOFF     deliver what the opening promised, then one ask
 ```
 
 - 15 to 45 seconds is the usual range. [heuristic]
 - Plain spoken language, contractions, short lines.
-- On-screen text: 6 words or fewer per card, hook card visible from frame 1, kept clear
+- On-screen text: 6 words or fewer per card, opening card visible from frame 1, kept clear
   of the bottom caption area and right-side buttons. [heuristic]
 - No greeting or intro.
 - One ask at the end.
@@ -123,7 +134,7 @@ Only if the user has something real to deliver.
 
 ## Step 6. Caption
 
-Short. If the Reel already hooks, the caption adds context and the one ask. Hashtags are
+Short. If the Reel already grabs attention, the caption adds context and the one ask. Hashtags are
 optional; do not present them as a reach lever. [heuristic]
 
 ## Step 7. Cadence and small-audience note
@@ -144,11 +155,8 @@ REEL
 Type: standard | comment-to-DM
 Basis: history ([n] posts) | editorial
 
-HOOKS
-1. [angle] spoken: ... | on screen: ...
-2. ...
-3. ...
-Chosen: #[n], because ...
+TEMPLATE
+[name of the one template], because ...
 
 SCRIPT
 [timed beats]

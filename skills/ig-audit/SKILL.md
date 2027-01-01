@@ -14,9 +14,19 @@ Adapted from `ig-audit` in Jakeschincariol/instagram-agent-skill (MIT, Copyright
 2026 Jake Schincariol). License text in [licenses/](../../licenses/).
 
 Ranks each post by how far it beat the account's own median, uses sends per reach when
-available, separates hook problems from profile problems, and says when the sample is
+available, separates opening-line problems from profile problems, and says when the sample is
 too small. It also separates repeatable winners from one-off spikes and checks
 comment-to-DM posts and cadence.
+
+## Choose one template
+
+**Draft from one template. Never combine a hook with a template**, and never combine two templates.
+
+If you draft or rewrite a post, use one template from [Instagram Post Templates](../../post-templates-and-hooks/instagram-post-templates/SKILL.md) for that whole draft and name it. Reviewing existing posts does not require changing them into templates.
+
+Use the chosen template and its example for both the opening and the rest of the post. Name the template in the response. If this general skill guidance differs from the chosen template's structure, follow the chosen template. If a template is marked Example needed, work from its structure and do not invent an example that claims to be a real post.
+
+If the template file is missing (for example, when only this skill is installed), look for the instagram-post-templates folder next to this skill's folder, or ask the user to provide that file.
 
 ## Before you start
 
@@ -36,7 +46,7 @@ comment-to-DM posts and cadence.
   strength rather than a repeatable winner.
 - Cadence = number of posts / number of weeks from the first to the last date, counting
   both days. Compare busy and quiet periods only if there is enough variation.
-- If the history contains only first lines, use them for hooks and topics; do not judge
+- If the history contains only first lines, use them for openings and topics; do not judge
   full-post length, endings, or voice from them alone.
 - In this pack, the first four categories are B2B SaaS, AI/indie founders, consumer apps
   and e-commerce/DTC. The five new categories are agencies and B2B consultants, local and
@@ -82,21 +92,21 @@ are enough for a first pass.
 - **Format table**: per format, n, median multiple, count at 2x+, count at 5x+.
 - **Comment-to-DM**: compare those posts with the account's other posts on median multiple and on comments. Keep giveaways separate. Say whether it repeats. In the five new categories, Instagram comment-to-DM posts scored 0.83x (280 posts, 33 accounts). [evidence: 33 accounts]
 - **Cadence**: posts per week, and gaps.
-- Top 5 and bottom 5 side by side: what differs (hook, format, topic, length). With fewer
+- Top 5 and bottom 5 side by side: what differs (opening, format, topic, length). With fewer
   than 10 posts, rank the posts once instead of listing overlapping top and bottom groups.
 
 Views and reach are not comparable across formats unless supplied for each post. Do not
 claim Reels reach more non-followers from likes and comments alone.
 
 If non-follower reach is high but follows are low, the profile may be the issue rather
-than the hooks. [heuristic]
+than the openings. [heuristic]
 
 ## Step 4. Small-audience and cadence check
 
 - Under about 5,000 followers: expect noisy results; judge over 8 to 10 posts.
 - Under 1 post a week: too little signal; recommend a sustainable increase first.
 - High volume with low median engagement: volume alone is not working; look at proof,
-  hooks, and engagement with other accounts.
+  openings, and engagement with other accounts.
 All three are [heuristic].
 
 ## Step 5. Recommendations
@@ -114,7 +124,7 @@ Read `../../references/category-notes.md`.
 INSTAGRAM AUDIT  ·  [n] posts  ·  [start] to [end]  ·  median engagement [x]
 
 TOP 5 BY MULTIPLE
-  [x]x  [date]  [format]  [comment-to-DM?]  [engagement]  [hook / first line]
+  [x]x  [date]  [format]  [comment-to-DM?]  [engagement]  [first line]
 BOTTOM 5
   ...
 

@@ -1,12 +1,12 @@
 #!/usr/bin/env node
-// Regenerate Post Templates & Hooks. Node.js 20+, no dependencies.
+// Regenerate Post Templates. Node.js 20+, no dependencies.
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath, pathToFileURL } from "node:url";
 
-const version = "2026.12.31-4";
-const updated = "2026-12-31";
-const versionLine = "Library version " + version + ". Last updated Dec 31, 2026.";
+const version = "2027.01.01-1";
+const updated = "2027-01-01";
+const versionLine = "Library version " + version + ". Last updated Jan 1, 2027.";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const abs = (p) => path.join(root, p);
@@ -102,7 +102,7 @@ function parseInput(text) {
   const t = text.trim();
   if (t.startsWith("{")) return JSON.parse(t);
   const m = t.match(/^(?:window|globalThis)\.RP_FORMATS\s*=\s*([\s\S]*?)\s*;?\s*$/);
-  if (!m) fail("Input is not a Post Templates & Hooks data file.");
+  if (!m) fail("Input is not a Post Templates data file.");
   // Parse as JSON only. Never execute the data file.
   return JSON.parse(m[1]);
 }
@@ -149,21 +149,24 @@ const savedExamples = new Map(
 );
 function exampleFields(i, id) {
   if (typeof i.example_post !== "string" || !i.example_post.trim()) fail("Missing example post for " + id);
+  if (i.example_kind === "needed") return { example_post: "Example needed.", example_kind: "needed", example_url: null, example_author: null };
   if (!["real", "sample"].includes(i.example_kind)) fail("Invalid example kind for " + id);
   const out = { example_post: i.example_post, example_kind: i.example_kind, example_url: null, example_author: null };
   if (i.example_kind === "real") {
     out.example_author = optional(i.example_author);
     out.example_url = citation({ label: out.example_author || "Original post", url: i.example_url }, id).url;
   }
+  if (i.example_kind === "real" && ["View teardown", "View source"].includes(i.example_link)) out.example_link = i.example_link;
   return out;
 }
 
-const items = data.items.map((i) => {
+// Older input data may still label some entries separately; every entry becomes a standalone template.
+const items = data.items.map((entry) => entry.type === "hook" ? { ...entry, type: "format" } : entry).map((i) => {
   if (!slugOK(i.id)) fail("Invalid item id.");
   if (ids.has(i.id)) fail("Duplicate item " + i.id);
   ids.add(i.id);
   if (!networkSlugs.has(i.slug)) fail("Unknown network for " + i.id);
-  if (!["format", "hook", "timing"].includes(i.type)) fail("Unknown item type for " + i.id);
+  if (!["format", "timing"].includes(i.type)) fail("Unknown item type for " + i.id);
   const out = {
     id: i.id,
     slug: i.slug,
@@ -172,8 +175,24 @@ const items = data.items.map((i) => {
     why: line(i.why, i.id + " why"),
     exampleClean: line(i.exampleClean, i.id + " example"),
   };
-  const exampleSource = i.example_post !== undefined ? i : savedExamples.get(i.id);
-  if (exampleSource && exampleSource.title === out.title) Object.assign(out, exampleFields(exampleSource, i.id));
+  let exampleSource = i.example_post !== undefined ? i : savedExamples.get(i.id);
+  const saved = savedExamples.get(i.id);
+  if (input && saved && saved.title === out.title &&
+      (saved.example_kind === "needed" || (saved.example_kind === "real" && i.example_kind !== "real"))) {
+    exampleSource = saved;
+  }
+  if (exampleSource && exampleSource.title === out.title) {
+    Object.assign(out, exampleFields(exampleSource, i.id));
+    if (input && saved && (exampleSource === saved || out.example_kind === "real") && saved.example_post === out.example_post) {
+      out.exampleClean = saved.exampleClean;
+    }
+  }
+  if (input && saved && saved.title === out.title) {
+    for (const k of ["why"]) {
+      const normalized = out[k].replace(/\bhooks\b/g, "openings").replace(/\bhook\b/g, "opening");
+      if (normalized === saved[k]) out[k] = saved[k];
+    }
+  }
   for (const k of ["angle", "structure", "when"]) if (optional(i[k])) out[k] = optional(i[k]);
   if (Array.isArray(i.citations)) out.citations = uniqueCitations(i.citations.map((c) => citation(c, i.id)));
   return out;
@@ -231,10 +250,11 @@ for (const item of items) {
 function renderExample(i, indent) {
   const lines = [];
   const safe = (s) => String(s).split(String.fromCharCode(91)).join('').split(String.fromCharCode(93)).join('').split('<').join('').split('>').join('');
+  if (i.example_kind === "needed") return [indent + "- **Example:** Example needed."];
   if (i.example_kind === "real") {
-  lines.push(indent + "- **Full example post:** " + (i.example_author ? "Real post by " + safe(i.example_author) : "Real post") + ". [View original](" + i.example_url + ")");
+  lines.push(indent + "- **Example:** " + (i.example_author ? "Real post by " + safe(i.example_author) : "Real post") + ". [" + (i.example_link || "View original") + "](" + i.example_url + ")");
   } else {
-    lines.push(indent + "- **Full example post:** Sample written by RadarPost.");
+    lines.push(indent + "- **Example:** Sample written by RadarPost (no real example available yet).");
   }
   const labels = [];
   if (i.example_post.trimEnd().endsWith("…") || i.example_post.trimEnd().endsWith("...")) labels.push("Excerpt");
@@ -253,10 +273,10 @@ const files = new Map();
 const summaries = [];
 for (const n of networks) {
   const list = items.filter((i) => i.slug === n.slug);
-  const t = count(list, "format"), h = count(list, "hook");
+  const t = count(list, "format");
   const timing = count(list, "timing");
-  const summary = [t ? plural(t, "template", "templates") : "", h ? plural(h, "hook", "hooks") : "", timing ? plural(timing, "timing note", "timing notes") : ""].filter(Boolean).join(", ");
-  summaries.push("| [" + n.name + "]({prefix}" + folder(n) + "/SKILL.md) | " + t + " | " + h + " | [Open generator](https://radarpost.ai" + n.path + ") |");
+  const summary = [t ? plural(t, "template", "templates") : "", timing ? plural(timing, "timing note", "timing notes") : ""].filter(Boolean).join(", ");
+  summaries.push("| [" + n.name + "]({prefix}" + folder(n) + "/SKILL.md) | " + t + " | [Open generator](https://radarpost.ai" + n.path + ") |");
 
   const out = [
     "---",
@@ -269,7 +289,7 @@ for (const n of networks) {
     "",
     marker,
     "",
-    "# " + n.name + " Post Templates & Hooks",
+    "# " + n.name + " Post Templates",
     "",
     brand,
     "",
@@ -277,16 +297,16 @@ for (const n of networks) {
     "",
     summary[0].toUpperCase() + summary.slice(1) + ". Use the structure, not another creator's wording, story or numbers. The examples are illustrations; replace their details with your own.",
     "",
-    "1. Pick a template for the structure and, optionally, a hook for the opening line.",
-    "2. Write 3 distinct drafts using only the user's facts. Use placeholders for missing details.",
+    "1. Draft from one template. Never combine a hook with a template, and never combine multiple templates. Use that one template for the opening and the rest of the post.",
+    "2. Write 3 distinct drafts from that same template, using only the user's facts. Name the template used. Use placeholders for missing details.",
     "3. Check the length. The library uses a limit of " + n.limit.toLocaleString("en-US") + " characters" + (n.slug === "youtube" ? " for YouTube descriptions." : "."),
     "",
     "These findings are observed patterns, not guarantees. The user's own results come first.",
     "",
   ];
-  if (n.slug === "youtube") out.push("Start a YouTube description with a hook, add 2–3 lines about the video, then links or a call to action, and finish with hashtags.", "");
+  if (n.slug === "youtube") out.push("In a YouTube description, begin as the chosen template describes, add 2–3 lines about the video, then links or a call to action, and finish with hashtags.", "");
 
-  for (const [type, heading] of [["format", "Templates"], ["hook", "Hooks"], ["timing", "Timing"]]) {
+  for (const [type, heading] of [["format", "Templates"], ["timing", "Timing"]]) {
     const group = list.filter((i) => i.type === type);
     if (!group.length) continue;
     out.push("## " + heading, "");
@@ -297,8 +317,8 @@ for (const n of networks) {
         const v = i[k] || s[k];
         if (v) out.push("- **" + label + ":** " + v);
       }
-      out.push("- **Example:** " + i.exampleClean);
-      if (i.example_post) out.push(...renderExample(i, ""));
+      if (i.example_post && i.type !== "timing") out.push(...renderExample(i, ""));
+      else out.push("- **Example:** " + i.exampleClean);
       out.push("- **Why it works:** " + i.why);
       const when = i.when || s.when;
       if (when) out.push("- **When to use:** " + when);
@@ -317,22 +337,22 @@ for (const n of networks) {
   files.set("post-templates-and-hooks/" + folder(n) + "/SKILL.md", out.join("\n"));
 }
 
-const totals = plural(count(items, "format"), "template", "templates") + " and " + plural(count(items, "hook"), "hook", "hooks") +
+const totals = plural(count(items, "format"), "template", "templates") +
   " for " + networks.length + " social networks" +
   (count(items, "timing") ? ", plus " + plural(count(items, "timing"), "timing note", "timing notes") : "");
 
 const table = (prefix) => [
-  "| Network | Templates | Hooks | Browser tool |",
-  "|---|---:|---:|---|",
+  "| Network | Templates | Browser tool |",
+  "|---|---:|---|",
   ...summaries.map((s) => s.replace("{prefix}", prefix)),
 ].join("\n");
 
 files.set("post-templates-and-hooks/README.md", [
   marker, "",
-  "# Post Templates & Hooks", "",
+  "# Post Templates", "",
   brand, "",
   versionLine, "",
-  totals[0].toUpperCase() + totals.slice(1) + ". Each entry includes an example, why it works and public citations.", "",
+  totals[0].toUpperCase() + totals.slice(1) + ". Each template is standalone. It shows one example, or Example needed where no real example is available yet, plus why it works and public citations. Use exactly one template for each draft.", "",
   table(""), "",
   "Browse the [online library](https://radarpost.ai/templates/) or use the [free tools](https://radarpost.ai/tools/).", "",
 ].join("\n"));

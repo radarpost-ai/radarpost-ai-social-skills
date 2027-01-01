@@ -15,6 +15,16 @@ charlie947/social-media-skills (MIT, Copyright (c) 2026 Charlie Hills). License 
 Pasted posts, a CSV or a LinkedIn analytics export all work. A chart is only built if
 the user asks and the tools are available.
 
+## Choose one template
+
+**Draft from one template. Never combine a hook with a template**, and never combine two templates.
+
+If you draft or rewrite a post, use one template from [LinkedIn Post Templates](../../post-templates-and-hooks/linkedin-post-templates/SKILL.md) for that whole draft and name it. Reviewing existing posts does not require changing them into templates.
+
+Use the chosen template and its example for both the opening and the rest of the post. Name the template in the response. If this general skill guidance differs from the chosen template's structure, follow the chosen template. If a template is marked Example needed, work from its structure and do not invent an example that claims to be a real post.
+
+If the template file is missing (for example, when only this skill is installed), look for the linkedin-post-templates folder next to this skill's folder, or ask the user to provide that file.
+
 ## Before you start
 
 - Deliver the finished result in the same reply whenever the user has given you the main
@@ -33,7 +43,7 @@ the user asks and the tools are available.
   strength rather than a repeatable winner.
 - Cadence = number of posts / number of weeks from the first to the last date, counting
   both days. Compare busy and quiet periods only if there is enough variation.
-- If the history contains only first lines, use them for hooks and topics; do not judge
+- If the history contains only first lines, use them for openings and topics; do not judge
   full-post length, endings, or voice from them alone.
 - In this pack, the first four categories are B2B SaaS, AI/indie founders, consumer apps
   and e-commerce/DTC. The five new categories are agencies and B2B consultants, local and
@@ -64,11 +74,11 @@ profile vs company page.
   ratio against the account's median engagement rate.
 - Format: text-only, single-image, multi-image, PDF document, video, article/link card,
   poll. Keep PDF documents separate from multi-image posts.
-- Hook type of first line; topic; call to action; hashtags; links.
+- Opening style of first line; topic; call to action; hashtags; links.
 
 ## Step 3. Analyse
 
-1. **Repeatable winners**: formats, hooks or topics with 3+ posts at 2x+ the median.
+1. **Repeatable winners**: formats, opening styles or topics with 3+ posts at 2x+ the median.
 2. **Spikes**: single posts at 5x+ that did not repeat. Say what was different, but do
    not build a plan on one spike.
 3. **Format table**: for each format with 3+ posts, median ratio, count, and number of
